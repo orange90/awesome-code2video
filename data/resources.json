@@ -93,7 +93,7 @@
       "links": {
         "code": "https://github.com/heygen-com/hyperframes",
         "project": "https://hyperframes.studio/",
-        "rules": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-core/references/determinism-rules.md"
+        "rules": "https://github.com/heygen-com/hyperframes/blob/main/docs/concepts/determinism.mdx"
       },
       "date_note": "Public GitHub repository created 2026-03-10; not a claim about internal development."
     },
@@ -315,10 +315,10 @@
       "summary_zh": "在 HyperFrames 上执行创意 brief，使用五个维度评价动效设计。",
       "links": {
         "article": "https://www.heygen.com/research/introducing-code2video-benchmark",
-        "arena": "https://www.kaggle.com/benchmarks/heygen/code2video-arena"
+        "leaderboard": "https://www.kaggle.com/benchmarks/heygen/code2video"
       },
       "first_publication": "2026-09-18",
-      "scope_note": "Benchmark auto-judge and human-vote arena are different evaluation settings."
+      "scope_note": "Rankings apply to the published task set and judge configuration."
     },
     {
       "id": "code2video-aa",

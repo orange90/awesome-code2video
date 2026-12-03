@@ -37,7 +37,7 @@ The core production loop is: brief → storyboard → program → render → vis
 |---|---|---|---|
 | **Remotion** | 2021 | React-based video compositions, preview, rendering and applications. | [code](https://github.com/remotion-dev/remotion) · [project](https://www.remotion.dev/) · [release](https://www.remotion.dev/blog/introducing-remotion) |
 | **Motion Canvas** | — | TypeScript generator-based vector animations with voice-over synchronization. | [code](https://github.com/motion-canvas/motion-canvas) · [docs](https://motioncanvas.io/docs/) |
-| **HyperFrames** | 2026 | HTML/CSS/media and seekable animations rendered to deterministic video; agent and Studio workflows. | [code](https://github.com/heygen-com/hyperframes) · [project](https://hyperframes.studio/) · [rules](https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-core/references/determinism-rules.md) |
+| **HyperFrames** | 2026 | HTML/CSS/media and seekable animations rendered to deterministic video; agent and Studio workflows. | [code](https://github.com/heygen-com/hyperframes) · [project](https://hyperframes.studio/) · [rules](https://github.com/heygen-com/hyperframes/blob/main/docs/concepts/determinism.mdx) |
 | **Remotion Agent Skills** | 2026 | Official guidance for coding agents working in Remotion projects. | [code](https://github.com/remotion-dev/skills) · [docs](https://www.remotion.dev/docs/agents/skills) |
 
 ## Generation and production agents
@@ -73,7 +73,7 @@ The core production loop is: brief → storyboard → program → render → vis
 |---|---|---|---|
 | **MMMC / TeachQuiz** | 2025 | Educational video benchmark and knowledge-transfer proxy introduced with Show Lab Code2Video. | [paper](https://arxiv.org/abs/2510.01174) · [code](https://github.com/showlab/Code2Video) |
 | **Code2Video-Compass** | 2026 | General-purpose code video tasks across text, image and video references. | [paper](https://arxiv.org/abs/2610.28416) · [project](https://code2video-compass.github.io/) |
-| **HeyGen Code2Video Benchmark** | 2026 | Creative briefs rendered with HyperFrames; five-axis motion-design evaluation. | [article](https://www.heygen.com/research/introducing-code2video-benchmark) · [arena](https://www.kaggle.com/benchmarks/heygen/code2video-arena) |
+| **HeyGen Code2Video Benchmark** | 2026 | Creative briefs rendered with HyperFrames; five-axis motion-design evaluation. | [article](https://www.heygen.com/research/introducing-code2video-benchmark) · [leaderboard](https://www.kaggle.com/benchmarks/heygen/code2video) |
 | **Code2Video-AA** | 2026 | Artificial Analysis implementation of the creative-brief evaluation with token and cost reporting. | [article](https://artificialanalysis.ai/articles/code2video-aa) |
 | **AVCodeEdit** | 2026 | Audio-video editing benchmark covering requested edits and preservation of untouched content. | [paper](https://arxiv.org/abs/2611.41298) · [project](https://avcodeedit.github.io/) |
 
