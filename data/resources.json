@@ -1,0 +1,379 @@
+{
+  "title": "Awesome Code2Video",
+  "schema_version": 1,
+  "last_reviewed": "2026-12-03",
+  "scope": "Curated primary-source resources on programmatic video, video as code, code-based generation and agentic production. Adjacent and closed-model comparisons are labeled.",
+  "verification_note": "Metadata, links and described scope reviewed against primary sources; no unified runtime or benchmark reproduction. Dates refer to first public paper/release where stated; null dates are intentional.",
+  "resources": [
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg",
+      "category": "foundations",
+      "year": null,
+      "summary_en": "Media processing, encoding and compositing infrastructure.",
+      "summary_zh": "媒体处理、编码和合成基础设施。",
+      "links": {
+        "project": "https://ffmpeg.org/",
+        "docs": "https://ffmpeg.org/documentation.html"
+      }
+    },
+    {
+      "id": "moviepy",
+      "name": "MoviePy",
+      "category": "foundations",
+      "year": null,
+      "summary_en": "Python video editing and composition automation.",
+      "summary_zh": "使用 Python 自动剪辑、处理和合成视频。",
+      "links": {
+        "code": "https://github.com/Zulko/moviepy",
+        "docs": "https://zulko.github.io/moviepy/"
+      }
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "category": "foundations",
+      "year": null,
+      "summary_en": "Scriptable 3D scenes, animation, rendering and simulation.",
+      "summary_zh": "可通过脚本控制的三维场景、动画、渲染和模拟。",
+      "links": {
+        "project": "https://www.blender.org/",
+        "docs": "https://docs.blender.org/api/current/"
+      }
+    },
+    {
+      "id": "manim",
+      "name": "Manim Community",
+      "category": "foundations",
+      "year": 2020,
+      "summary_en": "Programmatic mathematical animation; the community fork formed in 2020.",
+      "summary_zh": "数学动画引擎；社区分支形成于 2020 年。",
+      "links": {
+        "code": "https://github.com/ManimCommunity/manim",
+        "docs": "https://docs.manim.community/en/stable/",
+        "history": "https://docs.manim.community/en/stable/faq/installation.html"
+      },
+      "date_note": "2020 denotes the community fork, not the invention of Manim."
+    },
+    {
+      "id": "remotion",
+      "name": "Remotion",
+      "category": "frameworks",
+      "year": 2021,
+      "summary_en": "React-based video compositions, preview, rendering and applications.",
+      "summary_zh": "基于 React 的视频工程、预览、渲染和应用工具。",
+      "links": {
+        "code": "https://github.com/remotion-dev/remotion",
+        "project": "https://www.remotion.dev/",
+        "release": "https://www.remotion.dev/blog/introducing-remotion"
+      },
+      "first_publication": "2021-02-08",
+      "availability": "Source-available; commercial terms depend on use. Check upstream licensing."
+    },
+    {
+      "id": "motion-canvas",
+      "name": "Motion Canvas",
+      "category": "frameworks",
+      "year": null,
+      "summary_en": "TypeScript generator-based vector animations with voice-over synchronization.",
+      "summary_zh": "使用 TypeScript 编排矢量动画，并与配音同步。",
+      "links": {
+        "code": "https://github.com/motion-canvas/motion-canvas",
+        "docs": "https://motioncanvas.io/docs/"
+      },
+      "date_note": "No first-release date is asserted here."
+    },
+    {
+      "id": "hyperframes",
+      "name": "HyperFrames",
+      "category": "frameworks",
+      "year": 2026,
+      "summary_en": "HTML/CSS/media and seekable animations rendered to deterministic video; agent and Studio workflows.",
+      "summary_zh": "使用 HTML、CSS、媒体及可定位时间的动画生成视频，支持 Agent 与 Studio 工作流。",
+      "links": {
+        "code": "https://github.com/heygen-com/hyperframes",
+        "project": "https://hyperframes.studio/",
+        "rules": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-core/references/determinism-rules.md"
+      },
+      "date_note": "Public GitHub repository created 2026-03-10; not a claim about internal development."
+    },
+    {
+      "id": "remotion-skills",
+      "name": "Remotion Agent Skills",
+      "category": "frameworks",
+      "year": 2026,
+      "summary_en": "Official guidance for coding agents working in Remotion projects.",
+      "summary_zh": "指导编程 Agent 制作 Remotion 视频的官方技能。",
+      "links": {
+        "code": "https://github.com/remotion-dev/skills",
+        "docs": "https://www.remotion.dev/docs/agents/skills"
+      }
+    },
+    {
+      "id": "gpt4motion",
+      "name": "GPT4Motion",
+      "category": "hybrid",
+      "year": 2023,
+      "summary_en": "GPT-4 authors Blender physics scripts whose renders condition a diffusion model.",
+      "summary_zh": "GPT-4 编写 Blender 物理脚本，模拟结果再引导扩散模型生成视频。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2311.12631",
+        "proceedings": "https://openaccess.thecvf.com/content/CVPR2024W/PBDL/papers/Lv_GPT4Motion_Scripting_Physical_Motions_in_Text-to-Video_Generation_via_Blender-Oriented_GPT_CVPRW_2024_paper.pdf"
+      },
+      "first_publication": "2023-11-21"
+    },
+    {
+      "id": "logomotion",
+      "name": "LogoMotion",
+      "category": "agents",
+      "year": 2024,
+      "summary_en": "Visually grounded code synthesis and repair for editable logo animation.",
+      "summary_zh": "根据设计内容生成 Logo 动画代码，并通过视觉反馈修复。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2405.07065"
+      },
+      "first_publication": "2024-05-11",
+      "date_note": "First arXiv version; the revised paper title differs."
+    },
+    {
+      "id": "theoremexplainagent",
+      "name": "TheoremExplainAgent",
+      "category": "agents",
+      "year": 2025,
+      "summary_en": "Planning and Manim code generation for long-form theorem explanations; TheoremExplainBench.",
+      "summary_zh": "通过规划与 Manim 代码生成长篇定理讲解视频，并提出 TheoremExplainBench。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2502.19400",
+        "proceedings": "https://aclanthology.org/2025.acl-long.332/",
+        "code": "https://github.com/TIGER-AI-Lab/TheoremExplainAgent",
+        "project": "https://tiger-ai-lab.github.io/TheoremExplainAgent/"
+      },
+      "first_publication": "2025-02-26",
+      "venue": "ACL 2025"
+    },
+    {
+      "id": "code2video-showlab",
+      "name": "Code2Video — Show Lab",
+      "category": "agents",
+      "year": 2025,
+      "summary_en": "Planner/Coder/Critic workflow for educational Manim videos with targeted repairs.",
+      "summary_zh": "使用 Planner、Coder、Critic 组织教育动画，并修复代码和视觉布局。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.01174",
+        "proceedings": "https://proceedings.mlr.press/v306/chen26bx.html",
+        "code": "https://github.com/showlab/Code2Video",
+        "project": "https://showlab.github.io/Code2Video/"
+      },
+      "first_publication": "2025-10-01",
+      "venue": "ICML 2026",
+      "date_note": "Preprint uses Generation; proceedings use Creation in the title."
+    },
+    {
+      "id": "moregen",
+      "name": "MoReGen",
+      "category": "hybrid",
+      "year": 2025,
+      "summary_en": "Agents, physics simulators and renderers produce code-based motion videos; MoReSet evaluates trajectories.",
+      "summary_zh": "Agent、物理模拟器和渲染器生成运动视频，以 MoReSet 研究轨迹与物理有效性。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2512.04221",
+        "code": "https://github.com/ostadabbas/MoReGen-Multi-Agent-Motion-Reasoning-Engine"
+      },
+      "first_publication": "2025-12-03",
+      "date_note": "Code + simulation + rendering; no diffusion stage is required by this entry."
+    },
+    {
+      "id": "manimtrainer",
+      "name": "ManimTrainer / ManimAgent",
+      "category": "models",
+      "year": 2026,
+      "summary_en": "Training and inference study combining SFT, GRPO and render-in-the-loop feedback.",
+      "summary_zh": "研究监督微调、强化学习与渲染反馈如何协同改善 Manim 动画生成。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2604.18364"
+      },
+      "first_publication": "2026-04-20",
+      "availability": "Research paper; check linked artifacts for availability."
+    },
+    {
+      "id": "omnilottie",
+      "name": "OmniLottie",
+      "category": "models",
+      "year": 2026,
+      "summary_en": "Structured Lottie tokens for multimodal vector-animation generation; MMLottie-2M.",
+      "summary_zh": "将 Lottie 转为结构化序列，学习多模态矢量动画生成；提供 MMLottie-2M。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2603.02138",
+        "project": "https://openvglab.github.io/OmniLottie/"
+      },
+      "first_publication": "2026-03-02",
+      "venue": "CVPR 2026",
+      "scope_note": "Adjacent structured-animation generation, not a complete film-production system."
+    },
+    {
+      "id": "lottiegpt",
+      "name": "LottieGPT",
+      "category": "models",
+      "year": 2026,
+      "summary_en": "Autoregressive generation of editable vector animation through a Lottie tokenizer.",
+      "summary_zh": "通过 Lottie tokenizer 自回归生成可编辑的矢量动画。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2604.11792",
+        "project": "https://lottiegpt.github.io/"
+      },
+      "first_publication": "2026-04-13",
+      "venue": "CVPR 2026",
+      "scope_note": "Adjacent structured-animation generation."
+    },
+    {
+      "id": "sensenova",
+      "name": "SenseNova 6.8 Code2Video",
+      "category": "models",
+      "year": 2026,
+      "summary_en": "Open-weight model and production workflow for code-driven short videos; qualitative release.",
+      "summary_zh": "面向代码短视频制作的开放权重模型及工作流；发布以定性展示为主。",
+      "links": {
+        "code": "https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video",
+        "weights": "https://huggingface.co/sensenova/SenseNova-6.8-Code2Video"
+      },
+      "availability": "Open weights; inspect upstream model and code licenses separately.",
+      "scope_note": "Upstream discloses hours-long runs and no systematic benchmark for this release."
+    },
+    {
+      "id": "manimcode",
+      "name": "ManimCode",
+      "category": "models",
+      "year": 2026,
+      "summary_en": "Learns to generate, review and revise Manim programs from render-verified trajectories.",
+      "summary_zh": "从包含渲染、反馈与修订的数据中学习生成、检查和修改 Manim 程序。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.08294"
+      },
+      "first_publication": "2026-11-05",
+      "availability": "Preprint; claims are author-reported, not independently reproduced here."
+    },
+    {
+      "id": "coda-davinci",
+      "name": "Coda-DaVinci",
+      "category": "hybrid",
+      "year": 2026,
+      "summary_en": "Task-adaptive 3D proxies, simulation and prompting to guide a video generator.",
+      "summary_zh": "按任务选择三维代理、模拟和提示方式，引导视频生成模型。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.26595"
+      },
+      "first_publication": "2026-11-19",
+      "availability": "Preprint"
+    },
+    {
+      "id": "ecovid",
+      "name": "EcoVid",
+      "category": "agents",
+      "year": 2026,
+      "summary_en": "Speech timing anchors, geometry feedback and cache-aware context management across video frameworks.",
+      "summary_zh": "使用语音时间锚点、几何反馈与缓存感知上下文管理改善跨框架制作流程。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.40472"
+      },
+      "first_publication": "2026-11-30",
+      "availability": "Recent preprint; no independent reproduction claimed."
+    },
+    {
+      "id": "mmmc",
+      "name": "MMMC / TeachQuiz",
+      "category": "benchmarks",
+      "year": 2025,
+      "summary_en": "Educational video benchmark and knowledge-transfer proxy introduced with Show Lab Code2Video.",
+      "summary_zh": "Code2Video 提出的教育视频评测及知识传递代理指标。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.01174",
+        "code": "https://github.com/showlab/Code2Video"
+      },
+      "first_publication": "2025-10-01",
+      "scope_note": "TeachQuiz uses model-based evaluation, not a direct human-learning study."
+    },
+    {
+      "id": "compass",
+      "name": "Code2Video-Compass",
+      "category": "benchmarks",
+      "year": 2026,
+      "summary_en": "General-purpose code video tasks across text, image and video references.",
+      "summary_zh": "覆盖文字、图片和视频参考输入的通用代码视频生成评测。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.28416",
+        "project": "https://code2video-compass.github.io/"
+      },
+      "first_publication": "2026-10-20",
+      "version_note": "Reviewed v2, revised 2026-11-30: 2,104 tasks and 18 evaluated MLLMs."
+    },
+    {
+      "id": "heygen-bench",
+      "name": "HeyGen Code2Video Benchmark",
+      "category": "benchmarks",
+      "year": 2026,
+      "summary_en": "Creative briefs rendered with HyperFrames; five-axis motion-design evaluation.",
+      "summary_zh": "在 HyperFrames 上执行创意 brief，使用五个维度评价动效设计。",
+      "links": {
+        "article": "https://www.heygen.com/research/introducing-code2video-benchmark",
+        "arena": "https://www.kaggle.com/benchmarks/heygen/code2video-arena"
+      },
+      "first_publication": "2026-09-18",
+      "scope_note": "Benchmark auto-judge and human-vote arena are different evaluation settings."
+    },
+    {
+      "id": "code2video-aa",
+      "name": "Code2Video-AA",
+      "category": "benchmarks",
+      "year": 2026,
+      "summary_en": "Artificial Analysis implementation of the creative-brief evaluation with token and cost reporting.",
+      "summary_zh": "Artificial Analysis 对创意 brief 评测的独立实施，报告 token 和调用成本。",
+      "links": {
+        "article": "https://artificialanalysis.ai/articles/code2video-aa"
+      },
+      "first_publication": "2026-10-26",
+      "scope_note": "The linked launch snapshot covers 114 tasks and 27 models; not a universal cost estimate."
+    },
+    {
+      "id": "avcodeedit",
+      "name": "AVCodeEdit",
+      "category": "benchmarks",
+      "year": 2026,
+      "summary_en": "Audio-video editing benchmark covering requested edits and preservation of untouched content.",
+      "summary_zh": "检查音视频编辑正确性，以及未要求修改内容的保留情况。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.41298",
+        "project": "https://avcodeedit.github.io/"
+      },
+      "first_publication": "2026-11-30",
+      "availability": "Recent preprint"
+    },
+    {
+      "id": "seedance-2",
+      "name": "Seedance 2.0",
+      "category": "comparisons",
+      "year": 2026,
+      "summary_en": "Multimodal video-generation model included as a comparison and potential asset source.",
+      "summary_zh": "作为对照及潜在素材来源收录的多模态视频生成模型。",
+      "links": {
+        "article": "https://seed.bytedance.com/en/blog/official-launch-of-seedance-2-0/"
+      },
+      "first_publication": "2026-02-12",
+      "availability": "Closed model/service; inclusion does not imply open-source weights."
+    },
+    {
+      "id": "seedance-25",
+      "name": "Seedance 2.5",
+      "category": "comparisons",
+      "year": 2026,
+      "summary_en": "Joint audio-video generation with references and editing; useful for hybrid workflows.",
+      "summary_zh": "支持参考素材与编辑的音视频联合生成模型，可参与混合制作。",
+      "links": {
+        "project": "https://seed.bytedance.com/en/seedance2_5",
+        "article": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+        "pricing": "https://www.volcengine.com/docs/82379/1544106"
+      },
+      "first_publication": "2026-07-31",
+      "availability": "Closed model/service; not a code-video renderer or an open-source model."
+    }
+  ]
+}
