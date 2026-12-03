@@ -314,11 +314,11 @@
       "summary_en": "Creative briefs rendered with HyperFrames; five-axis motion-design evaluation.",
       "summary_zh": "在 HyperFrames 上执行创意 brief，使用五个维度评价动效设计。",
       "links": {
-        "article": "https://www.heygen.com/research/introducing-code2video-benchmark",
-        "leaderboard": "https://www.kaggle.com/benchmarks/heygen/code2video"
+        "article": "https://www.heygen.com/research/introducing-code2video-benchmark"
       },
       "first_publication": "2026-09-18",
-      "scope_note": "Rankings apply to the published task set and judge configuration."
+      "scope_note": "Rankings apply to the published task set and judge configuration.",
+      "availability_note": "The official announcement links to Kaggle; direct automated benchmark requests returned HTTP 404 on 2026-12-03, so the announcement is retained as the stable entry point."
     },
     {
       "id": "code2video-aa",

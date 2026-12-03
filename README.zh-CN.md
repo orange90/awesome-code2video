@@ -75,7 +75,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 |---|---|---|---|
 | **MMMC / TeachQuiz** | 2025 | Code2Video 提出的教育视频评测及知识传递代理指标。 | [paper](https://arxiv.org/abs/2510.01174) · [code](https://github.com/showlab/Code2Video) |
 | **Code2Video-Compass** | 2026 | 覆盖文字、图片和视频参考输入的通用代码视频生成评测。 | [paper](https://arxiv.org/abs/2610.28416) · [project](https://code2video-compass.github.io/) |
-| **HeyGen Code2Video Benchmark** | 2026 | 在 HyperFrames 上执行创意 brief，使用五个维度评价动效设计。 | [article](https://www.heygen.com/research/introducing-code2video-benchmark) · [leaderboard](https://www.kaggle.com/benchmarks/heygen/code2video) |
+| **HeyGen Code2Video Benchmark** | 2026 | 在 HyperFrames 上执行创意 brief，使用五个维度评价动效设计。 | [article](https://www.heygen.com/research/introducing-code2video-benchmark) |
 | **Code2Video-AA** | 2026 | Artificial Analysis 对创意 brief 评测的独立实施，报告 token 和调用成本。 | [article](https://artificialanalysis.ai/articles/code2video-aa) |
 | **AVCodeEdit** | 2026 | 检查音视频编辑正确性，以及未要求修改内容的保留情况。 | [paper](https://arxiv.org/abs/2611.41298) · [project](https://avcodeedit.github.io/) |
 
