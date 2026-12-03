@@ -3,7 +3,7 @@
   "schema_version": 1,
   "last_reviewed": "2026-12-03",
   "scope": "Curated primary-source resources on programmatic video, video as code, code-based generation and agentic production. Adjacent and closed-model comparisons are labeled.",
-  "verification_note": "Metadata, links and described scope reviewed against primary sources; no unified runtime or benchmark reproduction. Dates refer to first public paper/release where stated; null dates are intentional.",
+  "verification_note": "Metadata, primary links and described scope reviewed; upstream previews are attributed demonstrations, not local renders. Related lists are discovery references. No unified runtime reproduction. Dates and availability notes are explicit.",
   "resources": [
     {
       "id": "ffmpeg",
@@ -166,7 +166,8 @@
       },
       "first_publication": "2025-10-01",
       "venue": "ICML 2026",
-      "date_note": "Preprint uses Generation; proceedings use Creation in the title."
+      "date_note": "Preprint uses Generation; proceedings use Creation in the title.",
+      "profile": "docs/project-guide.zh-CN.md#show-lab-code2video"
     },
     {
       "id": "moregen",
@@ -374,6 +375,231 @@
       },
       "first_publication": "2026-07-31",
       "availability": "Closed model/service; not a code-video renderer or an open-source model."
+    },
+    {
+      "id": "revideo",
+      "name": "Revideo",
+      "category": "frameworks",
+      "year": null,
+      "summary_en": "TypeScript scenes, headless rendering and a React preview player; canonical repository moved to midrender.",
+      "summary_zh": "使用 TypeScript 编写场景，提供无界面渲染 API 和 React 预览播放器；仓库已迁移至 midrender。",
+      "links": {
+        "code": "https://github.com/midrender/revideo",
+        "docs": "https://docs.re.video/"
+      },
+      "availability": "MIT. Current upstream README documents anonymous render telemetry and DISABLE_TELEMETRY=true.",
+      "profile": "docs/project-guide.zh-CN.md#revideo",
+      "discovered_via": [
+        "https://github.com/wjlgatech/animate-anything",
+        "https://github.com/imjszhang/awesome-code-video"
+      ]
+    },
+    {
+      "id": "editly",
+      "name": "Editly",
+      "category": "frameworks",
+      "year": null,
+      "summary_en": "Node.js/FFmpeg declarative video editing from clips, images, text and audio; JSON5, CLI and JavaScript API.",
+      "summary_zh": "使用 Node.js 与 FFmpeg 按声明式配置剪辑素材，提供 JSON5、命令行和 JavaScript API。",
+      "links": {
+        "code": "https://github.com/mifi/editly",
+        "examples": "https://github.com/mifi/editly/tree/master/examples"
+      },
+      "availability": "MIT; runtime dependencies include FFmpeg/ffprobe and platform-specific graphics requirements.",
+      "profile": "docs/project-guide.zh-CN.md#editly",
+      "discovered_via": [
+        "https://github.com/wjlgatech/animate-anything"
+      ]
+    },
+    {
+      "id": "diffusion-core",
+      "name": "Diffusion Studio Core",
+      "category": "frameworks",
+      "year": null,
+      "summary_en": "TypeScript browser compositing engine using Canvas and WebCodecs for timeline-based media applications.",
+      "summary_zh": "基于 TypeScript、Canvas 与 WebCodecs 的浏览器视频合成引擎，适合时间轴媒体应用。",
+      "links": {
+        "code": "https://github.com/diffusionstudio/core",
+        "docs": "https://docs.diffusion.studio/docs"
+      },
+      "availability": "MPL-2.0 source license. Upstream README separately describes a watermark and paid watermark-removal key; inspect current terms.",
+      "scope_note": "Browser engine, not a diffusion model despite the project name.",
+      "profile": "docs/project-guide.zh-CN.md#diffusion-studio-core",
+      "discovered_via": [
+        "https://github.com/ZanePoe/awesome_ai_video_creation"
+      ]
+    },
+    {
+      "id": "video-shotcraft",
+      "name": "Video Shotcraft",
+      "category": "templates",
+      "year": null,
+      "summary_en": "Product-promo workflow and reusable Remotion shot recipes, previews and editable delivery tools for coding agents.",
+      "summary_zh": "面向产品宣传片的 Remotion 镜头配方、预览与制作工作流，支持可继续编辑的交付。",
+      "links": {
+        "code": "https://github.com/Vincentwei1021/video-shotcraft",
+        "gallery": "https://vincentwei1021.github.io/video-shotcraft/",
+        "template": "https://github.com/Vincentwei1021/video-shotcraft/tree/main/template"
+      },
+      "availability": "Apache-2.0 code/docs; audio and third-party assets retain their individual terms; Remotion terms also apply.",
+      "profile": "docs/project-guide.zh-CN.md#video-shotcraft",
+      "discovered_via": [
+        "https://github.com/imjszhang/awesome-code-video",
+        "https://github.com/ZanePoe/awesome_ai_video_creation"
+      ]
+    },
+    {
+      "id": "varg-templates",
+      "name": "varg code2video templates",
+      "category": "templates",
+      "year": null,
+      "summary_en": "Agent-readable HTML/Canvas/WebGL/Python templates; local rendering and separately billed generative-footage routes.",
+      "summary_zh": "Agent 可读的 HTML、Canvas、WebGL 和 Python 模板，区分本地渲染与需付费服务的生成素材路线。",
+      "links": {
+        "code": "https://github.com/vargHQ/code2video-templates",
+        "index": "https://github.com/vargHQ/code2video-templates/blob/master/AGENTS.md"
+      },
+      "availability": "MIT repository; bundled third-party code retains its own notices. Generative routes can need provider credentials/credits.",
+      "profile": "docs/project-guide.zh-CN.md#varg-code2video-templates",
+      "discovered_via": [
+        "https://github.com/imjszhang/awesome-code-video"
+      ]
+    },
+    {
+      "id": "manim-video-agent",
+      "name": "Manim Video Agent",
+      "category": "agents",
+      "year": null,
+      "summary_en": "Markdown brief to planned, reviewed, rendered and narrated Manim scenes with per-scene retries.",
+      "summary_zh": "从 Markdown brief 出发，规划、检查、渲染并配音 Manim 场景，支持按场景重试。",
+      "links": {
+        "code": "https://github.com/aviasthana1/manim-video-agent"
+      },
+      "availability": "MIT; alpha developer tool. Upstream documents OpenRouter and Inworld keys; generated Python executes during rendering.",
+      "profile": "docs/project-guide.zh-CN.md#manim-video-agent"
+    },
+    {
+      "id": "paper2video",
+      "name": "Paper2Video / PaperTalker",
+      "category": "agents",
+      "year": 2025,
+      "summary_en": "Scientific-paper presentation pipeline and benchmark: slides, subtitles, cursor alignment, speech and optional talking head.",
+      "summary_zh": "论文演讲视频工作流与评测，组织幻灯片、字幕、指针、语音及可选人物讲解。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.05096",
+        "code": "https://github.com/showlab/Paper2Video",
+        "project": "https://showlab.github.io/Paper2Video/"
+      },
+      "first_publication": "2025-10-06",
+      "availability": "MIT repository; optional talking-head dependencies, weights and reference media retain their own terms.",
+      "scope_note": "Adjacent academic-presentation production, not a general-purpose motion-graphics renderer.",
+      "profile": "docs/project-guide.zh-CN.md#paper2video-papertalker",
+      "discovered_via": [
+        "https://github.com/zsyverse/awesome-code2video"
+      ]
+    },
+    {
+      "id": "datareel",
+      "name": "DATAREEL",
+      "category": "benchmarks",
+      "year": 2026,
+      "summary_en": "Data table, intent, duration and style reference to executable animated data stories with synchronized subtitles.",
+      "summary_zh": "由数据表、表达意图、时长与风格参考生成可执行数据动画及同步字幕的评测。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2604.25220",
+        "code": "https://github.com/vis-nlp/DataReel",
+        "project": "https://data-reel.github.io/"
+      },
+      "first_publication": "2026-04-28",
+      "availability": "Research and public repository; do not infer dataset redistribution permission from repository visibility.",
+      "profile": "docs/project-guide.zh-CN.md#datareel",
+      "discovered_via": [
+        "https://github.com/zsyverse/awesome-code2video"
+      ]
+    },
+    {
+      "id": "animation2code",
+      "name": "Animation2Code",
+      "category": "benchmarks",
+      "year": 2026,
+      "summary_en": "Reconstructs executable web animations from reference video; separates visual appearance from temporal fidelity.",
+      "summary_zh": "从参考视频重建可执行网页动画，分开评估外观与时间动态是否一致。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.28593",
+        "code": "https://github.com/anya-ji/animation2code",
+        "project": "https://anya-ji.github.io/animation2code-website/"
+      },
+      "first_publication": "2026-06-26",
+      "availability": "MIT code; upstream states CC BY 4.0 dataset and per-example CodePen provenance.",
+      "version_note": "Reviewed arXiv v2 and project page; reverse direction, video-to-code.",
+      "discovered_via": [
+        "https://github.com/zsyverse/awesome-code2video"
+      ]
+    },
+    {
+      "id": "vibevideobench",
+      "name": "VibeVideoBench",
+      "category": "benchmarks",
+      "year": 2026,
+      "summary_en": "End-to-end agent video-delivery benchmark with audio requirements and no image/video generation models available.",
+      "summary_zh": "在不提供生图、生视频模型的环境中，评估 Agent 按要求交付完整音视频的能力。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.35864"
+      },
+      "first_publication": "2026-10-26",
+      "availability": "Recent research; results depend on native agent harnesses and task-specific delivery checks.",
+      "version_note": "Reviewed v3, revised 2026-12-01; 239 tasks, one-hour delivery budget.",
+      "discovered_via": [
+        "https://github.com/zsyverse/awesome-code2video"
+      ]
+    },
+    {
+      "id": "related-code2video",
+      "name": "zsyverse/awesome-code2video",
+      "category": "related",
+      "year": null,
+      "summary_en": "Research-oriented list covering papers, benchmarks, training, simulation and production agents.",
+      "summary_zh": "偏研究的论文与评测目录，覆盖训练、模拟和制作 Agent。",
+      "links": {
+        "code": "https://github.com/zsyverse/awesome-code2video"
+      },
+      "scope_note": "Discovery and organizational reference; individual resources are checked against their own primary sources."
+    },
+    {
+      "id": "related-code-video",
+      "name": "imjszhang/awesome-code-video",
+      "category": "related",
+      "year": null,
+      "summary_en": "Creator-oriented collection of previews, editable examples, shot recipes, styles and reuse notes.",
+      "summary_zh": "偏创作的作品预览、可编辑案例、镜头配方、风格与复用说明。",
+      "links": {
+        "code": "https://github.com/imjszhang/awesome-code-video"
+      },
+      "scope_note": "Discovery and organizational reference; individual resources are checked against their own primary sources."
+    },
+    {
+      "id": "related-ai-creation",
+      "name": "ZanePoe/awesome_ai_video_creation",
+      "category": "related",
+      "year": null,
+      "summary_en": "Broad creator-tool catalog grouping editors, agents, code-video tools and adjacent media workflows.",
+      "summary_zh": "覆盖编辑器、Agent、代码视频和相邻媒体工作流的创作者工具目录。",
+      "links": {
+        "code": "https://github.com/ZanePoe/awesome_ai_video_creation"
+      },
+      "scope_note": "Discovery and organizational reference; individual resources are checked against their own primary sources."
+    },
+    {
+      "id": "related-animation",
+      "name": "wjlgatech/animate-anything",
+      "category": "related",
+      "year": null,
+      "summary_en": "Animation-stack taxonomy with structured indexes and agent-readable discovery.",
+      "summary_zh": "按动画技术栈分层，并提供结构化和 Agent 可读索引的目录。",
+      "links": {
+        "code": "https://github.com/wjlgatech/animate-anything"
+      },
+      "scope_note": "Discovery and organizational reference; individual resources are checked against their own primary sources."
     }
   ]
 }

@@ -2,9 +2,15 @@
 
 A curated guide to **programmatic video, video as code, code-based video generation and agentic video production**: frameworks, research, models, benchmarks and production economics.
 
-[简体中文](README.zh-CN.md) · [Chinese explainer](docs/article.zh-CN.md) · [Timeline](docs/timeline.md) · [Costs and tokens](docs/costs-and-tokens.md) · [Structured catalog](data/resources.json)
+[简体中文](README.zh-CN.md) · [Visual gallery](docs/gallery.md) · [Project guide (中文)](docs/project-guide.zh-CN.md) · [Related lists](docs/related-lists.md) · [Chinese explainer](docs/article.zh-CN.md) · [Timeline](docs/timeline.md) · [Costs and tokens](docs/costs-and-tokens.md) · [Structured catalog](data/resources.json)
 
-**Last reviewed: 2026-12-03.** The initial collection contains 27 resources. Coverage is selective, with primary links and scope notes. The catalog distinguishes tools, research, open weights and closed-model comparisons. Inclusion does not change an upstream license.
+**Last reviewed: 2026-12-03.** The collection contains 41 entries: 37 project/research resources and 4 related collections. Coverage is selective, with primary links and scope notes. The catalog distinguishes tools, research, open weights and closed-model comparisons. Inclusion does not change an upstream license.
+
+## See the projects
+
+![Upstream Video Shotcraft motion previews](assets/upstream/shotcraft.webp)
+
+Original author preview from Video Shotcraft, retained under Apache-2.0. [Browse the gallery and method figures](docs/gallery.md) · [Read nine project walkthroughs (中文)](docs/project-guide.zh-CN.md) · [Media attribution and licenses](THIRD_PARTY_NOTICES.md)
 
 ## Start here
 
@@ -22,9 +28,11 @@ These terms overlap; they are not one standardized product category. **Show Lab 
 
 The core production loop is: brief → storyboard → program → render → visual review → targeted revision → delivery. Local rendering is computation; it does not require an LLM call for every frame.
 
+<!-- CATALOG:START -->
+
 ## Foundations
 
-| Work | Year | Scope | Primary links |
+| Work | Year | Scope | Primary links and guide |
 |---|---|---|---|
 | **FFmpeg** | — | Media processing, encoding and compositing infrastructure. | [project](https://ffmpeg.org/) · [docs](https://ffmpeg.org/documentation.html) |
 | **MoviePy** | — | Python video editing and composition automation. | [code](https://github.com/Zulko/moviepy) · [docs](https://zulko.github.io/moviepy/) |
@@ -33,25 +41,37 @@ The core production loop is: brief → storyboard → program → render → vis
 
 ## Video frameworks and agent tools
 
-| Work | Year | Scope | Primary links |
+| Work | Year | Scope | Primary links and guide |
 |---|---|---|---|
 | **Remotion** | 2021 | React-based video compositions, preview, rendering and applications. | [code](https://github.com/remotion-dev/remotion) · [project](https://www.remotion.dev/) · [release](https://www.remotion.dev/blog/introducing-remotion) |
 | **Motion Canvas** | — | TypeScript generator-based vector animations with voice-over synchronization. | [code](https://github.com/motion-canvas/motion-canvas) · [docs](https://motioncanvas.io/docs/) |
 | **HyperFrames** | 2026 | HTML/CSS/media and seekable animations rendered to deterministic video; agent and Studio workflows. | [code](https://github.com/heygen-com/hyperframes) · [project](https://hyperframes.studio/) · [rules](https://github.com/heygen-com/hyperframes/blob/main/docs/concepts/determinism.mdx) |
 | **Remotion Agent Skills** | 2026 | Official guidance for coding agents working in Remotion projects. | [code](https://github.com/remotion-dev/skills) · [docs](https://www.remotion.dev/docs/agents/skills) |
+| **Revideo** | — | TypeScript scenes, headless rendering and a React preview player; canonical repository moved to midrender. | [code](https://github.com/midrender/revideo) · [docs](https://docs.re.video/) · [guide (中文)](docs/project-guide.zh-CN.md#revideo) |
+| **Editly** | — | Node.js/FFmpeg declarative video editing from clips, images, text and audio; JSON5, CLI and JavaScript API. | [code](https://github.com/mifi/editly) · [examples](https://github.com/mifi/editly/tree/master/examples) · [guide (中文)](docs/project-guide.zh-CN.md#editly) |
+| **Diffusion Studio Core** | — | TypeScript browser compositing engine using Canvas and WebCodecs for timeline-based media applications. | [code](https://github.com/diffusionstudio/core) · [docs](https://docs.diffusion.studio/docs) · [guide (中文)](docs/project-guide.zh-CN.md#diffusion-studio-core) |
+
+## Templates and shot recipes
+
+| Work | Year | Scope | Primary links and guide |
+|---|---|---|---|
+| **Video Shotcraft** | — | Product-promo workflow and reusable Remotion shot recipes, previews and editable delivery tools for coding agents. | [code](https://github.com/Vincentwei1021/video-shotcraft) · [gallery](https://vincentwei1021.github.io/video-shotcraft/) · [template](https://github.com/Vincentwei1021/video-shotcraft/tree/main/template) · [guide (中文)](docs/project-guide.zh-CN.md#video-shotcraft) |
+| **varg code2video templates** | — | Agent-readable HTML/Canvas/WebGL/Python templates; local rendering and separately billed generative-footage routes. | [code](https://github.com/vargHQ/code2video-templates) · [index](https://github.com/vargHQ/code2video-templates/blob/master/AGENTS.md) · [guide (中文)](docs/project-guide.zh-CN.md#varg-code2video-templates) |
 
 ## Generation and production agents
 
-| Work | Year | Scope | Primary links |
+| Work | Year | Scope | Primary links and guide |
 |---|---|---|---|
 | **LogoMotion** | 2024 | Visually grounded code synthesis and repair for editable logo animation. | [paper](https://arxiv.org/abs/2405.07065) |
 | **TheoremExplainAgent** | 2025 | Planning and Manim code generation for long-form theorem explanations; TheoremExplainBench. | [paper](https://arxiv.org/abs/2502.19400) · [proceedings](https://aclanthology.org/2025.acl-long.332/) · [code](https://github.com/TIGER-AI-Lab/TheoremExplainAgent) · [project](https://tiger-ai-lab.github.io/TheoremExplainAgent/) |
-| **Code2Video — Show Lab** | 2025 | Planner/Coder/Critic workflow for educational Manim videos with targeted repairs. | [paper](https://arxiv.org/abs/2510.01174) · [proceedings](https://proceedings.mlr.press/v306/chen26bx.html) · [code](https://github.com/showlab/Code2Video) · [project](https://showlab.github.io/Code2Video/) |
+| **Code2Video — Show Lab** | 2025 | Planner/Coder/Critic workflow for educational Manim videos with targeted repairs. | [paper](https://arxiv.org/abs/2510.01174) · [proceedings](https://proceedings.mlr.press/v306/chen26bx.html) · [code](https://github.com/showlab/Code2Video) · [project](https://showlab.github.io/Code2Video/) · [guide (中文)](docs/project-guide.zh-CN.md#show-lab-code2video) |
 | **EcoVid** | 2026 | Speech timing anchors, geometry feedback and cache-aware context management across video frameworks. | [paper](https://arxiv.org/abs/2611.40472) |
+| **Manim Video Agent** | — | Markdown brief to planned, reviewed, rendered and narrated Manim scenes with per-scene retries. | [code](https://github.com/aviasthana1/manim-video-agent) · [guide (中文)](docs/project-guide.zh-CN.md#manim-video-agent) |
+| **Paper2Video / PaperTalker** | 2025 | Scientific-paper presentation pipeline and benchmark: slides, subtitles, cursor alignment, speech and optional talking head. | [paper](https://arxiv.org/abs/2510.05096) · [code](https://github.com/showlab/Paper2Video) · [project](https://showlab.github.io/Paper2Video/) · [guide (中文)](docs/project-guide.zh-CN.md#paper2video-papertalker) |
 
 ## Training and structured animation models
 
-| Work | Year | Scope | Primary links |
+| Work | Year | Scope | Primary links and guide |
 |---|---|---|---|
 | **ManimTrainer / ManimAgent** | 2026 | Training and inference study combining SFT, GRPO and render-in-the-loop feedback. | [paper](https://arxiv.org/abs/2604.18364) |
 | **OmniLottie** | 2026 | Structured Lottie tokens for multimodal vector-animation generation; MMLottie-2M. | [paper](https://arxiv.org/abs/2603.02138) · [project](https://openvglab.github.io/OmniLottie/) |
@@ -61,7 +81,7 @@ The core production loop is: brief → storyboard → program → render → vis
 
 ## Physics, simulation and code–pixel hybrids
 
-| Work | Year | Scope | Primary links |
+| Work | Year | Scope | Primary links and guide |
 |---|---|---|---|
 | **GPT4Motion** | 2023 | GPT-4 authors Blender physics scripts whose renders condition a diffusion model. | [paper](https://arxiv.org/abs/2311.12631) · [proceedings](https://openaccess.thecvf.com/content/CVPR2024W/PBDL/papers/Lv_GPT4Motion_Scripting_Physical_Motions_in_Text-to-Video_Generation_via_Blender-Oriented_GPT_CVPRW_2024_paper.pdf) |
 | **MoReGen** | 2025 | Agents, physics simulators and renderers produce code-based motion videos; MoReSet evaluates trajectories. | [paper](https://arxiv.org/abs/2512.04221) · [code](https://github.com/ostadabbas/MoReGen-Multi-Agent-Motion-Reasoning-Engine) |
@@ -69,20 +89,34 @@ The core production loop is: brief → storyboard → program → render → vis
 
 ## Benchmarks and evaluation
 
-| Work | Year | Scope | Primary links |
+| Work | Year | Scope | Primary links and guide |
 |---|---|---|---|
 | **MMMC / TeachQuiz** | 2025 | Educational video benchmark and knowledge-transfer proxy introduced with Show Lab Code2Video. | [paper](https://arxiv.org/abs/2510.01174) · [code](https://github.com/showlab/Code2Video) |
 | **Code2Video-Compass** | 2026 | General-purpose code video tasks across text, image and video references. | [paper](https://arxiv.org/abs/2610.28416) · [project](https://code2video-compass.github.io/) |
 | **HeyGen Code2Video Benchmark** | 2026 | Creative briefs rendered with HyperFrames; five-axis motion-design evaluation. | [article](https://www.heygen.com/research/introducing-code2video-benchmark) |
 | **Code2Video-AA** | 2026 | Artificial Analysis implementation of the creative-brief evaluation with token and cost reporting. | [article](https://artificialanalysis.ai/articles/code2video-aa) |
 | **AVCodeEdit** | 2026 | Audio-video editing benchmark covering requested edits and preservation of untouched content. | [paper](https://arxiv.org/abs/2611.41298) · [project](https://avcodeedit.github.io/) |
+| **DATAREEL** | 2026 | Data table, intent, duration and style reference to executable animated data stories with synchronized subtitles. | [paper](https://arxiv.org/abs/2604.25220) · [code](https://github.com/vis-nlp/DataReel) · [project](https://data-reel.github.io/) · [guide (中文)](docs/project-guide.zh-CN.md#datareel) |
+| **Animation2Code** | 2026 | Reconstructs executable web animations from reference video; separates visual appearance from temporal fidelity. | [paper](https://arxiv.org/abs/2606.28593) · [code](https://github.com/anya-ji/animation2code) · [project](https://anya-ji.github.io/animation2code-website/) |
+| **VibeVideoBench** | 2026 | End-to-end agent video-delivery benchmark with audio requirements and no image/video generation models available. | [paper](https://arxiv.org/abs/2610.35864) |
 
 ## Video-model comparisons
 
-| Work | Year | Scope | Primary links |
+| Work | Year | Scope | Primary links and guide |
 |---|---|---|---|
 | **Seedance 2.0** | 2026 | Multimodal video-generation model included as a comparison and potential asset source. | [article](https://seed.bytedance.com/en/blog/official-launch-of-seedance-2-0/) |
 | **Seedance 2.5** | 2026 | Joint audio-video generation with references and editing; useful for hybrid workflows. | [project](https://seed.bytedance.com/en/seedance2_5) · [article](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) · [pricing](https://www.volcengine.com/docs/82379/1544106) |
+
+## Related resource collections
+
+| Work | Year | Scope | Primary links and guide |
+|---|---|---|---|
+| **zsyverse/awesome-code2video** | — | Research-oriented list covering papers, benchmarks, training, simulation and production agents. | [code](https://github.com/zsyverse/awesome-code2video) |
+| **imjszhang/awesome-code-video** | — | Creator-oriented collection of previews, editable examples, shot recipes, styles and reuse notes. | [code](https://github.com/imjszhang/awesome-code-video) |
+| **ZanePoe/awesome_ai_video_creation** | — | Broad creator-tool catalog grouping editors, agents, code-video tools and adjacent media workflows. | [code](https://github.com/ZanePoe/awesome_ai_video_creation) |
+| **wjlgatech/animate-anything** | — | Animation-stack taxonomy with structured indexes and agent-readable discovery. | [code](https://github.com/wjlgatech/animate-anything) |
+
+<!-- CATALOG:END -->
 
 ## Timeline and illustrations
 
@@ -100,7 +134,7 @@ cd awesome-code2video
 python3 scripts/validate_catalog.py
 ```
 
-Prerequisite for the validator: Python 3.10 or newer. No package installation or API key is required. Expected output includes **Validated 27 resources** and a successful local Markdown-reference check. To update a local checkout, run **git pull --ff-only**. To remove it, delete the cloned directory after preserving any local edits. If Python is unavailable, read the Markdown and JSON files directly on GitHub.
+Prerequisite for the validator: Python 3.10 or newer. No package installation or API key is required. Expected output includes **Validated 41 resources** and a successful local Markdown-reference check. To update a local checkout, run **git pull --ff-only**. To remove it, delete the cloned directory after preserving any local edits. If Python is unavailable, read the Markdown and JSON files directly on GitHub.
 
 ## Use the catalog
 
@@ -118,4 +152,4 @@ To propose an addition or correction, follow [CONTRIBUTING.md](CONTRIBUTING.md) 
 
 ## License
 
-Original curation, prose, illustrations and repository scripts are released under the [MIT license](LICENSE). Linked papers, software, model weights and datasets retain their own licenses and terms. This repository redistributes links and original summaries, not third-party software or model weights.
+Original curation, prose, illustrations and repository scripts are released under the [MIT license](LICENSE). Linked papers, software, model weights and datasets retain their own licenses and terms. This repository redistributes links and original summaries, not third-party software or model weights. Selected upstream preview images retain their original licenses and are excluded from the original-content MIT grant; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

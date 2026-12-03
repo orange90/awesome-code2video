@@ -1,0 +1,134 @@
+# 代码视频项目图文导览
+
+核对日期：2026-12-03。[返回目录](../README.zh-CN.md) · [作品与流程图](gallery.md) · [费用说明](costs-and-tokens.md) · [发现来源](related-lists.md)
+
+这份导览按实际任务解释工具和研究：输入什么、经过哪些步骤、能复用哪部分，以及制作时会出现哪些费用。下列介绍依据原项目文档；图片是作者发布的预览或方法图。本仓库没有安装并统一实测这些项目。
+
+## 按任务找起点
+
+| 想完成的任务 | 可以先看 | 需要准备或修改 |
+|---|---|---|
+| 产品功能、SaaS 宣传片 | Video Shotcraft | 真实截图、准确文案、品牌样式、镜头安排 |
+| 对话故事、手机展示、短场景模板 | varg code2video templates | 对话 JSON、页面或素材，以及具体模板要求的输入 |
+| 自己搭建视频生成服务 | Revideo、Remotion、HyperFrames | 场景代码、参数接口、渲染环境与任务队列 |
+| 已有素材自动剪辑 | Editly | 视频、图片、音频与剪辑配置 |
+| 浏览器里的时间轴编辑器 | Diffusion Studio Core | 时间轴、交互界面、浏览器媒体能力与部署设置 |
+| 带配音的数学或算法解释 | Manim Video Agent、Show Lab Code2Video | 内容、知识核验、布局检查、模型与声音服务配置 |
+| 论文演讲视频 | Paper2Video / PaperTalker | 管线所需论文源文件、讲稿及可选参考媒体 |
+| 数据驱动的图表叙事 | DATAREEL | 数据表、表达意图、时长与风格参考 |
+
+## Video Shotcraft
+
+[原始仓库](https://github.com/Vincentwei1021/video-shotcraft) · [动态镜头画廊](https://vincentwei1021.github.io/video-shotcraft/) · [可编辑模板](https://github.com/Vincentwei1021/video-shotcraft/tree/main/template)
+
+![Video Shotcraft 作者发布的镜头预览拼图](../assets/upstream/shotcraft.webp)
+
+*作者提供的预览，Apache-2.0；来源、固定版本与原始许可证见 [图片署名](../THIRD_PARTY_NOTICES.md)。点击原项目画廊可查看运动过程。*
+
+这个项目补充了产品宣传片制作中的镜头设计知识。它围绕真实页面截图、分镜、Remotion 动画、节奏、声音和逐帧检查组织工作。镜头配方可以告诉 Agent 怎样处理标题、卡片、界面操作、数据和片尾。
+
+例如，做一个研究工具的功能演示，可以先把真实页面和操作结果准备好，再选择标题揭示、界面聚焦、功能切换和片尾等镜头。每个镜头都要调整自己的页面坐标、字号、视觉重点和停留时间。镜头配方有实现参考，降低了完全从空白工程开始的工作量。
+
+上游还提供模板和后续编辑工具，文档介绍了可编辑工程及剪映草稿等交付方式。具体兼容条件以对应导出指南为准。代码与文档采用 Apache-2.0，音频和第三方素材分别保留自己的许可；制作费用可能包括编程模型、Remotion 使用许可、声音素材和渲染。
+
+## varg code2video templates
+
+[原始仓库](https://github.com/vargHQ/code2video-templates) · [模板索引](https://github.com/vargHQ/code2video-templates/blob/master/AGENTS.md)
+
+这个仓库把不同类型的短视频做成 Agent 可读的文件夹，每种模板附输入要求、修改位置和渲染说明。当前文档列有聊天记录、手机折叠展示、笔记打字、卡片解释和字幕等类型。
+
+选择模板时，先判断自己的内容能否适应该模板的结构。聊天模板可以接收对话数据；产品页面展示需要替换截图或页面；一个完整解释短片通常还要重新安排信息顺序。模板中已有的素材和时长也需要复核。
+
+它明确区分了本地代码渲染与生成素材两条路径。HTML、Canvas、WebGL、Python 模板可以使用本地渲染环境；另外的生成素材模板会调用 Seedance、Kling、Veo、声音等服务。这些路径会产生不同账单，不能把本地模板的费用描述套用到整个仓库。仓库主体为 MIT，内置第三方代码遵循随附说明。
+
+## Revideo
+
+[当前仓库](https://github.com/midrender/revideo) · [官方文档](https://docs.re.video/)
+
+![Revideo 官方 TypeScript 场景的魔方动画预览](../assets/upstream/revideo.gif)
+
+*上游模板预览，MIT。这里只展示作者提供的 GIF，没有在本地重新渲染。*
+
+Revideo 通过 TypeScript 场景描述图形、文字、媒体和动作，提供无界面渲染 API 与 React 预览播放器。它适合把视频工程接到自己的应用中，通过参数或数据生成不同版本。
+
+图中的魔方示例包含明确的组件与运动过程。实际复用时，可以沿着这种方式把可重复出现的对象做成组件，再通过场景函数组织时间。它提供的是渲染与场景能力，脚本、声音和 Agent 编排可以由外层应用补充。
+
+一些旧目录使用 redotvideo/revideo 地址；当前原始仓库已经迁到 midrender/revideo，本目录使用新地址。主体采用 MIT。README 还披露了匿名渲染计数及关闭设置，部署前可以查看当前遥测实现。模型调用、外部素材和托管计算另行计费。
+
+## Editly
+
+[原始仓库](https://github.com/mifi/editly) · [官方示例](https://github.com/mifi/editly/tree/master/examples)
+
+Editly 是基于 Node.js 和 FFmpeg 的声明式剪辑工具。它可以接收现成视频、图片、标题和音频，用 JSON5 配置、命令行或 JavaScript API 组织片段、图层和转场。
+
+它特别适合素材已经准备好的任务。例如，把一组产品图、几段演示录屏和固定片尾组合成不同长短的视频，剪辑规则可以保留在配置中。AI 可以帮助生成配置，重复运行同一规则时也可以直接使用已有配置。
+
+这里的复用单位主要是剪辑说明和素材组织方式。复杂的自定义画面可结合 Canvas 等接口，但需要相应实现工作。项目采用 MIT，运行依赖 FFmpeg、ffprobe 及相关图形环境。没有额外调用生成服务的剪辑过程，主要消耗渲染计算与存储。
+
+## Diffusion Studio Core
+
+[当前仓库](https://github.com/diffusionstudio/core) · [官方文档](https://docs.diffusion.studio/docs)
+
+Diffusion Studio Core 使用 TypeScript、Canvas 和 WebCodecs 在浏览器里处理时间轴、图层、文字、音频、关键帧和最终输出。项目名称含有 Diffusion，但它的核心定位是视频合成引擎。
+
+开发者可以把这个引擎放进自己的编辑器，在界面中调整素材，再输出视频。它适合需要浏览器预览、交互编辑和媒体合成的应用。它不会自动替应用设计完整的时间轴界面，也不是直接根据一句提示词生成电影画面的模型。
+
+代码许可证是 MPL-2.0；当前 README 另外说明了渲染水印和付费去水印密钥。评估成本时，应把源码许可、输出要求和实际采用的渲染方案分别核对。浏览器功能支持及部署所需的跨源隔离设置，也要按官方文档确认。
+
+## Manim Video Agent
+
+[原始仓库](https://github.com/aviasthana1/manim-video-agent)
+
+这个项目把 Markdown brief 接到场景规划、代码生成、静态和视觉检查、渲染、配音及合成。其结构允许单独使用部分模块，也允许某个场景失败后局部重试。
+
+对数学或算法解释而言，场景隔离很有用。比如傅里叶级数讲解可以依次组织单个波形、谐波叠加和频域解释；修改其中一段时，可以保留已经确认的其他场景。知识内容、标签与声音时序都需要在输出后检查。
+
+它的 README 将项目标为 alpha 开发工具，并列出 Python、Manim、FFmpeg、OpenRouter 与 Inworld 等依赖。代码采用 MIT。生成的 Python 会在渲染时执行，上游文档为共享服务和不可信输入提供了隔离建议；模型与配音用量会形成外部费用。
+
+## Show Lab Code2Video
+
+[论文](https://arxiv.org/abs/2510.01174) · [代码](https://github.com/showlab/Code2Video) · [项目演示](https://showlab.github.io/Code2Video/)
+
+![Show Lab Code2Video 官方方法图](../assets/upstream/code2video.png)
+
+*原始方法图，MIT；点击图片可打开原尺寸。图中的案例和结果属于原作者展示。*
+
+这项研究把知识讲解组织成规划、编码与视觉评价三个部分。规划阶段确定讲解顺序和素材，编码阶段生成 Manim 程序，评价阶段根据渲染结果反馈空间布局等问题。方法图展示了如何把运行错误和视觉问题接回修改过程。
+
+它适合学习教育视频 Agent 怎样组织任务，以及怎样评价生成视频。复用时要核对模型配置、素材接口、Manim API 和论文中的任务范围。研究系统的实验表现与一套直接部署给普通用户的产品体验，需要分别评价。仓库采用 MIT，模型、素材服务和渲染会带来实际开销。
+
+## Paper2Video PaperTalker
+
+[论文](https://arxiv.org/abs/2510.05096) · [代码](https://github.com/showlab/Paper2Video) · [官方样例](https://showlab.github.io/Paper2Video/)
+
+![PaperTalker 官方论文演讲视频制作流程](../assets/upstream/paper2video.png)
+
+*原始方法图，MIT。人物讲解是上游展示的可选模块，不是本仓库生成的人物视频。*
+
+Paper2Video 同时提供论文演讲视频评测和 PaperTalker 制作框架，处理幻灯片、字幕、指针、语音及可选人物讲解。它补充的是学术表达这一类具体任务。
+
+README 中的制作管线使用 LaTeX 论文源文件及相关参考输入，不能据此把所有任意 PDF 都视为已经支持的一键输入。生成的幻灯片也要检查图表、公式、引用和讲解次序。人物模块可以跳过，使用时要单独准备其依赖环境。
+
+研究中的代码主体采用 MIT。人物生成依赖、模型权重和参考媒体具有各自条件；模型调用、TTS、可选人物渲染与计算资源也会分别产生费用。它是相邻的演讲视频制作流程，和 Manim 或网页动效的侧重点不同。
+
+## DATAREEL
+
+[论文](https://arxiv.org/abs/2604.25220) · [数据与代码仓库](https://github.com/vis-nlp/DataReel) · [项目页](https://data-reel.github.io/)
+
+DATAREEL 研究从数据表、表达意图、目标时长和风格参考出发，生成可执行的数据动画与同步字幕。它有助于讨论数据叙事：先选择需要表达的变化，再安排图表和解释的出现时间。
+
+比如一段按季度变化的经营数据，视频可以依次强调趋势、拐点和对照。这是任务示例；实际生成过程必须使用准确数据，保持坐标和单位一致，并检查字幕是否与画面同步。
+
+它首先是一项研究评测，包含数据、生成和评价相关工作。公开仓库不自动赋予所有数据的再分发权限，使用前应查看对应数据条款。它还可以与 Animation2Code 和 VibeVideoBench 一起阅读：三者分别补充数据叙事、参考动画重建和完整音视频交付的评价角度。
+
+## 几项评测应该怎样搭配阅读
+
+| 关注的问题 | 评测入口 | 评估重点 |
+|---|---|---|
+| 知识讲解是否有效 | MMMC / TeachQuiz | 教育场景及其知识传递代理指标 |
+| 完整视频是否满足要求 | Code2Video-Compass | 多种输入、类型与复杂度 |
+| 参考动画的运动是否还原 | [Animation2Code](https://arxiv.org/abs/2606.28593) | 分开检查外观和时间动态 |
+| 在限制时间内能否交付含声音成片 | [VibeVideoBench](https://arxiv.org/abs/2610.35864) | 任务要求、音视频质量和交付可靠性 |
+| 修改是否正确，其他内容是否保留 | AVCodeEdit | 局部与全局编辑、音画对应及保留情况 |
+
+这些任务的输入、工具环境和判分方式各不相同，应沿各自的任务定义阅读结果。[完整评测目录](../README.zh-CN.md#基准与评测)

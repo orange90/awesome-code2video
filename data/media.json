@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "reviewed": "2026-12-03",
+  "note": "Unmodified upstream previews and method figures, not local renders. Original licenses are retained; these assets are excluded from the repository original-content MIT grant.",
+  "assets": [
+    {
+      "id": "shotcraft",
+      "resource_id": "video-shotcraft",
+      "file": "assets/upstream/shotcraft.webp",
+      "source_url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/4f1fa2d735fae349f40500d9b77d4d478cc56609/assets/readme/cover.webp",
+      "source_page": "https://github.com/Vincentwei1021/video-shotcraft/blob/4f1fa2d735fae349f40500d9b77d4d478cc56609/assets/readme/cover.webp",
+      "upstream_commit": "4f1fa2d735fae349f40500d9b77d4d478cc56609",
+      "upstream_path": "assets/readme/cover.webp",
+      "license": "Apache-2.0",
+      "license_file": "assets/upstream/licenses/shotcraft-LICENSE.txt",
+      "sha256": "032b96337fe470840cdb0045670ffd288e4bfcb1ec88cedcf7509a7bb66a4ec4",
+      "modified": false
+    },
+    {
+      "id": "code2video",
+      "resource_id": "code2video-showlab",
+      "file": "assets/upstream/code2video.png",
+      "source_url": "https://raw.githubusercontent.com/showlab/Code2Video/637509294e936b231d220bb555cf74eeedcb9dfd/figures/approach.png",
+      "source_page": "https://github.com/showlab/Code2Video/blob/637509294e936b231d220bb555cf74eeedcb9dfd/figures/approach.png",
+      "upstream_commit": "637509294e936b231d220bb555cf74eeedcb9dfd",
+      "upstream_path": "figures/approach.png",
+      "license": "MIT",
+      "license_file": "assets/upstream/licenses/code2video-LICENSE.txt",
+      "sha256": "7be26fe02297859cc7e9eb07a6b8ddb95b1fa489f57d0567d46643a83b7d4c88",
+      "modified": false
+    },
+    {
+      "id": "paper2video",
+      "resource_id": "paper2video",
+      "file": "assets/upstream/paper2video.png",
+      "source_url": "https://raw.githubusercontent.com/showlab/Paper2Video/47beb503e24218f8f8b3075f5d2bed7844d199b4/assets/method.png",
+      "source_page": "https://github.com/showlab/Paper2Video/blob/47beb503e24218f8f8b3075f5d2bed7844d199b4/assets/method.png",
+      "upstream_commit": "47beb503e24218f8f8b3075f5d2bed7844d199b4",
+      "upstream_path": "assets/method.png",
+      "license": "MIT",
+      "license_file": "assets/upstream/licenses/paper2video-LICENSE.txt",
+      "sha256": "c8cf4c91ab449b5bb23d3f923e70c208646410bb0e872c46c25dccfe94f07b92",
+      "modified": false
+    },
+    {
+      "id": "revideo",
+      "resource_id": "revideo",
+      "file": "assets/upstream/revideo.gif",
+      "source_url": "https://raw.githubusercontent.com/midrender/revideo/b5de67a009a55aa2768a1e178b0446b2479a0b4e/packages/template/scramble.gif",
+      "source_page": "https://github.com/midrender/revideo/blob/b5de67a009a55aa2768a1e178b0446b2479a0b4e/packages/template/scramble.gif",
+      "upstream_commit": "b5de67a009a55aa2768a1e178b0446b2479a0b4e",
+      "upstream_path": "packages/template/scramble.gif",
+      "license": "MIT",
+      "license_file": "assets/upstream/licenses/revideo-LICENSE.txt",
+      "sha256": "fe7ea35f91cdf779f7c11d29e438e85ea3ae36ee68f9b2378fb0514bd14323b1",
+      "modified": false
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+# Awesome Code2Video
+
+> Curated primary-source resources for programmatic video, code-based generation and agentic production.
+
+Last reviewed: 2026-12-03. Metadata and documentation review; not a unified runtime evaluation.
+
+Repository: https://github.com/orange90/awesome-code2video
+Structured catalog: https://github.com/orange90/awesome-code2video/blob/main/data/resources.json
+Visual guide: https://github.com/orange90/awesome-code2video/blob/main/docs/gallery.md
+Chinese project guide: https://github.com/orange90/awesome-code2video/blob/main/docs/project-guide.zh-CN.md
+
+Text/vision and provider video tokens are distinct billing units. Check upstream licenses, dependencies and dated pricing.
+
+## Foundations
+
+- [FFmpeg](https://ffmpeg.org/): Media processing, encoding and compositing infrastructure.
+- [MoviePy](https://github.com/Zulko/moviepy): Python video editing and composition automation.
+- [Blender](https://www.blender.org/): Scriptable 3D scenes, animation, rendering and simulation.
+- [Manim Community](https://github.com/ManimCommunity/manim): Programmatic mathematical animation; the community fork formed in 2020.
+
+## Video frameworks and agent tools
+
+- [Remotion](https://github.com/remotion-dev/remotion): React-based video compositions, preview, rendering and applications.
+- [Motion Canvas](https://github.com/motion-canvas/motion-canvas): TypeScript generator-based vector animations with voice-over synchronization.
+- [HyperFrames](https://github.com/heygen-com/hyperframes): HTML/CSS/media and seekable animations rendered to deterministic video; agent and Studio workflows.
+- [Remotion Agent Skills](https://github.com/remotion-dev/skills): Official guidance for coding agents working in Remotion projects.
+- [Revideo](https://github.com/midrender/revideo): TypeScript scenes, headless rendering and a React preview player; canonical repository moved to midrender.
+- [Editly](https://github.com/mifi/editly): Node.js/FFmpeg declarative video editing from clips, images, text and audio; JSON5, CLI and JavaScript API.
+- [Diffusion Studio Core](https://github.com/diffusionstudio/core): TypeScript browser compositing engine using Canvas and WebCodecs for timeline-based media applications.
+
+## Templates and shot recipes
+
+- [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft): Product-promo workflow and reusable Remotion shot recipes, previews and editable delivery tools for coding agents.
+- [varg code2video templates](https://github.com/vargHQ/code2video-templates): Agent-readable HTML/Canvas/WebGL/Python templates; local rendering and separately billed generative-footage routes.
+
+## Generation and production agents
+
+- [LogoMotion](https://arxiv.org/abs/2405.07065): Visually grounded code synthesis and repair for editable logo animation.
+- [TheoremExplainAgent](https://arxiv.org/abs/2502.19400): Planning and Manim code generation for long-form theorem explanations; TheoremExplainBench.
+- [Code2Video — Show Lab](https://arxiv.org/abs/2510.01174): Planner/Coder/Critic workflow for educational Manim videos with targeted repairs.
+- [EcoVid](https://arxiv.org/abs/2611.40472): Speech timing anchors, geometry feedback and cache-aware context management across video frameworks.
+- [Manim Video Agent](https://github.com/aviasthana1/manim-video-agent): Markdown brief to planned, reviewed, rendered and narrated Manim scenes with per-scene retries.
+- [Paper2Video / PaperTalker](https://arxiv.org/abs/2510.05096): Scientific-paper presentation pipeline and benchmark: slides, subtitles, cursor alignment, speech and optional talking head.
+
+## Training and structured animation models
+
+- [ManimTrainer / ManimAgent](https://arxiv.org/abs/2604.18364): Training and inference study combining SFT, GRPO and render-in-the-loop feedback.
+- [OmniLottie](https://arxiv.org/abs/2603.02138): Structured Lottie tokens for multimodal vector-animation generation; MMLottie-2M.
+- [LottieGPT](https://arxiv.org/abs/2604.11792): Autoregressive generation of editable vector animation through a Lottie tokenizer.
+- [SenseNova 6.8 Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video): Open-weight model and production workflow for code-driven short videos; qualitative release.
+- [ManimCode](https://arxiv.org/abs/2611.08294): Learns to generate, review and revise Manim programs from render-verified trajectories.
+
+## Physics, simulation and code–pixel hybrids
+
+- [GPT4Motion](https://arxiv.org/abs/2311.12631): GPT-4 authors Blender physics scripts whose renders condition a diffusion model.
+- [MoReGen](https://arxiv.org/abs/2512.04221): Agents, physics simulators and renderers produce code-based motion videos; MoReSet evaluates trajectories.
+- [Coda-DaVinci](https://arxiv.org/abs/2611.26595): Task-adaptive 3D proxies, simulation and prompting to guide a video generator.
+
+## Benchmarks and evaluation
+
+- [MMMC / TeachQuiz](https://arxiv.org/abs/2510.01174): Educational video benchmark and knowledge-transfer proxy introduced with Show Lab Code2Video.
+- [Code2Video-Compass](https://arxiv.org/abs/2610.28416): General-purpose code video tasks across text, image and video references.
+- [HeyGen Code2Video Benchmark](https://www.heygen.com/research/introducing-code2video-benchmark): Creative briefs rendered with HyperFrames; five-axis motion-design evaluation.
+- [Code2Video-AA](https://artificialanalysis.ai/articles/code2video-aa): Artificial Analysis implementation of the creative-brief evaluation with token and cost reporting.
+- [AVCodeEdit](https://arxiv.org/abs/2611.41298): Audio-video editing benchmark covering requested edits and preservation of untouched content.
+- [DATAREEL](https://arxiv.org/abs/2604.25220): Data table, intent, duration and style reference to executable animated data stories with synchronized subtitles.
+- [Animation2Code](https://arxiv.org/abs/2606.28593): Reconstructs executable web animations from reference video; separates visual appearance from temporal fidelity.
+- [VibeVideoBench](https://arxiv.org/abs/2610.35864): End-to-end agent video-delivery benchmark with audio requirements and no image/video generation models available.
+
+## Video-model comparisons
+
+- [Seedance 2.0](https://seed.bytedance.com/en/blog/official-launch-of-seedance-2-0/): Multimodal video-generation model included as a comparison and potential asset source.
+- [Seedance 2.5](https://seed.bytedance.com/en/seedance2_5): Joint audio-video generation with references and editing; useful for hybrid workflows.
+
+## Related resource collections
+
+- [zsyverse/awesome-code2video](https://github.com/zsyverse/awesome-code2video): Research-oriented list covering papers, benchmarks, training, simulation and production agents.
+- [imjszhang/awesome-code-video](https://github.com/imjszhang/awesome-code-video): Creator-oriented collection of previews, editable examples, shot recipes, styles and reuse notes.
+- [ZanePoe/awesome_ai_video_creation](https://github.com/ZanePoe/awesome_ai_video_creation): Broad creator-tool catalog grouping editors, agents, code-video tools and adjacent media workflows.
+- [wjlgatech/animate-anything](https://github.com/wjlgatech/animate-anything): Animation-stack taxonomy with structured indexes and agent-readable discovery.

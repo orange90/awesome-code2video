@@ -8,3 +8,7 @@ Two original editorial illustrations were generated with the **built-in image_ge
 The cream and orange visual treatment and cat-with-laptop signature follow the article's personal branding. The second image uses the first as a style reference. Original images are included under the repository's MIT license; names of third-party projects remain with their respective owners.
 
 Exact generation prompts are preserved in [illustration-prompts.json](../data/illustration-prompts.json). No fallback API or separately supplied API key was used.
+
+## Upstream project previews
+
+The subsequent gallery expansion adds four unmodified author-published assets, separate from the two original conceptual illustrations above. See the [visual gallery](gallery.md), [media manifest](../data/media.json) and [third-party notices](../THIRD_PARTY_NOTICES.md) for sources, fixed commits, checksums and retained licenses. These previews are not local rendering results and are not relicensed as our original illustrations.

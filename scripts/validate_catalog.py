@@ -4,15 +4,18 @@
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import json
 from pathlib import Path
 import re
 import sys
 from urllib.parse import unquote, urlsplit
 
+from render_catalog import CATEGORIES as CATEGORY_LABELS, expected_outputs
+
 
 ROOT = Path(__file__).resolve().parents[1]
-CATEGORIES = {"foundations", "frameworks", "agents", "models", "hybrid", "benchmarks", "comparisons"}
+CATEGORIES = {row[0] for row in CATEGORY_LABELS}
 
 
 def main() -> int:
@@ -48,6 +51,10 @@ def main() -> int:
             parsed = urlsplit(url)
             if parsed.scheme != "https" or not parsed.netloc or parsed.username or parsed.password:
                 errors.append(f"{item_id}: invalid public HTTPS link {label}")
+        if item.get('profile'):
+            target = (ROOT / urlsplit(item['profile']).path).resolve()
+            if not target.is_relative_to(ROOT) or not target.is_file():
+                errors.append(f'{item_id}: missing local project profile')
         for index, text in enumerate(readmes):
             if item.get("name", "") not in text:
                 errors.append(f"{item_id}: absent from README index {index}")
@@ -68,10 +75,31 @@ def main() -> int:
             local_count += 1
         if "/Users/" in source or "computer://" in source:
             errors.append(f"{file.relative_to(ROOT)}: local-only path in public documentation")
+    media_count = 0
+    media = json.loads((ROOT / 'data/media.json').read_text(encoding='utf-8'))
+    for asset in media['assets']:
+        media_count += 1
+        if asset.get('resource_id') not in ids:
+            errors.append(f"Media {asset.get('id')}: unknown resource")
+        for field in ('file', 'license_file'):
+            target = (ROOT / asset[field]).resolve()
+            if not target.is_relative_to(ROOT) or not target.is_file():
+                errors.append(f"Media {asset.get('id')}: missing {field}")
+        image = (ROOT / asset['file']).resolve()
+        if image.is_relative_to(ROOT) and image.is_file():
+            digest = hashlib.sha256(image.read_bytes()).hexdigest()
+            if digest != asset['sha256']:
+                errors.append(f"Media {asset['id']}: source checksum changed")
+        if not re.fullmatch(r'[0-9a-f]{40}', asset.get('upstream_commit', '')):
+            errors.append(f"Media {asset.get('id')}: missing pinned source commit")
+    for path, expected in expected_outputs().items():
+        if not path.is_file() or path.read_text(encoding='utf-8') != expected:
+            errors.append(f'{path.name}: generated index is stale; run scripts/render_catalog.py')
     if errors:
         print("Validation failed:\n" + "\n".join(f"- {error}" for error in errors))
         return 1
     print(f"Validated {len(ids)} resources and {local_count} local Markdown references.")
+    print(f'Verified {media_count} upstream media checksums and retained license files; generated indexes are current.')
     print("External availability and linked-project execution are outside this check.")
     return 0
 
