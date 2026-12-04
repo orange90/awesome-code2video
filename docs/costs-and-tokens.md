@@ -1,10 +1,25 @@
 # Tokens, costs and workflow comparison
 
-Reviewed on **2026-12-03**. Chinese discussion: [article](article.zh-CN.md). This guide compares billing structures and worked estimates, not matched end-to-end benchmark results.
+Seedance prices reviewed on **2026-12-04**. Chinese discussion: [article](article.zh-CN.md). This guide compares billing structures and worked estimates, not matched end-to-end benchmark results.
 
 For dated model rankings and observed evaluation consumption, see the [six-benchmark comparison (中文)](benchmarks.zh-CN.md). It distinguishes AA total output, Compass mean output, Vibe per-run medians and paper-specific cost scopes.
 
 For a small measured local render, see [Folio](../examples/folio/README.md). It separates the cost of rendering a previously written composition from the unmetered cost of authoring it.
+
+## When to use generated footage
+
+A character performance or location shot can be a separate video asset. Generate that shot, then place it on the code timeline so the product UI, labels and timing can still be revised independently.
+
+需要人物表演或实景氛围镜头时，可以单独生成一段素材，再把它接入代码时间线。后续修改产品截图、字幕或剪辑点时，可以继续沿用这段素材。
+
+<!-- CATALOG:START -->
+
+- [Seedance 2.0](https://seed.bytedance.com/en/blog/official-launch-of-seedance-2-0/) - Multimodal video-generation model included as a comparison and potential asset source. Consider it for a reference-guided footage insert. Keep the resulting clip as a replaceable asset on the code timeline (2026 · Official release).<br>
+  需要按参考素材生成一段插入镜头时可考虑 2.0，把成片作为可替换素材放回代码时间线。
+- [Seedance 2.5](https://seed.bytedance.com/en/seedance2_5) - Joint audio-video generation with references and editing; useful for hybrid workflows. Consider it when an insert needs coordinated picture and sound or a reference-guided edit. Budget for the selected resolution and any video input (2026 · Model page and provider pricing · [article](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) · [pricing](https://www.volcengine.com/docs/82379/1544106)).<br>
+  插入镜头需要声画配合，或要按参考视频改镜头时，可考虑 2.5。预算要同时计入输出分辨率和视频输入。
+
+<!-- CATALOG:END -->
 
 ## What is being generated
 
@@ -36,20 +51,23 @@ Longer footage or higher resolution can increase rendering costs without proport
 
 ## Seedance billing snapshot and worked estimate
 
-Provider: **Volcengine Ark**, mainland China published API rates, **CNY**, Seedance **2.5**. No promotional discount or resource-pack discount is assumed. This is separate from consumer subscriptions and international BytePlus pricing.
+Volcengine Ark published the following online inference rates in mainland China. Prices checked on **2026-12-04**, in CNY per million video tokens, for the standard versions. The rates exclude discounts. [Provider price table](https://www.volcengine.com/docs/82379/1544106#video-generation-models)
 
-| Output setting | No video input | With video input |
-|---|---:|---:|
-| 480p / 720p | CNY 70 per million video tokens | CNY 42 per million video tokens |
-| 1080p | CNY 77 per million video tokens | CNY 46 per million video tokens |
+| Output resolution | 2.0 without video input | 2.0 with video input | 2.5 without video input | 2.5 with video input |
+|---|---:|---:|---:|---:|
+| 480p / 720p | 46 | 28 | 70 | 42 |
+| 1080p | 51 | 31 | 77 | 46 |
+| 4K | 26 | 16 | 31 | 19 |
+
+同样输出 10 秒、1280 × 720、24 fps，且无视频输入时，按下方公式估算约 216,000 个视频 token。按两款标准版的公开价，2.0 约 **9.94 元**，2.5 约 **15.12 元**。表内为每百万视频 token 的单价，每条成片的费用还取决于时长、分辨率和实际用量。
 
 Published estimate: **video tokens ≈ (input-video seconds + output-video seconds) × output width × output height × output fps ÷ 1024**. With video input, minimum-usage rules also apply. Actual usage is the API's **usage.completion_tokens**. [Official prices, formula and minimum-usage rules](https://www.volcengine.com/docs/82379/1544106)
 
 For an explicitly assumed **1280 × 720, 24fps, 10-second output, no video input**:
 
 - Estimated usage: 10 × 1280 × 720 × 24 ÷ 1024 = **216,000 video tokens**.
-- Estimated generation charge: 216,000 ÷ 1,000,000 × CNY 70 = **CNY 15.12**.
-- If five successful calls at those same settings yield one accepted shot, the hypothetical generation total is **CNY 75.60**. Five attempts is an illustrative assumption, not an observed acceptance rate.
+- Estimated charge for Seedance 2.0 is **CNY 9.94** at CNY 46 per million tokens. Seedance 2.5 is **CNY 15.12** at CNY 70 per million.
+- If five successful Seedance 2.5 calls at those same settings yield one accepted shot, the hypothetical generation total is **CNY 75.60**. Five attempts is an illustrative assumption, not an observed acceptance rate.
 
 The provider charges successful generations; a successfully returned shot may still be rejected by its creator. A lower with-video token rate can be offset by input duration and minimum usage. Draft and final-generation steps can be separately billed. Check the current official page before making a production budget.
 

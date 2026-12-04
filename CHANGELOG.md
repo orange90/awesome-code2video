@@ -2,6 +2,8 @@
 
 ## 2026-12-04
 
+- Added bilingual selection notes throughout the catalog, moved generated-footage comparisons and dated Seedance rates into the cost guide, and made the task routes and Folio example the first links in both contents lists.
+
 - Added task-based navigation, evidence and adoption notes on nine selections, and separate resource/correction submission paths.
 - Published two original Folio renders, editable inputs, render measurements and decoded-frame comparison.
 - Made the benchmark table checker read the page’s selected dated snapshot and derive its row counts.

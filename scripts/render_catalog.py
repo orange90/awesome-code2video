@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""Generate bilingual catalog tables and llms.txt from the primary JSON index."""
+"""Generate bilingual catalog entries and llms.txt from the primary JSON index."""
 
 from __future__ import annotations
 
 import argparse
 import json
 from pathlib import Path
-import re
 
 ROOT = Path(__file__).resolve().parents[1]
 START = '<!-- CATALOG:START -->'
@@ -24,48 +23,76 @@ CATEGORIES = [
 ]
 
 
-def catalog_markdown(records: list[dict], chinese: bool) -> str:
-    parts = []
-    for category, en, zh in CATEGORIES:
-        selected = [r for r in records if r['category'] == category]
-        if not selected:
-            continue
-        title = zh if chinese else en
-        columns = ('工作', '时间', '内容', '原始链接与详解') if chinese else ('Work', 'Year', 'Scope', 'Primary links and guide')
-        lines = [f'## {title}', '', '| ' + ' | '.join(columns) + ' |', '|---|---|---|---|']
-        for item in selected:
-            links = [f'[{label}]({url})' for label, url in item['links'].items()]
-            if item.get('profile'):
-                links.append(f'[{"详解" if chinese else "guide (中文)"}]({item["profile"]})')
-            summary = item['summary_zh' if chinese else 'summary_en'].replace('|', '\\|')
-            if note := item.get('selection'):
-                lang = 'zh' if chinese else 'en'
-                summary += '<br>' + note['use_note_' + lang] + ' 〔' + note['evidence_' + lang] + '〕'
-            lines.append(f'| **{item["name"]}** | {item.get("year") or "—"} | {summary} | {" · ".join(links)} |')
-        parts.append('\n'.join(lines))
-    return '\n\n'.join(parts)
+ZH_LINK_LABELS = {
+    'article': '文章', 'code': '源码', 'docs': '文档', 'examples': '示例',
+    'gallery': '作品', 'history': '历史', 'index': '索引', 'leaderboard': '榜单',
+    'license': '许可', 'paper': '论文', 'pricing': '价格', 'proceedings': '会议论文',
+    'project': '项目页', 'release': '发布说明', 'rules': '渲染规则',
+    'template': '模板', 'weights': '权重',
+}
+
+
+def entry_markdown(item: dict, lang: str, *, in_guide: bool = False) -> str:
+    primary, *others = item['links'].items()
+    labels = ZH_LINK_LABELS if lang == 'zh' else {}
+    links = [f'[{labels.get(label, label)}]({url})' for label, url in others]
+    if item.get('profile'):
+        profile = ('../' if in_guide else '') + item['profile']
+        label = '详解' if lang == 'zh' else 'Guide (中文)'
+        links.append(f'[{label}]({profile})')
+    note = item['selection']
+    details = [note['evidence_' + lang], *links]
+    if item.get('year'):
+        details.insert(0, str(item['year']))
+    sources = ' · '.join(details)
+    title = f"- [{item['name']}]({primary[1]})"
+    if lang == 'zh':
+        return f"{title} - {item['summary_zh']}{note['use_note_zh']}（{sources}）"
+    reason = note['use_note_en'].removesuffix('.')
+    return f"{title} - {item['summary_en']} {reason} ({sources})."
+
+
+
+def replace_block(text: str, content: str) -> str:
+    if text.count(START) != 1 or text.count(END) != 1:
+        raise ValueError('Expected one catalog block in each generated document')
+    prefix, rest = text.split(START)
+    _, suffix = rest.split(END)
+    return f'{prefix}{START}\n\n{content}\n\n{END}{suffix}'
 
 
 def expected_outputs() -> dict[Path, str]:
     data = json.loads((ROOT / 'data/resources.json').read_text(encoding='utf-8'))
     records = data['resources']
     related = sum(r['category'] == 'related' for r in records)
-    count = len(records)
+    comparisons = [r for r in records if r['category'] == 'comparisons']
+    core = len(records) - related - len(comparisons)
+    reviewed = data['last_reviewed']
     outputs = {}
-    for file, chinese in [('README.md', False), ('README.zh-CN.md', True)]:
+    for file, lang in [('README.md', 'en'), ('README.zh-CN.md', 'zh')]:
         path = ROOT / file
-        current = path.read_text(encoding='utf-8')
-        if START not in current or END not in current:
-            raise ValueError(f'{file}: managed catalog markers are missing')
-        prefix, rest = current.split(START, 1)
-        _, suffix = rest.split(END, 1)
-        text = prefix + START + '\n\n' + catalog_markdown(records, chinese) + '\n\n' + END + suffix
-        if chinese:
-            text = re.sub(r'\*\*资料核对日期：.*?\*\*', f'**资料核对日期：{data["last_reviewed"]}。共 {count} 项，其中 {related} 项为相关资料库。**', text, count=1)
+        if lang == 'zh':
+            overview = (f'主清单收录 {core} 个工具与研究项目，另附 {related} 个相关资料库。'
+                        f'原始资料核对日期为 {reviewed}。')
         else:
-            text = re.sub(r'\*\*Last reviewed:.*?\*\*.*? Coverage is selective', f'**Last reviewed: {data["last_reviewed"]}.** The collection contains {count} entries: {count-related} project/research resources and {related} related collections. Coverage is selective', text, count=1)
-        text = re.sub(r'Validated \d+ resources', f'Validated {count} resources', text)
-        outputs[path] = text.rstrip() + '\n'
+            overview = (f'The main list covers {core} tools and research projects, followed by '
+                        f'{related} related collections. Catalog sources reviewed on {reviewed}.')
+        parts = [overview]
+        for category, en, zh in CATEGORIES:
+            if category == 'comparisons':
+                continue
+            entries = [entry_markdown(r, lang) for r in records if r['category'] == category]
+            if entries:
+                title = zh if lang == 'zh' else en
+                parts.append(f'## {title}\n\n' + '\n'.join(entries))
+        outputs[path] = replace_block(path.read_text(encoding='utf-8'), '\n\n'.join(parts))
+
+    guide = ROOT / 'docs/costs-and-tokens.md'
+    versions = []
+    for item in comparisons:
+        versions.append(entry_markdown(item, 'en', in_guide=True) + '<br>\n  '
+                        + item['selection']['use_note_zh'])
+    outputs[guide] = replace_block(guide.read_text(encoding='utf-8'), '\n'.join(versions))
     llms = ['# Awesome Code2Video', '',
             '> Curated primary-source resources for programmatic video, code-based generation and agentic production.', '',
             f'Last reviewed: {data["last_reviewed"]}. Metadata and documentation review; not a unified runtime evaluation.', '',
@@ -81,7 +108,7 @@ def expected_outputs() -> dict[Path, str]:
         for item in records:
             if item['category'] == category:
                 url = next(iter(item['links'].values()))
-                llms.append(f'- [{item["name"]}]({url}): {item["summary_en"]}')
+                llms.append(f'- [{item["name"]}]({url}): {item["summary_en"]} {item["selection"]["use_note_en"]}')
     outputs[ROOT / 'llms.txt'] = '\n'.join(llms) + '\n'
     return outputs
 
@@ -99,7 +126,7 @@ def main() -> int:
     if args.check and changed:
         print('Generated indexes need refresh: ' + ', '.join(changed))
         return 1
-    print(('Checked' if args.check else 'Updated') + ' bilingual catalog tables and llms.txt.')
+    print(('Checked' if args.check else 'Updated') + ' bilingual catalog entries and llms.txt.')
     return 0
 
 

@@ -15,6 +15,12 @@
       "links": {
         "project": "https://ffmpeg.org/",
         "docs": "https://ffmpeg.org/documentation.html"
+      },
+      "selection": {
+        "evidence_en": "Official documentation",
+        "evidence_zh": "官方文档",
+        "use_note_en": "When every cut needs the same output format, put the encoding step in a repeatable command.",
+        "use_note_zh": "一批成片要统一分辨率、编码或音轨时，可以把交付规格写成同一条命令。"
       }
     },
     {
@@ -27,6 +33,12 @@
       "links": {
         "code": "https://github.com/Zulko/moviepy",
         "docs": "https://zulko.github.io/moviepy/"
+      },
+      "selection": {
+        "evidence_en": "Official documentation",
+        "evidence_zh": "官方文档",
+        "use_note_en": "If each variant uses a different clip, caption or voice-over, put the edit in a Python function and pass in the assets for each cut.",
+        "use_note_zh": "已有片段、字幕和旁白，要按不同组合批量出片时，可以把剪辑步骤写成 Python 函数，每次传入一组素材。"
       }
     },
     {
@@ -39,6 +51,12 @@
       "links": {
         "project": "https://www.blender.org/",
         "docs": "https://docs.blender.org/api/current/"
+      },
+      "selection": {
+        "evidence_en": "Official documentation",
+        "evidence_zh": "官方文档",
+        "use_note_en": "For a product turntable, script the camera path once and reuse it when the product model changes.",
+        "use_note_zh": "制作产品环绕镜头时，可以用脚本固定相机路径，换一个三维模型就能沿用同一套运镜。"
       }
     },
     {
@@ -95,7 +113,13 @@
         "code": "https://github.com/motion-canvas/motion-canvas",
         "docs": "https://motioncanvas.io/docs/"
       },
-      "date_note": "No first-release date is asserted here."
+      "date_note": "No first-release date is asserted here.",
+      "selection": {
+        "evidence_en": "Official documentation",
+        "evidence_zh": "官方文档",
+        "use_note_en": "Choose it for narrated diagrams when an arrow or label must appear on a particular word. Mark the cues against the recorded narration.",
+        "use_note_zh": "讲解流程图时，如果箭头要对准旁白中的某个词出现，可以先录音，再按语音提示点编排动画。"
+      }
     },
     {
       "id": "hyperframes",
@@ -109,7 +133,13 @@
         "project": "https://hyperframes.studio/",
         "rules": "https://github.com/heygen-com/hyperframes/blob/main/docs/concepts/determinism.mdx"
       },
-      "date_note": "Public GitHub repository created 2026-03-10; not a claim about internal development."
+      "date_note": "Public GitHub repository created 2026-03-10; not a claim about internal development.",
+      "selection": {
+        "evidence_en": "Official documentation",
+        "evidence_zh": "官方文档",
+        "use_note_en": "Start here if your layout already uses HTML and CSS. Check that each animation can show the right state when the renderer seeks to an arbitrary frame.",
+        "use_note_zh": "已有 HTML 和 CSS 版式时可以从这里开始。先检查渲染器跳到任意一帧时，动画能否还原到正确状态。"
+      }
     },
     {
       "id": "remotion-skills",
@@ -121,6 +151,12 @@
       "links": {
         "code": "https://github.com/remotion-dev/skills",
         "docs": "https://www.remotion.dev/docs/agents/skills"
+      },
+      "selection": {
+        "evidence_en": "Official documentation",
+        "evidence_zh": "官方文档",
+        "use_note_en": "Give these instructions to a coding agent that edits an existing Remotion composition. Pick the rules that match the task, such as captions or sequencing.",
+        "use_note_zh": "让编程 Agent 修改现有 Remotion 工程时，可以按任务选用字幕或镜头编排规则。"
       }
     },
     {
@@ -134,7 +170,13 @@
         "paper": "https://arxiv.org/abs/2311.12631",
         "proceedings": "https://openaccess.thecvf.com/content/CVPR2024W/PBDL/papers/Lv_GPT4Motion_Scripting_Physical_Motions_in_Text-to-Video_Generation_via_Blender-Oriented_GPT_CVPRW_2024_paper.pdf"
       },
-      "first_publication": "2023-11-21"
+      "first_publication": "2023-11-21",
+      "selection": {
+        "evidence_en": "Research paper",
+        "evidence_zh": "原始论文",
+        "use_note_en": "Read this when you want the motion of a falling or colliding object to come from a simulation and its appearance from a video model.",
+        "use_note_zh": "希望物体怎么落下、怎么碰撞由模拟控制，画面外观交给视频模型时，可以看论文如何连接这两步。"
+      }
     },
     {
       "id": "logomotion",
@@ -147,7 +189,13 @@
         "paper": "https://arxiv.org/abs/2405.07065"
       },
       "first_publication": "2024-05-11",
-      "date_note": "First arXiv version; the revised paper title differs."
+      "date_note": "First arXiv version; the revised paper title differs.",
+      "selection": {
+        "evidence_en": "Research paper",
+        "evidence_zh": "原始论文",
+        "use_note_en": "Use this study to design a review loop for logo reveals. Compare the rendered movement with the shapes and lettering it should preserve.",
+        "use_note_zh": "做 Logo 出场动画时，可参考论文的视觉反馈方法，逐次检查动画有没有破坏原来的图形和字形。"
+      }
     },
     {
       "id": "theoremexplainagent",
@@ -163,7 +211,13 @@
         "project": "https://tiger-ai-lab.github.io/TheoremExplainAgent/"
       },
       "first_publication": "2025-02-26",
-      "venue": "ACL 2025"
+      "venue": "ACL 2025",
+      "selection": {
+        "evidence_en": "Paper and project page",
+        "evidence_zh": "论文与项目页",
+        "use_note_en": "Study its examples when a proof needs several scenes. Check where each assumption and intermediate step enters the explanation.",
+        "use_note_zh": "一个证明需要分镜讲解时，可以沿作者的例片逐幕检查假设和中间步骤何时引入。"
+      }
     },
     {
       "id": "code2video-showlab",
@@ -201,7 +255,13 @@
         "code": "https://github.com/ostadabbas/MoReGen-Multi-Agent-Motion-Reasoning-Engine"
       },
       "first_publication": "2025-12-03",
-      "date_note": "Code + simulation + rendering; no diffusion stage is required by this entry."
+      "date_note": "Code + simulation + rendering; no diffusion stage is required by this entry.",
+      "selection": {
+        "evidence_en": "Paper and code",
+        "evidence_zh": "论文与代码",
+        "use_note_en": "Use MoReSet when the acceptance criterion is an object's trajectory. Compare the simulated movement with the requested path.",
+        "use_note_zh": "验收条件涉及物体运动轨迹时，可以用 MoReSet 对照要求的路径与实际模拟结果。"
+      }
     },
     {
       "id": "manimtrainer",
@@ -214,7 +274,13 @@
         "paper": "https://arxiv.org/abs/2604.18364"
       },
       "first_publication": "2026-04-20",
-      "availability": "Research paper; check linked artifacts for availability."
+      "availability": "Research paper; check linked artifacts for availability.",
+      "selection": {
+        "evidence_en": "Research paper",
+        "evidence_zh": "原始论文",
+        "use_note_en": "Read the training experiments when deciding whether to add render feedback to a Manim training pipeline.",
+        "use_note_zh": "训练生成 Manim 代码的模型时，可用论文中的实验比较引入渲染反馈后的变化。"
+      }
     },
     {
       "id": "omnilottie",
@@ -229,7 +295,13 @@
       },
       "first_publication": "2026-03-02",
       "venue": "CVPR 2026",
-      "scope_note": "Adjacent structured-animation generation, not a complete film-production system."
+      "scope_note": "Adjacent structured-animation generation, not a complete film-production system.",
+      "selection": {
+        "evidence_en": "Paper and project page",
+        "evidence_zh": "论文与项目页",
+        "use_note_en": "Start with the dataset and author examples when building training pairs for editable vector animation.",
+        "use_note_zh": "准备可编辑矢量动画的训练数据时，可以从 MMLottie-2M 和作者示例了解输入与目标动画如何配对。"
+      }
     },
     {
       "id": "lottiegpt",
@@ -244,7 +316,13 @@
       },
       "first_publication": "2026-04-13",
       "venue": "CVPR 2026",
-      "scope_note": "Adjacent structured-animation generation."
+      "scope_note": "Adjacent structured-animation generation.",
+      "selection": {
+        "evidence_en": "Paper and project page",
+        "evidence_zh": "论文与项目页",
+        "use_note_en": "Study its tokenizer if you need a model to emit vector-animation data that a designer can edit afterward.",
+        "use_note_zh": "目标是让模型交付设计师还能继续修改的矢量动画时，可以研究它如何把 Lottie 表示成可生成的序列。"
+      }
     },
     {
       "id": "sensenova",
@@ -258,7 +336,13 @@
         "weights": "https://huggingface.co/sensenova/SenseNova-6.8-Code2Video"
       },
       "availability": "Open weights; inspect upstream model and code licenses separately.",
-      "scope_note": "Upstream discloses hours-long runs and no systematic benchmark for this release."
+      "scope_note": "Upstream discloses hours-long runs and no systematic benchmark for this release.",
+      "selection": {
+        "evidence_en": "Release repository and weights",
+        "evidence_zh": "发布仓库与权重",
+        "use_note_en": "Start here to experiment with downloadable weights for short-video code generation. Use the release examples to set up your own evaluation.",
+        "use_note_zh": "要用可下载权重做短视频代码生成实验时，可从发布示例起步，再用自己的脚本需求评估效果。"
+      }
     },
     {
       "id": "manimcode",
@@ -271,7 +355,13 @@
         "paper": "https://arxiv.org/abs/2611.08294"
       },
       "first_publication": "2026-11-05",
-      "availability": "Preprint; claims are author-reported, not independently reproduced here."
+      "availability": "Preprint; claims are author-reported, not independently reproduced here.",
+      "selection": {
+        "evidence_en": "Research paper",
+        "evidence_zh": "原始论文",
+        "use_note_en": "Consult the revision trajectories when building training examples that connect an error in a rendered scene to a specific code change.",
+        "use_note_zh": "要教模型修正成片时，可参考论文的修订轨迹，把画面问题和对应的 Manim 代码改动配成训练样本。"
+      }
     },
     {
       "id": "coda-davinci",
@@ -284,7 +374,13 @@
         "paper": "https://arxiv.org/abs/2611.26595"
       },
       "first_publication": "2026-11-19",
-      "availability": "Preprint"
+      "availability": "Preprint",
+      "selection": {
+        "evidence_en": "Research paper",
+        "evidence_zh": "原始论文",
+        "use_note_en": "Read this when a shot needs explicit 3D layout or motion guidance. The paper shows how the choice of proxy depends on the task.",
+        "use_note_zh": "镜头需要明确的三维布局或运动约束时，可以按论文中的任务对照，判断要给视频模型提供哪种三维参考。"
+      }
     },
     {
       "id": "ecovid",
@@ -297,7 +393,13 @@
         "paper": "https://arxiv.org/abs/2611.40472"
       },
       "first_publication": "2026-11-30",
-      "availability": "Recent preprint; no independent reproduction claimed."
+      "availability": "Recent preprint; no independent reproduction claimed.",
+      "selection": {
+        "evidence_en": "Research paper",
+        "evidence_zh": "原始论文",
+        "use_note_en": "Consult the timing and geometry feedback methods when a narrated sequence drifts out of sync or its objects overlap.",
+        "use_note_zh": "制作连续讲解镜头时，如果配音和动作错位，或图形相互遮挡，可以借鉴论文的时间锚点和几何反馈方法。"
+      }
     },
     {
       "id": "mmmc",
@@ -311,7 +413,13 @@
         "code": "https://github.com/showlab/Code2Video"
       },
       "first_publication": "2025-10-01",
-      "scope_note": "TeachQuiz uses model-based evaluation, not a direct human-learning study."
+      "scope_note": "TeachQuiz uses model-based evaluation, not a direct human-learning study.",
+      "selection": {
+        "evidence_en": "Paper and code",
+        "evidence_zh": "论文与代码",
+        "use_note_en": "Use TeachQuiz when evaluating what information a lesson conveys. Treat its quiz score as a proxy when discussing learning outcomes.",
+        "use_note_zh": "想评估教学片传达了多少知识时，可参考 TeachQuiz 的题目与评分，并区分代理指标和真实学生的学习效果。"
+      }
     },
     {
       "id": "compass",
@@ -325,7 +433,13 @@
         "project": "https://code2video-compass.github.io/"
       },
       "first_publication": "2026-10-20",
-      "version_note": "Reviewed v2, revised 2026-11-30: 2,104 tasks and 18 evaluated MLLMs."
+      "version_note": "Reviewed v2, revised 2026-11-30: 2,104 tasks and 18 evaluated MLLMs.",
+      "selection": {
+        "evidence_en": "Paper and project page",
+        "evidence_zh": "论文与项目页",
+        "use_note_en": "Use it to check how a model handles different reference inputs. Compare results on the same task subset and inspect execution success separately.",
+        "use_note_zh": "想知道模型遇到文字、图片或视频参考时表现如何，可在同一任务子集上比较，并单独查看成功执行率。"
+      }
     },
     {
       "id": "heygen-bench",
@@ -339,7 +453,13 @@
       },
       "first_publication": "2026-09-18",
       "scope_note": "Rankings apply to the published task set and judge configuration.",
-      "availability_note": "The official announcement links to Kaggle; direct automated benchmark requests returned HTTP 404 on 2026-12-03, so the announcement is retained as the stable entry point."
+      "availability_note": "The official announcement links to Kaggle; direct automated benchmark requests returned HTTP 404 on 2026-12-03, so the announcement is retained as the stable entry point.",
+      "selection": {
+        "evidence_en": "Author evaluation report",
+        "evidence_zh": "作者评测报告",
+        "use_note_en": "Use the creative briefs and judging axes to design a motion-design review for a HyperFrames project.",
+        "use_note_zh": "给 HyperFrames 短片设计评审表时，可以借用原始创意任务和五个评分维度。"
+      }
     },
     {
       "id": "code2video-aa",
@@ -373,7 +493,13 @@
         "project": "https://avcodeedit.github.io/"
       },
       "first_publication": "2026-11-30",
-      "availability": "Recent preprint"
+      "availability": "Recent preprint",
+      "selection": {
+        "evidence_en": "Paper and project page",
+        "evidence_zh": "论文与项目页",
+        "use_note_en": "Use it for revision tests where the requested change must land and the surrounding audio and shots must stay intact.",
+        "use_note_zh": "验收局部改稿时，可用它分别检查指定内容是否改对，以及相邻镜头和声音是否保留。"
+      }
     },
     {
       "id": "seedance-2",
@@ -386,7 +512,13 @@
         "article": "https://seed.bytedance.com/en/blog/official-launch-of-seedance-2-0/"
       },
       "first_publication": "2026-02-12",
-      "availability": "Closed model/service; inclusion does not imply open-source weights."
+      "availability": "Closed model/service; inclusion does not imply open-source weights.",
+      "selection": {
+        "evidence_en": "Official release",
+        "evidence_zh": "官方发布说明",
+        "use_note_en": "Consider it for a reference-guided footage insert. Keep the resulting clip as a replaceable asset on the code timeline.",
+        "use_note_zh": "需要按参考素材生成一段插入镜头时可考虑 2.0，把成片作为可替换素材放回代码时间线。"
+      }
     },
     {
       "id": "seedance-25",
@@ -401,7 +533,13 @@
         "pricing": "https://www.volcengine.com/docs/82379/1544106"
       },
       "first_publication": "2026-07-31",
-      "availability": "Closed model/service; not a code-video renderer or an open-source model."
+      "availability": "Closed model/service; not a code-video renderer or an open-source model.",
+      "selection": {
+        "evidence_en": "Model page and provider pricing",
+        "evidence_zh": "模型官网与服务商定价",
+        "use_note_en": "Consider it when an insert needs coordinated picture and sound or a reference-guided edit. Budget for the selected resolution and any video input.",
+        "use_note_zh": "插入镜头需要声画配合，或要按参考视频改镜头时，可考虑 2.5。预算要同时计入输出分辨率和视频输入。"
+      }
     },
     {
       "id": "revideo",
@@ -419,7 +557,13 @@
       "discovered_via": [
         "https://github.com/wjlgatech/animate-anything",
         "https://github.com/imjszhang/awesome-code-video"
-      ]
+      ],
+      "selection": {
+        "evidence_en": "Official documentation",
+        "evidence_zh": "官方文档",
+        "use_note_en": "Choose it when an app needs both an interactive React preview and unattended rendering of the same TypeScript scene.",
+        "use_note_zh": "应用需要在 React 里预览，又要在后台渲染同一段 TypeScript 场景时，可以共用一套场景代码。"
+      }
     },
     {
       "id": "editly",
@@ -436,7 +580,13 @@
       "profile": "docs/project-guide.zh-CN.md#editly",
       "discovered_via": [
         "https://github.com/wjlgatech/animate-anything"
-      ]
+      ],
+      "selection": {
+        "evidence_en": "Repository examples",
+        "evidence_zh": "仓库示例",
+        "use_note_en": "Use the example cut lists when your edit is a sequence of supplied clips and transitions that can be described in a configuration file.",
+        "use_note_zh": "已有一组片段，主要工作是排顺序、设转场时，可以从示例剪辑清单改一份配置。"
+      }
     },
     {
       "id": "diffusion-core",
@@ -454,7 +604,13 @@
       "profile": "docs/project-guide.zh-CN.md#diffusion-studio-core",
       "discovered_via": [
         "https://github.com/ZanePoe/awesome_ai_video_creation"
-      ]
+      ],
+      "selection": {
+        "evidence_en": "Official documentation",
+        "evidence_zh": "官方文档",
+        "use_note_en": "Use it to build a timeline editor in the browser. Check the target browsers’ media support and the terms for exporting without a watermark.",
+        "use_note_zh": "开发浏览器内的时间轴编辑器时可用它做合成。先核对目标浏览器的媒体能力与无水印导出条款。"
+      }
     },
     {
       "id": "video-shotcraft",
@@ -496,7 +652,13 @@
       "profile": "docs/project-guide.zh-CN.md#varg-code2video-templates",
       "discovered_via": [
         "https://github.com/imjszhang/awesome-code-video"
-      ]
+      ],
+      "selection": {
+        "evidence_en": "Template index",
+        "evidence_zh": "模板索引",
+        "use_note_en": "Match your source material to a template first, such as a message thread for a chat scene. Check whether that template calls a paid media service.",
+        "use_note_zh": "手里有对话记录时，可先挑聊天场景模板，再核对该模板是否要调用付费素材服务。"
+      }
     },
     {
       "id": "manim-video-agent",
@@ -509,7 +671,13 @@
         "code": "https://github.com/aviasthana1/manim-video-agent"
       },
       "availability": "MIT; alpha developer tool. Upstream documents OpenRouter and Inworld keys; generated Python executes during rendering.",
-      "profile": "docs/project-guide.zh-CN.md#manim-video-agent"
+      "profile": "docs/project-guide.zh-CN.md#manim-video-agent",
+      "selection": {
+        "evidence_en": "Project repository",
+        "evidence_zh": "项目仓库",
+        "use_note_en": "Use it when a narrated lesson needs scene-by-scene revision. Inspect the script and math before retrying an individual scene.",
+        "use_note_zh": "带配音的课程需要分场景返工时，可先核对讲稿与公式，再单独重试有问题的一幕。"
+      }
     },
     {
       "id": "paper2video",
@@ -620,7 +788,13 @@
       "links": {
         "code": "https://github.com/zsyverse/awesome-code2video"
       },
-      "scope_note": "Discovery and organizational reference; individual resources are checked against their own primary sources."
+      "scope_note": "Discovery and organizational reference; individual resources are checked against their own primary sources.",
+      "selection": {
+        "evidence_en": "Upstream catalog",
+        "evidence_zh": "原目录",
+        "use_note_en": "Follow its paper categories when tracing the literature behind a benchmark or training method.",
+        "use_note_zh": "追查某个评测或训练方法的相关论文时，可沿这个目录的研究分类继续读。"
+      }
     },
     {
       "id": "related-code-video",
@@ -632,7 +806,13 @@
       "links": {
         "code": "https://github.com/imjszhang/awesome-code-video"
       },
-      "scope_note": "Discovery and organizational reference; individual resources are checked against their own primary sources."
+      "scope_note": "Discovery and organizational reference; individual resources are checked against their own primary sources.",
+      "selection": {
+        "evidence_en": "Upstream catalog",
+        "evidence_zh": "原目录",
+        "use_note_en": "Browse the previews when you know the shot you want but need an editable example to start from.",
+        "use_note_zh": "已经知道想要的镜头效果时，可先浏览预览，再挑能改源码的示例。"
+      }
     },
     {
       "id": "related-ai-creation",
@@ -644,7 +824,13 @@
       "links": {
         "code": "https://github.com/ZanePoe/awesome_ai_video_creation"
       },
-      "scope_note": "Discovery and organizational reference; individual resources are checked against their own primary sources."
+      "scope_note": "Discovery and organizational reference; individual resources are checked against their own primary sources.",
+      "selection": {
+        "evidence_en": "Upstream catalog",
+        "evidence_zh": "原目录",
+        "use_note_en": "Use it to find tools for the wider production workflow, especially when an edit also needs an asset or an external editor.",
+        "use_note_zh": "制作流程还缺素材工具或外部编辑器时，可以从这里扩展检索范围。"
+      }
     },
     {
       "id": "related-animation",
@@ -656,7 +842,13 @@
       "links": {
         "code": "https://github.com/wjlgatech/animate-anything"
       },
-      "scope_note": "Discovery and organizational reference; individual resources are checked against their own primary sources."
+      "scope_note": "Discovery and organizational reference; individual resources are checked against their own primary sources.",
+      "selection": {
+        "evidence_en": "Upstream catalog",
+        "evidence_zh": "原目录",
+        "use_note_en": "Use its animation-stack categories to locate the layer you need, such as rendering or animation authoring.",
+        "use_note_zh": "拿不准应该找渲染器还是动画创作工具时，可先按技术栈分层定位。"
+      }
     }
   ]
 }

@@ -24,6 +24,7 @@ def main() -> int:
     reviewed = dt.date.fromisoformat(catalog["last_reviewed"])
     ids: set[str] = set()
     readmes = [(ROOT / name).read_text(encoding="utf-8") for name in ("README.md", "README.zh-CN.md")]
+    costs = (ROOT / 'docs/costs-and-tokens.md').read_text(encoding='utf-8')
     for item in catalog["resources"]:
         item_id = item.get("id", "")
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", item_id) or item_id in ids:
@@ -51,18 +52,17 @@ def main() -> int:
             parsed = urlsplit(url)
             if parsed.scheme != "https" or not parsed.netloc or parsed.username or parsed.password:
                 errors.append(f"{item_id}: invalid public HTTPS link {label}")
-        if 'selection' in item:
-            note = item['selection']
-            if not isinstance(note, dict) or any(not isinstance(note.get(key), str) or not note[key].strip()
-                    for key in ('evidence_en', 'evidence_zh', 'use_note_en', 'use_note_zh')):
-                errors.append(f'{item_id}: incomplete bilingual selection note')
+        note = item.get('selection')
+        if not isinstance(note, dict) or any(not isinstance(note.get(key), str) or not note[key].strip()
+                for key in ('evidence_en', 'evidence_zh', 'use_note_en', 'use_note_zh')):
+            errors.append(f'{item_id}: incomplete bilingual selection note')
         if item.get('profile'):
             target = (ROOT / urlsplit(item['profile']).path).resolve()
             if not target.is_relative_to(ROOT) or not target.is_file():
                 errors.append(f'{item_id}: missing local project profile')
-        for index, text in enumerate(readmes):
+        for text in ([costs] if item.get("category") == "comparisons" else readmes):
             if item.get("name", "") not in text:
-                errors.append(f"{item_id}: absent from README index {index}")
+                errors.append(f"{item_id}: absent from published catalog")
 
     local_count = 0
     for file in ROOT.rglob("*.md"):
@@ -97,9 +97,10 @@ def main() -> int:
                 errors.append(f"Media {asset['id']}: source checksum changed")
         if not re.fullmatch(r'[0-9a-f]{40}', asset.get('upstream_commit', '')):
             errors.append(f"Media {asset.get('id')}: missing pinned source commit")
-    for path, expected in expected_outputs().items():
-        if not path.is_file() or path.read_text(encoding='utf-8') != expected:
-            errors.append(f'{path.name}: generated index is stale; run scripts/render_catalog.py')
+    if not errors:
+        for path, expected in expected_outputs().items():
+            if not path.is_file() or path.read_text(encoding='utf-8') != expected:
+                errors.append(f'{path.name}: generated index is stale; run scripts/render_catalog.py')
     if errors:
         print("Validation failed:\n" + "\n".join(f"- {error}" for error in errors))
         return 1
