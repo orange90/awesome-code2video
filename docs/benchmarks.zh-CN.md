@@ -291,6 +291,6 @@ Show Lab 的 Code2Video 由 Planner、Coder、Critic 组织 Manim 教育视频�
 | Animation2Code | [项目页](https://anya-ji.github.io/animation2code-website/)、[代码](https://github.com/anya-ji/animation2code) | [arXiv v2](https://arxiv.org/abs/2606.28593v2) |
 | DATAREEL | [项目页](https://data-reel.github.io/)、[代码](https://github.com/vis-nlp/DataReel) | [arXiv v2](https://arxiv.org/abs/2604.25220v2) |
 
-六张主表共 **76 个模型／设置条目**；不是 76 个互不重复的底座模型。数值与口径保存于 [JSON 快照](../data/benchmarks-2026-12-04.json)。表格由 [render_benchmarks.py](../scripts/render_benchmarks.py) 生成；修改 JSON 后运行 `python3 scripts/render_benchmarks.py`，再运行 `python3 scripts/render_benchmarks.py --check` 检查排序、缺失值、AA 推算与页面一致性。文字说明和历史费用表另外维护。
+主表共 **76 个模型／设置条目**。一个底座可以出现在不同设置或评测中。数值与口径保存于 [JSON 快照](../data/benchmarks-2026-12-04.json)。表格由 [render_benchmarks.py](../scripts/render_benchmarks.py) 生成；修改 JSON 后运行 `python3 scripts/render_benchmarks.py`，再运行 `python3 scripts/render_benchmarks.py --check` 检查排序、缺失值、AA 推算与页面一致性。文字说明和历史费用表另外维护。
 
 新增结果时请保留日期、论文版本、输入设置、Agent harness、统计分母与费用范围；不要把不同快照悄悄合并成一个“最新综合排名”。

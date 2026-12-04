@@ -51,9 +51,16 @@
       "links": {
         "code": "https://github.com/ManimCommunity/manim",
         "docs": "https://docs.manim.community/en/stable/",
-        "history": "https://docs.manim.community/en/stable/faq/installation.html"
+        "history": "https://docs.manim.community/en/stable/faq/installation.html",
+        "examples": "https://docs.manim.community/en/stable/examples.html"
       },
-      "date_note": "2020 denotes the community fork, not the invention of Manim."
+      "date_note": "2020 denotes the community fork, not the invention of Manim.",
+      "selection": {
+        "evidence_en": "Community docs and examples",
+        "evidence_zh": "社区文档与动画示例",
+        "use_note_en": "Use Python to control formulas and geometry. Budget for layout and rendering.",
+        "use_note_zh": "用 Python 控制公式和几何关系，需要自己调布局、渲染。"
+      }
     },
     {
       "id": "remotion",
@@ -65,10 +72,17 @@
       "links": {
         "code": "https://github.com/remotion-dev/remotion",
         "project": "https://www.remotion.dev/",
-        "release": "https://www.remotion.dev/blog/introducing-remotion"
+        "release": "https://www.remotion.dev/blog/introducing-remotion",
+        "license": "https://www.remotion.dev/pricing"
       },
       "first_publication": "2021-02-08",
-      "availability": "Source-available; commercial terms depend on use. Check upstream licensing."
+      "availability": "Source-available; commercial terms depend on use. Check upstream licensing.",
+      "selection": {
+        "evidence_en": "Framework docs and license",
+        "evidence_zh": "官方文档与许可",
+        "use_note_en": "Use React for parameterized variants. Check company licensing for your use.",
+        "use_note_zh": "用 React 批量出不同版本，团队使用前核对公司许可。"
+      }
     },
     {
       "id": "motion-canvas",
@@ -167,7 +181,13 @@
       "first_publication": "2025-10-01",
       "venue": "ICML 2026",
       "date_note": "Preprint uses Generation; proceedings use Creation in the title.",
-      "profile": "docs/project-guide.zh-CN.md#show-lab-code2video"
+      "profile": "docs/project-guide.zh-CN.md#show-lab-code2video",
+      "selection": {
+        "evidence_en": "Paper and author examples",
+        "evidence_zh": "论文与作者样片",
+        "use_note_en": "Choose this to study teaching agents. Verify mathematical claims after rendering.",
+        "use_note_zh": "适合研究教学 Agent，成片中的推导仍需校验。"
+      }
     },
     {
       "id": "moregen",
@@ -329,10 +349,17 @@
       "summary_en": "Artificial Analysis implementation of the creative-brief evaluation with token and cost reporting.",
       "summary_zh": "Artificial Analysis 对创意 brief 评测的独立实施，报告 token 和调用成本。",
       "links": {
-        "article": "https://artificialanalysis.ai/articles/code2video-aa"
+        "article": "https://artificialanalysis.ai/articles/code2video-aa",
+        "leaderboard": "https://artificialanalysis.ai/evaluations/code2video-aa"
       },
       "first_publication": "2026-10-26",
-      "scope_note": "The linked launch snapshot covers 114 tasks and 27 models; not a universal cost estimate."
+      "scope_note": "The linked launch snapshot covers 114 tasks and 27 models; not a universal cost estimate.",
+      "selection": {
+        "evidence_en": "Published leaderboard and methodology",
+        "evidence_zh": "官方榜单与评测方法",
+        "use_note_en": "Use for short brand briefs. Keep the model setting and cost snapshot date.",
+        "use_note_zh": "适合看品牌短片，引用时保留推理设置和价格快照日期。"
+      }
     },
     {
       "id": "avcodeedit",
@@ -446,7 +473,13 @@
       "discovered_via": [
         "https://github.com/imjszhang/awesome-code-video",
         "https://github.com/ZanePoe/awesome_ai_video_creation"
-      ]
+      ],
+      "selection": {
+        "evidence_en": "Author gallery and editable template",
+        "evidence_zh": "作者成片与模板",
+        "use_note_en": "Supply UI screenshots and adapt the camera coordinates.",
+        "use_note_zh": "需要自己的产品截图，还要按界面位置调整镜头。"
+      }
     },
     {
       "id": "varg-templates",
@@ -496,7 +529,13 @@
       "profile": "docs/project-guide.zh-CN.md#paper2video-papertalker",
       "discovered_via": [
         "https://github.com/zsyverse/awesome-code2video"
-      ]
+      ],
+      "selection": {
+        "evidence_en": "Paper and author examples",
+        "evidence_zh": "论文与作者样片",
+        "use_note_en": "Prepare the paper sources required by the pipeline. Check narration and slide order.",
+        "use_note_zh": "按管线要求准备论文源文件，核对讲解、图表与页序。"
+      }
     },
     {
       "id": "datareel",
@@ -515,7 +554,13 @@
       "profile": "docs/project-guide.zh-CN.md#datareel",
       "discovered_via": [
         "https://github.com/zsyverse/awesome-code2video"
-      ]
+      ],
+      "selection": {
+        "evidence_en": "Paper and released benchmark",
+        "evidence_zh": "论文与公开评测",
+        "use_note_en": "Use this to evaluate chart stories. Check data accuracy and subtitle timing.",
+        "use_note_zh": "适合评估动态图表叙事，留意数值与字幕同步。"
+      }
     },
     {
       "id": "animation2code",
@@ -534,7 +579,13 @@
       "version_note": "Reviewed arXiv v2 and project page; reverse direction, video-to-code.",
       "discovered_via": [
         "https://github.com/zsyverse/awesome-code2video"
-      ]
+      ],
+      "selection": {
+        "evidence_en": "Paper and author examples",
+        "evidence_zh": "论文与作者案例",
+        "use_note_en": "Compare reference reconstruction at the same input frame rate.",
+        "use_note_zh": "适合看参考动画还原，比较模型时对齐输入帧率。"
+      }
     },
     {
       "id": "vibevideobench",
@@ -551,7 +602,13 @@
       "version_note": "Reviewed v3, revised 2026-12-01; 239 tasks, one-hour delivery budget.",
       "discovered_via": [
         "https://github.com/zsyverse/awesome-code2video"
-      ]
+      ],
+      "selection": {
+        "evidence_en": "Paper and cost tables",
+        "evidence_zh": "论文与费用表",
+        "use_note_en": "Compare model plus agent harness. API costs omit rendering and human review.",
+        "use_note_zh": "比较对象含模型与 Agent 工具环境，API 费用不含渲染和人工审片。"
+      }
     },
     {
       "id": "related-code2video",

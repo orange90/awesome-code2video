@@ -51,6 +51,11 @@ def main() -> int:
             parsed = urlsplit(url)
             if parsed.scheme != "https" or not parsed.netloc or parsed.username or parsed.password:
                 errors.append(f"{item_id}: invalid public HTTPS link {label}")
+        if 'selection' in item:
+            note = item['selection']
+            if not isinstance(note, dict) or any(not isinstance(note.get(key), str) or not note[key].strip()
+                    for key in ('evidence_en', 'evidence_zh', 'use_note_en', 'use_note_zh')):
+                errors.append(f'{item_id}: incomplete bilingual selection note')
         if item.get('profile'):
             target = (ROOT / urlsplit(item['profile']).path).resolve()
             if not target.is_relative_to(ROOT) or not target.is_file():

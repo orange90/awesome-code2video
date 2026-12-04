@@ -4,6 +4,8 @@ Reviewed on **2026-12-03**. Chinese discussion: [article](article.zh-CN.md). Thi
 
 For dated model rankings and observed evaluation consumption, see the [six-benchmark comparison (中文)](benchmarks.zh-CN.md). It distinguishes AA total output, Compass mean output, Vibe per-run medians and paper-specific cost scopes.
 
+For a small measured local render, see [Folio](../examples/folio/README.md). It separates the cost of rendering a previously written composition from the unmetered cost of authoring it.
+
 ## What is being generated
 
 | Dimension | Code-driven production | Seedance-style model generation |

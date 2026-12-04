@@ -2,7 +2,13 @@
 
 [中文项目详解](project-guide.zh-CN.md) · [Main catalog](../README.md) · [Media notices](../THIRD_PARTY_NOTICES.md)
 
-These are **upstream author previews and method figures**, not videos rendered or benchmarked by this repository. Images are stored locally at their original bytes with pinned source commits, attribution and license files. Click an image for its original size; follow the demonstration links to see motion.
+The entries under Video Shotcraft, Revideo, Show Lab and PaperTalker are **upstream author previews and method figures**, not videos rendered or benchmarked by this repository. Images are stored locally at their original bytes with pinned source commits, attribution and license files. Click an image for its original size; follow the demonstration links to see motion.
+
+## Made here · Folio
+
+[Watch both ten-second cuts, inspect the editable inputs and reproduce the comparison](../examples/folio/README.md). The two original product screens show the same tasks in board and calendar views.
+
+![Folio board and calendar in the same shot](../examples/folio/comparison.png)
 
 ## Product promotion — Video Shotcraft
 

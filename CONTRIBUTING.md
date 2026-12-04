@@ -1,6 +1,8 @@
 # Contributing
 
-Add a primary-source resource or correct a factual error through an issue or pull request.
+Anyone can [recommend a project](https://github.com/orange90/awesome-code2video/issues/new?template=resource.md) or [correct a price or result](https://github.com/orange90/awesome-code2video/issues/new?template=correction.md). Chinese or English is welcome. A useful nomination has a primary link, a reason to choose the project and one example. The maintainers can prepare the bilingual record.
+
+For a direct catalog pull request, follow the steps below. For a featured selection, supply `selection.evidence_en/zh` and `selection.use_note_en/zh`. Distinguish a local run, a published sample, documentation and a paper result. Only use a local-run label when you can link the inputs, outputs and environment.
 
 1. Update **data/resources.json** with a stable unique ID, category, concise English and Chinese descriptions, and primary links.
 2. Prefer an author-maintained repository, official documentation, paper, conference proceedings or provider pricing page. Do not invent a code URL when only a paper is available.
@@ -15,3 +17,5 @@ For pricing corrections, include provider, model ID or family, region, currency,
 For link corrections, provide the canonical replacement and explain redirects or access restrictions. A blocked HTTP request alone does not establish that a research project is unavailable.
 
 For upstream images, include the original source URL, pinned commit, local path, license, retained license file and SHA-256 checksum in **data/media.json**. Update **THIRD_PARTY_NOTICES.md**. Identify author previews separately from local renders and conceptual illustrations. Do not redistribute media when the applicable permission is unclear; link to its original page instead.
+
+For a new benchmark snapshot, keep the old dated JSON and add a new file following the same schema. Switch the snapshot links in the comparison page, update its methodology and historical commentary, and add matching table markers for new benchmarks. Run `python3 scripts/render_benchmarks.py` then `python3 scripts/render_benchmarks.py --check`. The checker derives the date, group count, row count and AA task denominator from the selected snapshot.

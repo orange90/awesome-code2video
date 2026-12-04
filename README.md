@@ -1,24 +1,32 @@
 # Awesome Code2Video
 
-A curated guide to **programmatic video, video as code, code-based video generation and agentic video production**: frameworks, research, models, benchmarks and production economics.
+Choose a way to make editable videos with code, from a product launch to a math lesson. Start with a finished example, open its source, then check the production requirements.
 
-[简体中文](README.zh-CN.md) · [Visual gallery](docs/gallery.md) · [Project guide (中文)](docs/project-guide.zh-CN.md) · [Related lists](docs/related-lists.md) · [Chinese explainer](docs/article.zh-CN.md) · [Timeline](docs/timeline.md) · [Costs and tokens](docs/costs-and-tokens.md) · [Benchmark comparison (中文)](docs/benchmarks.zh-CN.md) · [Structured catalog](data/resources.json)
+[简体中文](README.zh-CN.md) · [Project gallery](docs/gallery.md) · [Timeline](docs/timeline.md) · [Costs and tokens](docs/costs-and-tokens.md) · [Research guide (中文)](docs/article.zh-CN.md)
 
-**Last reviewed: 2026-12-03.** The collection contains 41 entries: 37 project/research resources and 4 related collections. Coverage is selective, with primary links and scope notes. The catalog distinguishes tools, research, open weights and closed-model comparisons. Inclusion does not change an upstream license.
+## Choose a route
 
-## See the projects
+| What are you making? | Watch or compare | Source or protocol | What to check first |
+|---|---|---|---|
+| Product launch or UI update | [Shotcraft gallery](https://vincentwei1021.github.io/video-shotcraft/) | [Editable shot template](https://github.com/Vincentwei1021/video-shotcraft/tree/main/template) | Bring screenshots and brand assets. Adjust camera positions to your UI and check [Remotion licensing](https://www.remotion.dev/pricing). |
+| Math or science explainer | [Manim animations with code](https://docs.manim.community/en/stable/examples.html) | [Manim](https://github.com/ManimCommunity/manim) · [Show Lab education agent](https://github.com/showlab/Code2Video) | Use Manim for precise notation. Check the argument and labels in the rendered lesson. |
+| An agent that delivers a finished video | [Nine systems compared (中文)](docs/benchmarks.zh-CN.md#vibevideobench) | [VibeVideoBench protocol and results](https://arxiv.org/html/2610.35864v3) | Compare playable delivery, quality and API cost under the same task and tool budget. |
 
-![Upstream Video Shotcraft motion previews](assets/upstream/shotcraft.webp)
+## One brief, two cuts
 
-Original author preview from Video Shotcraft, retained under Apache-2.0. [Browse the gallery and method figures](docs/gallery.md) · [Read nine project walkthroughs (中文)](docs/project-guide.zh-CN.md) · [Media attribution and licenses](THIRD_PARTY_NOTICES.md)
+**Folio** is our ten-second product update for a fictional task manager. The revision swaps a board for a weekly calendar. Both cuts use the same opening and closing shots.
 
-## Start here
+![Two renders side by side. The original uses a mint task board and the revision uses an apricot calendar.](examples/folio/comparison.png)
 
-- **Build a video with web technologies:** start with [Remotion](https://www.remotion.dev/) or [HyperFrames](https://github.com/heygen-com/hyperframes), then follow the respective official agent guidance.
-- **Explain mathematical or algorithmic relationships:** start with [Manim](https://docs.manim.community/en/stable/) and the educational-agent papers.
-- **Understand the research progression:** read [LogoMotion](https://arxiv.org/abs/2405.07065), [TheoremExplainAgent](https://aclanthology.org/2025.acl-long.332/), then [Code2Video](https://arxiv.org/abs/2510.01174).
-- **Evaluate complete output:** separate execution success, visual design, temporal coherence, factual correctness and editing fidelity. See the [six-benchmark comparison with rankings, token use and costs (中文)](docs/benchmarks.zh-CN.md).
-- **Choose between code and a video model:** read the [cost and workflow comparison](docs/costs-and-tokens.md). A hybrid pipeline can use both.
+[Play the side-by-side preview](examples/folio/comparison.webp) · [Download both cuts and reproduce the edit](examples/folio/README.md) · [Editable renderer](examples/folio/render.py)
+
+## Contents
+
+[Foundations](#foundations) · [Frameworks](#video-frameworks-and-agent-tools) · [Templates](#templates-and-shot-recipes) · [Agents](#generation-and-production-agents) · [Models](#training-and-structured-animation-models) · [Hybrid production](#physics-simulation-and-codepixel-hybrids) · [Benchmarks](#benchmarks-and-evaluation) · [Video models](#video-model-comparisons) · [Related lists](#related-resource-collections)
+
+[Compare six benchmarks (中文)](docs/benchmarks.zh-CN.md) · [Project walkthroughs (中文)](docs/project-guide.zh-CN.md) · [Browse the JSON catalog](data/resources.json) · [Suggest a resource](https://github.com/orange90/awesome-code2video/issues/new?template=resource.md) · [Correct a result or price](https://github.com/orange90/awesome-code2video/issues/new?template=correction.md)
+
+**Last reviewed: 2026-12-03.** The collection contains 41 entries: 37 project/research resources and 4 related collections. Coverage is selective, with primary links and scope notes. The catalog distinguishes tools, research, open weights and closed-model comparisons. Inclusion does not change an upstream license. Benchmarks have a [separate snapshot date](docs/benchmarks.zh-CN.md).
 
 ## Terminology and scope
 
@@ -37,13 +45,13 @@ The core production loop is: brief → storyboard → program → render → vis
 | **FFmpeg** | — | Media processing, encoding and compositing infrastructure. | [project](https://ffmpeg.org/) · [docs](https://ffmpeg.org/documentation.html) |
 | **MoviePy** | — | Python video editing and composition automation. | [code](https://github.com/Zulko/moviepy) · [docs](https://zulko.github.io/moviepy/) |
 | **Blender** | — | Scriptable 3D scenes, animation, rendering and simulation. | [project](https://www.blender.org/) · [docs](https://docs.blender.org/api/current/) |
-| **Manim Community** | 2020 | Programmatic mathematical animation; the community fork formed in 2020. | [code](https://github.com/ManimCommunity/manim) · [docs](https://docs.manim.community/en/stable/) · [history](https://docs.manim.community/en/stable/faq/installation.html) |
+| **Manim Community** | 2020 | Programmatic mathematical animation; the community fork formed in 2020.<br>Use Python to control formulas and geometry. Budget for layout and rendering. 〔Community docs and examples〕 | [code](https://github.com/ManimCommunity/manim) · [docs](https://docs.manim.community/en/stable/) · [history](https://docs.manim.community/en/stable/faq/installation.html) · [examples](https://docs.manim.community/en/stable/examples.html) |
 
 ## Video frameworks and agent tools
 
 | Work | Year | Scope | Primary links and guide |
 |---|---|---|---|
-| **Remotion** | 2021 | React-based video compositions, preview, rendering and applications. | [code](https://github.com/remotion-dev/remotion) · [project](https://www.remotion.dev/) · [release](https://www.remotion.dev/blog/introducing-remotion) |
+| **Remotion** | 2021 | React-based video compositions, preview, rendering and applications.<br>Use React for parameterized variants. Check company licensing for your use. 〔Framework docs and license〕 | [code](https://github.com/remotion-dev/remotion) · [project](https://www.remotion.dev/) · [release](https://www.remotion.dev/blog/introducing-remotion) · [license](https://www.remotion.dev/pricing) |
 | **Motion Canvas** | — | TypeScript generator-based vector animations with voice-over synchronization. | [code](https://github.com/motion-canvas/motion-canvas) · [docs](https://motioncanvas.io/docs/) |
 | **HyperFrames** | 2026 | HTML/CSS/media and seekable animations rendered to deterministic video; agent and Studio workflows. | [code](https://github.com/heygen-com/hyperframes) · [project](https://hyperframes.studio/) · [rules](https://github.com/heygen-com/hyperframes/blob/main/docs/concepts/determinism.mdx) |
 | **Remotion Agent Skills** | 2026 | Official guidance for coding agents working in Remotion projects. | [code](https://github.com/remotion-dev/skills) · [docs](https://www.remotion.dev/docs/agents/skills) |
@@ -55,7 +63,7 @@ The core production loop is: brief → storyboard → program → render → vis
 
 | Work | Year | Scope | Primary links and guide |
 |---|---|---|---|
-| **Video Shotcraft** | — | Product-promo workflow and reusable Remotion shot recipes, previews and editable delivery tools for coding agents. | [code](https://github.com/Vincentwei1021/video-shotcraft) · [gallery](https://vincentwei1021.github.io/video-shotcraft/) · [template](https://github.com/Vincentwei1021/video-shotcraft/tree/main/template) · [guide (中文)](docs/project-guide.zh-CN.md#video-shotcraft) |
+| **Video Shotcraft** | — | Product-promo workflow and reusable Remotion shot recipes, previews and editable delivery tools for coding agents.<br>Supply UI screenshots and adapt the camera coordinates. 〔Author gallery and editable template〕 | [code](https://github.com/Vincentwei1021/video-shotcraft) · [gallery](https://vincentwei1021.github.io/video-shotcraft/) · [template](https://github.com/Vincentwei1021/video-shotcraft/tree/main/template) · [guide (中文)](docs/project-guide.zh-CN.md#video-shotcraft) |
 | **varg code2video templates** | — | Agent-readable HTML/Canvas/WebGL/Python templates; local rendering and separately billed generative-footage routes. | [code](https://github.com/vargHQ/code2video-templates) · [index](https://github.com/vargHQ/code2video-templates/blob/master/AGENTS.md) · [guide (中文)](docs/project-guide.zh-CN.md#varg-code2video-templates) |
 
 ## Generation and production agents
@@ -64,10 +72,10 @@ The core production loop is: brief → storyboard → program → render → vis
 |---|---|---|---|
 | **LogoMotion** | 2024 | Visually grounded code synthesis and repair for editable logo animation. | [paper](https://arxiv.org/abs/2405.07065) |
 | **TheoremExplainAgent** | 2025 | Planning and Manim code generation for long-form theorem explanations; TheoremExplainBench. | [paper](https://arxiv.org/abs/2502.19400) · [proceedings](https://aclanthology.org/2025.acl-long.332/) · [code](https://github.com/TIGER-AI-Lab/TheoremExplainAgent) · [project](https://tiger-ai-lab.github.io/TheoremExplainAgent/) |
-| **Code2Video — Show Lab** | 2025 | Planner/Coder/Critic workflow for educational Manim videos with targeted repairs. | [paper](https://arxiv.org/abs/2510.01174) · [proceedings](https://proceedings.mlr.press/v306/chen26bx.html) · [code](https://github.com/showlab/Code2Video) · [project](https://showlab.github.io/Code2Video/) · [guide (中文)](docs/project-guide.zh-CN.md#show-lab-code2video) |
+| **Code2Video — Show Lab** | 2025 | Planner/Coder/Critic workflow for educational Manim videos with targeted repairs.<br>Choose this to study teaching agents. Verify mathematical claims after rendering. 〔Paper and author examples〕 | [paper](https://arxiv.org/abs/2510.01174) · [proceedings](https://proceedings.mlr.press/v306/chen26bx.html) · [code](https://github.com/showlab/Code2Video) · [project](https://showlab.github.io/Code2Video/) · [guide (中文)](docs/project-guide.zh-CN.md#show-lab-code2video) |
 | **EcoVid** | 2026 | Speech timing anchors, geometry feedback and cache-aware context management across video frameworks. | [paper](https://arxiv.org/abs/2611.40472) |
 | **Manim Video Agent** | — | Markdown brief to planned, reviewed, rendered and narrated Manim scenes with per-scene retries. | [code](https://github.com/aviasthana1/manim-video-agent) · [guide (中文)](docs/project-guide.zh-CN.md#manim-video-agent) |
-| **Paper2Video / PaperTalker** | 2025 | Scientific-paper presentation pipeline and benchmark: slides, subtitles, cursor alignment, speech and optional talking head. | [paper](https://arxiv.org/abs/2510.05096) · [code](https://github.com/showlab/Paper2Video) · [project](https://showlab.github.io/Paper2Video/) · [guide (中文)](docs/project-guide.zh-CN.md#paper2video-papertalker) |
+| **Paper2Video / PaperTalker** | 2025 | Scientific-paper presentation pipeline and benchmark: slides, subtitles, cursor alignment, speech and optional talking head.<br>Prepare the paper sources required by the pipeline. Check narration and slide order. 〔Paper and author examples〕 | [paper](https://arxiv.org/abs/2510.05096) · [code](https://github.com/showlab/Paper2Video) · [project](https://showlab.github.io/Paper2Video/) · [guide (中文)](docs/project-guide.zh-CN.md#paper2video-papertalker) |
 
 ## Training and structured animation models
 
@@ -94,11 +102,11 @@ The core production loop is: brief → storyboard → program → render → vis
 | **MMMC / TeachQuiz** | 2025 | Educational video benchmark and knowledge-transfer proxy introduced with Show Lab Code2Video. | [paper](https://arxiv.org/abs/2510.01174) · [code](https://github.com/showlab/Code2Video) |
 | **Code2Video-Compass** | 2026 | General-purpose code video tasks across text, image and video references. | [paper](https://arxiv.org/abs/2610.28416) · [project](https://code2video-compass.github.io/) |
 | **HeyGen Code2Video Benchmark** | 2026 | Creative briefs rendered with HyperFrames; five-axis motion-design evaluation. | [article](https://www.heygen.com/research/introducing-code2video-benchmark) |
-| **Code2Video-AA** | 2026 | Artificial Analysis implementation of the creative-brief evaluation with token and cost reporting. | [article](https://artificialanalysis.ai/articles/code2video-aa) |
+| **Code2Video-AA** | 2026 | Artificial Analysis implementation of the creative-brief evaluation with token and cost reporting.<br>Use for short brand briefs. Keep the model setting and cost snapshot date. 〔Published leaderboard and methodology〕 | [article](https://artificialanalysis.ai/articles/code2video-aa) · [leaderboard](https://artificialanalysis.ai/evaluations/code2video-aa) |
 | **AVCodeEdit** | 2026 | Audio-video editing benchmark covering requested edits and preservation of untouched content. | [paper](https://arxiv.org/abs/2611.41298) · [project](https://avcodeedit.github.io/) |
-| **DATAREEL** | 2026 | Data table, intent, duration and style reference to executable animated data stories with synchronized subtitles. | [paper](https://arxiv.org/abs/2604.25220) · [code](https://github.com/vis-nlp/DataReel) · [project](https://data-reel.github.io/) · [guide (中文)](docs/project-guide.zh-CN.md#datareel) |
-| **Animation2Code** | 2026 | Reconstructs executable web animations from reference video; separates visual appearance from temporal fidelity. | [paper](https://arxiv.org/abs/2606.28593) · [code](https://github.com/anya-ji/animation2code) · [project](https://anya-ji.github.io/animation2code-website/) |
-| **VibeVideoBench** | 2026 | End-to-end agent video-delivery benchmark with audio requirements and no image/video generation models available. | [paper](https://arxiv.org/abs/2610.35864) |
+| **DATAREEL** | 2026 | Data table, intent, duration and style reference to executable animated data stories with synchronized subtitles.<br>Use this to evaluate chart stories. Check data accuracy and subtitle timing. 〔Paper and released benchmark〕 | [paper](https://arxiv.org/abs/2604.25220) · [code](https://github.com/vis-nlp/DataReel) · [project](https://data-reel.github.io/) · [guide (中文)](docs/project-guide.zh-CN.md#datareel) |
+| **Animation2Code** | 2026 | Reconstructs executable web animations from reference video; separates visual appearance from temporal fidelity.<br>Compare reference reconstruction at the same input frame rate. 〔Paper and author examples〕 | [paper](https://arxiv.org/abs/2606.28593) · [code](https://github.com/anya-ji/animation2code) · [project](https://anya-ji.github.io/animation2code-website/) |
+| **VibeVideoBench** | 2026 | End-to-end agent video-delivery benchmark with audio requirements and no image/video generation models available.<br>Compare model plus agent harness. API costs omit rendering and human review. 〔Paper and cost tables〕 | [paper](https://arxiv.org/abs/2610.35864) |
 
 ## Video-model comparisons
 
@@ -123,24 +131,6 @@ The core production loop is: brief → storyboard → program → render → vis
 Read the [dated timeline](docs/timeline.md). The conceptual capability curve depicts an expansion of automatically completed production tasks, not a measured quality index. AI-assisted coding and render feedback entered progressively.
 
 [Capability timeline](assets/01-capability-timeline.png) · [Code and pixel routes](assets/02-two-routes.png) · [Image provenance and prompts](docs/illustrations.md)
-
-## Quick start
-
-Read the catalog directly on GitHub, or clone the documentation and run its local validator:
-
-```bash
-git clone https://github.com/orange90/awesome-code2video.git
-cd awesome-code2video
-python3 scripts/validate_catalog.py
-```
-
-Prerequisite for the validator: Python 3.10 or newer. No package installation or API key is required. Expected output includes **Validated 41 resources** and a successful local Markdown-reference check. To update a local checkout, run **git pull --ff-only**. To remove it, delete the cloned directory after preserving any local edits. If Python is unavailable, read the Markdown and JSON files directly on GitHub.
-
-## Use the catalog
-
-Browse this README or open [resources.json](data/resources.json). Each record carries its category, primary links, a short bilingual scope description, and date or availability notes where needed.
-
-For a local metadata and relative-link check, run **python3 scripts/validate_catalog.py** from the repository root. It uses the Python standard library, requires no API keys, and does not install or execute any linked project. Expected result: a catalog count and a successful local-reference check. External availability is a separate check.
 
 ## Evidence and maintenance
 

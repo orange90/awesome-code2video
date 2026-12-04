@@ -1,23 +1,13 @@
 ---
-name: Resource or correction
-about: Suggest a primary-source resource or fix a catalog entry
+name: Recommend a resource / 推荐项目
+about: Share a project, a reason to use it and an example
 title: ''
-labels: ''
-assignees: ''
 ---
 
-## Resource
+**Project and primary link / 项目与原始链接**
 
-Name and primary URL:
+**Where would you use it? / 你会在什么场景选它？**
 
-## Contribution
+**Example and evidence / 一个例子与推荐依据**
 
-What does it contribute to code-driven video production? Which category fits?
-
-## Evidence
-
-Publication/release date, source passage, availability or license details where relevant:
-
-## Correction
-
-If correcting a claim or price, include the current entry, proposed text, exact conditions and official source.
+A demo, editable source, sample output or paper result is helpful. Tell us whether you tried it, reviewed an author example or read the documentation. English or Chinese is fine. 任选中文或英文填写即可。

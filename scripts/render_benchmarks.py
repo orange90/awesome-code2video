@@ -4,11 +4,12 @@
 from __future__ import annotations
 
 import argparse
+from datetime import date
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / 'data/benchmarks-2026-12-04.json'
 PAGE = ROOT / 'docs/benchmarks.zh-CN.md'
 
 
@@ -23,13 +24,24 @@ def display(value: object, fmt: str) -> str:
     return str(value).replace('|', '\\|')
 
 
-def expected_page() -> str:
-    data = json.loads(DATA.read_text(encoding='utf-8'))
-    assert data['snapshot_date'] == '2026-12-04'
+def expected_page() -> tuple[str, int, int]:
+    page = PAGE.read_text(encoding='utf-8')
+    refs = set(re.findall(r'\(\.\./data/benchmarks-(\d{4}-\d{2}-\d{2})\.json\)', page))
+    if len(refs) != 1:
+        raise ValueError('The comparison page must link one dated snapshot consistently')
+    stamp = date.fromisoformat(refs.pop()).isoformat()
+    data = json.loads((ROOT / 'data' / f'benchmarks-{stamp}.json').read_text(encoding='utf-8'))
+    assert data['snapshot_date'] == stamp
+    page, changed = re.subn(r'(?<=\*\*核对日期：)\d{4}-\d{2}-\d{2}', stamp, page, count=1)
+    assert changed == 1
     assert data['is_original_benchmark_run'] is False
     groups = data['benchmarks']
-    assert len({g['id'] for g in groups}) == len(groups) == 6
-    page = PAGE.read_text(encoding='utf-8')
+    ids = {g['id'] for g in groups}
+    assert groups and len(ids) == len(groups)
+    assert set(re.findall(r'<!-- BENCH:([\w-]+):START -->', page)) == ids
+    total = sum(len(g['rows']) for g in groups)
+    page, changed = re.subn(r'主表共 \*\*\d+ 个模型／设置条目\*\*', f'主表共 **{total} 个模型／设置条目**', page)
+    assert changed == 1
     for group in groups:
         rows, columns = group['rows'], group['columns']
         assert rows and len({r['model'] for r in rows}) == len(rows)
@@ -40,12 +52,12 @@ def expected_page() -> str:
                 if key.endswith('_usd') and value is not None:
                     assert isinstance(value, (int, float)) and value >= 0
         if group['id'] == 'aa':
-            assert [r['rank'] for r in rows] == list(range(1, 31))
+            assert [r['rank'] for r in rows] == list(range(1, len(rows) + 1))
             for row in rows:
                 counts = row['raw_token_counts']
                 if counts:
                     assert row['output_total_tokens'] == counts['answer'] + counts['reasoning']
-                    assert row['mean_output_k'] == row['output_total_tokens'] / 114 / 1000
+                    assert row['mean_output_k'] == row['output_total_tokens'] / group['task_count'] / 1000
         elif group['id'] == 'compass':
             assert [r['average_rank'] for r in rows] == sorted(r['average_rank'] for r in rows)
         elif group['id'] == 'vibe':
@@ -64,20 +76,20 @@ def expected_page() -> str:
         before, rest = page.split(start)
         _, after = rest.split(end)
         page = before + start + '\n\n' + '\n'.join(table) + '\n\n' + end + after
-    return page
+    return page, len(groups), total
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true')
     args = parser.parse_args()
-    expected = expected_page()
+    expected, groups, total = expected_page()
     if args.check and PAGE.read_text(encoding='utf-8') != expected:
         print('Benchmark tables are stale; run python3 scripts/render_benchmarks.py')
         return 1
     if not args.check:
         PAGE.write_text(expected, encoding='utf-8')
-    print('Validated 6 benchmark snapshots, 76 rows and generated table consistency.')
+    print(f'Validated {groups} benchmarks, {total} rows and generated table consistency.')
     return 0
 
 

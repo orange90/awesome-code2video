@@ -38,6 +38,9 @@ def catalog_markdown(records: list[dict], chinese: bool) -> str:
             if item.get('profile'):
                 links.append(f'[{"详解" if chinese else "guide (中文)"}]({item["profile"]})')
             summary = item['summary_zh' if chinese else 'summary_en'].replace('|', '\\|')
+            if note := item.get('selection'):
+                lang = 'zh' if chinese else 'en'
+                summary += '<br>' + note['use_note_' + lang] + ' 〔' + note['evidence_' + lang] + '〕'
             lines.append(f'| **{item["name"]}** | {item.get("year") or "—"} | {summary} | {" · ".join(links)} |')
         parts.append('\n'.join(lines))
     return '\n\n'.join(parts)
@@ -69,6 +72,7 @@ def expected_outputs() -> dict[Path, str]:
             'Repository: https://github.com/orange90/awesome-code2video',
             'Structured catalog: https://github.com/orange90/awesome-code2video/blob/main/data/resources.json',
             'Visual guide: https://github.com/orange90/awesome-code2video/blob/main/docs/gallery.md',
+            'Locally rendered revision example: https://github.com/orange90/awesome-code2video/tree/main/examples/folio',
             'Chinese project guide: https://github.com/orange90/awesome-code2video/blob/main/docs/project-guide.zh-CN.md',
             'Benchmark comparison: https://github.com/orange90/awesome-code2video/blob/main/docs/benchmarks.zh-CN.md', '',
             'Text/vision and provider video tokens are distinct billing units. Check upstream licenses, dependencies and dated pricing.']

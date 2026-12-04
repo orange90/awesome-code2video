@@ -2,6 +2,10 @@
 
 ## 2026-12-04
 
+- Added task-based navigation, evidence and adoption notes on nine selections, and separate resource/correction submission paths.
+- Published two original Folio renders, editable inputs, render measurements and decoded-frame comparison.
+- Made the benchmark table checker read the page’s selected dated snapshot and derive its row counts.
+
 - Added a Chinese comparison of six code-video benchmarks, with 76 model/setting rows and original source links.
 - Separated metric rankings, input settings, agent harnesses, token aggregation and dated API-cost scopes.
 - Added a structured dated snapshot, reproducible table rendering and CI consistency checks.
