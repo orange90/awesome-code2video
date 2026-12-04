@@ -2,7 +2,7 @@
 
 收录 **程序化视频、视频即代码、代码驱动的视频生成和 Agent 视频制作** 的框架、论文、模型、评测与费用资料。
 
-[English](README.md) · [项目图文导览](docs/project-guide.zh-CN.md) · [作品预览](docs/gallery.md) · [同类资料库](docs/related-lists.md) · [知乎长文](docs/article.zh-CN.md) · [时间线](docs/timeline.md) · [token 与费用](docs/costs-and-tokens.md) · [结构化目录](data/resources.json)
+[English](README.md) · [项目图文导览](docs/project-guide.zh-CN.md) · [作品预览](docs/gallery.md) · [同类资料库](docs/related-lists.md) · [知乎长文](docs/article.zh-CN.md) · [时间线](docs/timeline.md) · [token 与费用](docs/costs-and-tokens.md) · [模型排名与评测对比](docs/benchmarks.zh-CN.md) · [结构化目录](data/resources.json)
 
 **资料核对日期：2026-12-03。共 41 项，其中 4 项为相关资料库。** 条目按用途分类，并附原始链接。开放权重、可见源码、论文研究和闭源视频模型分别标注；各项目的使用权限以原项目许可为准。
 
@@ -17,7 +17,7 @@
 - **网页动效、产品界面、品牌模板：** 阅读 Remotion、HyperFrames 及其官方 Agent 指南。
 - **数学、算法与知识解释：** 从 Manim 入手，再看 TheoremExplainAgent、Code2Video。
 - **想理解 AI 引入后的变化：** 按 LogoMotion → TheoremExplainAgent → Code2Video 的顺序阅读。
-- **想判断视频做得怎样：** 分开检查运行成功、画面设计、时序、知识正确性和修改保留情况。
+- **想判断视频做得怎样：** 阅读[六套 benchmark 的模型排名、评测方式、token 与费用对比](docs/benchmarks.zh-CN.md)，分开检查运行成功、画面设计、时序和知识正确性。
 - **想和 Seedance 比较：** 阅读费用说明与长文。两种路线可以在同一个工程中配合使用。
 
 ## 名称与范围

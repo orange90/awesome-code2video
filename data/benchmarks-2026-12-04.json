@@ -1,0 +1,1166 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-04",
+  "is_original_benchmark_run": false,
+  "missing_value": null,
+  "missing_value_note": "Not recovered from the checked original sources; never zero or an estimated current API bill.",
+  "currency": "USD",
+  "benchmarks": [
+    {
+      "id": "aa",
+      "title": "Code2Video-AA",
+      "columns": [
+        {
+          "key": "rank",
+          "label": "原榜序号",
+          "format": "text"
+        },
+        {
+          "key": "model",
+          "label": "模型／推理设置",
+          "format": "text"
+        },
+        {
+          "key": "elo",
+          "label": "Elo ± 原榜区间",
+          "format": "text"
+        },
+        {
+          "key": "output_total_tokens",
+          "label": "整套输出 token",
+          "format": "integer"
+        },
+        {
+          "key": "mean_output_k",
+          "label": "输出 K／任务¹",
+          "format": "one"
+        },
+        {
+          "key": "mean_api_usd",
+          "label": "API $／任务²",
+          "format": "four"
+        }
+      ],
+      "rows": [
+        {
+          "rank": 1,
+          "model": "Claude Opus 5.5 (Max, Default Fallback)",
+          "elo": "1536 ± 26",
+          "output_total_tokens": 17345587,
+          "mean_output_k": 152.15427192982455,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 1002682,
+            "answer": 1357532,
+            "reasoning": 15988055,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 2,
+          "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
+          "elo": "1443 ± 24",
+          "output_total_tokens": 20099374,
+          "mean_output_k": 176.31029824561404,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 993530,
+            "answer": 1143450,
+            "reasoning": 18955924,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 3,
+          "model": "GPT-6 Astra (Max)",
+          "elo": "1427 ± 24",
+          "output_total_tokens": 3564571,
+          "mean_output_k": 31.26816666666667,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 654130,
+            "answer": 969082,
+            "reasoning": 2595489,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 4,
+          "model": "GPT-6.1 Sol (Max)",
+          "elo": "1369 ± 23",
+          "output_total_tokens": 3457446,
+          "mean_output_k": 30.328473684210525,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 654130,
+            "answer": 965577,
+            "reasoning": 2491869,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 5,
+          "model": "Claude Fable 5.1 (Max, Default Fallback)",
+          "elo": "1325 ± 22",
+          "output_total_tokens": 8661645,
+          "mean_output_k": 75.97934210526316,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 993530,
+            "answer": 1015831,
+            "reasoning": 7645814,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 6,
+          "model": "Gemini 4 Argon (High)",
+          "elo": "1259 ± 22",
+          "output_total_tokens": 2891785,
+          "mean_output_k": 25.3665350877193,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 711658,
+            "answer": 1360639,
+            "reasoning": 1531146,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 7,
+          "model": "Claude Haiku 5.5 (Max)",
+          "elo": "1192 ± 21",
+          "output_total_tokens": 18625107,
+          "mean_output_k": 163.37813157894735,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 1002682,
+            "answer": 909233,
+            "reasoning": 17715874,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 8,
+          "model": "Grok 4.7 (Xhigh)",
+          "elo": "1127 ± 20",
+          "output_total_tokens": 11833967,
+          "mean_output_k": 103.80672807017544,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 874998,
+            "answer": 929916,
+            "reasoning": 10904051,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 9,
+          "model": "DeepSeek V4.1 Flash (Max)",
+          "elo": "1053 ± 20",
+          "output_total_tokens": 7394601,
+          "mean_output_k": 64.86492105263159,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 689386,
+            "answer": 676478,
+            "reasoning": 6718123,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 10,
+          "model": "MiMo-V2.6-Flash",
+          "elo": "1052 ± 20",
+          "output_total_tokens": 4015769,
+          "mean_output_k": 35.226043859649124,
+          "mean_api_usd": 0.0107,
+          "raw_token_counts": {
+            "input": 655463,
+            "answer": 662989,
+            "reasoning": 3352780,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 11,
+          "model": "MiMo-V2.6-Pro",
+          "elo": "1052 ± 20",
+          "output_total_tokens": 3122067,
+          "mean_output_k": 27.386552631578947,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 655463,
+            "answer": 715759,
+            "reasoning": 2406308,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 12,
+          "model": "Kimi K3 (Max)",
+          "elo": "1041 ± 20",
+          "output_total_tokens": 3190514,
+          "mean_output_k": 27.9869649122807,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 657358,
+            "answer": 607317,
+            "reasoning": 2583197,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 13,
+          "model": "GLM-5.3 (Max)",
+          "elo": "1034 ± 20",
+          "output_total_tokens": 9005038,
+          "mean_output_k": 78.99156140350878,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 651000,
+            "answer": 683300,
+            "reasoning": 8321738,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 14,
+          "model": "GPT-6 Luna (Max)",
+          "elo": "1030 ± 20",
+          "output_total_tokens": 5267019,
+          "mean_output_k": 46.20192105263158,
+          "mean_api_usd": 0.0237,
+          "raw_token_counts": {
+            "input": 654130,
+            "answer": 880391,
+            "reasoning": 4386628,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 15,
+          "model": "Qwen3.8 Max (0902)",
+          "elo": "1021 ± 20",
+          "output_total_tokens": 4523391,
+          "mean_output_k": 39.678868421052634,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 688881,
+            "answer": 726802,
+            "reasoning": 3796589,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 16,
+          "model": "Inkling 2 Small",
+          "elo": "1020 ± 15",
+          "output_total_tokens": 4675054,
+          "mean_output_k": 41.00924561403509,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 821116,
+            "answer": 1569669,
+            "reasoning": 3105385,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 17,
+          "model": "Muse Spark 1.3 (Max)",
+          "elo": "1019 ± 20",
+          "output_total_tokens": 3551718,
+          "mean_output_k": 31.15542105263158,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 638656,
+            "answer": 602857,
+            "reasoning": 2948861,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 18,
+          "model": "Step 5",
+          "elo": "1017 ± 20",
+          "output_total_tokens": 3677955,
+          "mean_output_k": 32.26276315789474,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 687790,
+            "answer": 875786,
+            "reasoning": 2802169,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 19,
+          "model": "GPT-5.5 (Xhigh)",
+          "elo": "1000 ± 0",
+          "output_total_tokens": 3018525,
+          "mean_output_k": 26.47828947368421,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 654130,
+            "answer": 757930,
+            "reasoning": 2260595,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 20,
+          "model": "Muse Wonder (Max)",
+          "elo": "997 ± 20",
+          "output_total_tokens": 1600978,
+          "mean_output_k": 14.043666666666667,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 650212,
+            "answer": 663824,
+            "reasoning": 937154,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 21,
+          "model": "GLM-5.3-Flash (Max)",
+          "elo": "975 ± 20",
+          "output_total_tokens": 5131035,
+          "mean_output_k": 45.00907894736842,
+          "mean_api_usd": 0.0234,
+          "raw_token_counts": {
+            "input": 650903,
+            "answer": 626328,
+            "reasoning": 4504707,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 22,
+          "model": "Qwen3.8 27B (Xhigh)",
+          "elo": "949 ± 20",
+          "output_total_tokens": 5139093,
+          "mean_output_k": 45.07976315789474,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 688881,
+            "answer": 708766,
+            "reasoning": 4430327,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 23,
+          "model": "Mistral Large 4 Preview",
+          "elo": "931 ± 20",
+          "output_total_tokens": 5644325,
+          "mean_output_k": 49.511622807017545,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 655770,
+            "answer": 570100,
+            "reasoning": 5074225,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 24,
+          "model": "Gemini 3.8 Flash (High)",
+          "elo": "899 ± 20",
+          "output_total_tokens": 3627345,
+          "mean_output_k": 31.818815789473682,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 719768,
+            "answer": 930883,
+            "reasoning": 2696462,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 25,
+          "model": "Inkling 2 Mini",
+          "elo": "870 ± 16",
+          "output_total_tokens": 6979386,
+          "mean_output_k": 61.22268421052631,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 821116,
+            "answer": 1554912,
+            "reasoning": 5424474,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 26,
+          "model": "Step 5 Preview",
+          "elo": "821 ± 21",
+          "output_total_tokens": 4832339,
+          "mean_output_k": 42.38893859649123,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 687790,
+            "answer": 705707,
+            "reasoning": 4126632,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 27,
+          "model": "MiniMax-M3",
+          "elo": "724 ± 23",
+          "output_total_tokens": null,
+          "mean_output_k": null,
+          "mean_api_usd": null,
+          "raw_token_counts": null
+        },
+        {
+          "rank": 28,
+          "model": "Beam 1.0",
+          "elo": "675 ± 25",
+          "output_total_tokens": 2400509,
+          "mean_output_k": 21.05709649122807,
+          "mean_api_usd": null,
+          "raw_token_counts": {
+            "input": 660251,
+            "answer": 482102,
+            "reasoning": 1918407,
+            "cacheableInput": null
+          }
+        },
+        {
+          "rank": 29,
+          "model": "Inkling (Xhigh)",
+          "elo": "467 ± 28",
+          "output_total_tokens": null,
+          "mean_output_k": null,
+          "mean_api_usd": null,
+          "raw_token_counts": null
+        },
+        {
+          "rank": 30,
+          "model": "Nemotron 3 Ultra 550B A55B (Reasoning)",
+          "elo": "304 ± 33",
+          "output_total_tokens": null,
+          "mean_output_k": null,
+          "mean_api_usd": null,
+          "raw_token_counts": null
+        }
+      ],
+      "sources": [
+        "https://artificialanalysis.ai/evaluations/code2video-aa"
+      ],
+      "version": "live snapshot 2026-12-04",
+      "task_count": 114,
+      "token_semantics": {
+        "aggregation": "total across evaluation; displayed mean derived by dividing by 114",
+        "includes_reasoning": true,
+        "mean_output_k_formula": "(answer + reasoning) / 114 / 1000"
+      },
+      "cost_semantics": {
+        "aggregation": "mean per task",
+        "scope": "published live summary only; null does not mean free"
+      }
+    },
+    {
+      "id": "compass",
+      "title": "Code2Video-Compass",
+      "columns": [
+        {
+          "key": "model",
+          "label": "模型",
+          "format": "text"
+        },
+        {
+          "key": "average_rank",
+          "label": "Avg. Rank ↓",
+          "format": "three"
+        },
+        {
+          "key": "execution_success",
+          "label": "ES ↑",
+          "format": "three"
+        },
+        {
+          "key": "mean_output_tokens",
+          "label": "平均输出 token ↓",
+          "format": "integer"
+        },
+        {
+          "key": "mean_api_usd",
+          "label": "API $／任务",
+          "format": "two"
+        }
+      ],
+      "rows": [
+        {
+          "model": "Claude Opus 5.5",
+          "access": "closed",
+          "average_rank": 1.067,
+          "execution_success": 0.958,
+          "mean_output_tokens": 26159,
+          "mean_api_usd": null
+        },
+        {
+          "model": "Claude Sonnet 5.5",
+          "access": "closed",
+          "average_rank": 1.933,
+          "execution_success": 0.951,
+          "mean_output_tokens": 37460,
+          "mean_api_usd": null
+        },
+        {
+          "model": "GPT-6 Astra",
+          "access": "closed",
+          "average_rank": 4.5,
+          "execution_success": 0.862,
+          "mean_output_tokens": 13867,
+          "mean_api_usd": null
+        },
+        {
+          "model": "Gemini 4 Argon",
+          "access": "closed",
+          "average_rank": 4.6,
+          "execution_success": 0.921,
+          "mean_output_tokens": 16411,
+          "mean_api_usd": null
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "access": "closed",
+          "average_rank": 5.233,
+          "execution_success": 0.87,
+          "mean_output_tokens": 10993,
+          "mean_api_usd": null
+        },
+        {
+          "model": "Claude Haiku 5.5",
+          "access": "closed",
+          "average_rank": 6.733,
+          "execution_success": 0.895,
+          "mean_output_tokens": 40549,
+          "mean_api_usd": null
+        },
+        {
+          "model": "Gemini 3.8 Flash",
+          "access": "closed",
+          "average_rank": 6.8,
+          "execution_success": 0.919,
+          "mean_output_tokens": 15541,
+          "mean_api_usd": null
+        },
+        {
+          "model": "GPT-6 Luna",
+          "access": "closed",
+          "average_rank": 8.6,
+          "execution_success": 0.897,
+          "mean_output_tokens": 8619,
+          "mean_api_usd": null
+        },
+        {
+          "model": "MiMo-V2.6-Pro",
+          "access": "open",
+          "average_rank": 8.733,
+          "execution_success": 0.87,
+          "mean_output_tokens": 28769,
+          "mean_api_usd": null
+        },
+        {
+          "model": "Kimi K3.1 Pro",
+          "access": "open",
+          "average_rank": 9.067,
+          "execution_success": 0.817,
+          "mean_output_tokens": 30092,
+          "mean_api_usd": null
+        },
+        {
+          "model": "DeepSeek-V4.1-Flash",
+          "access": "open",
+          "average_rank": 9.667,
+          "execution_success": 0.834,
+          "mean_output_tokens": 64159,
+          "mean_api_usd": null
+        },
+        {
+          "model": "Kimi K3",
+          "access": "open",
+          "average_rank": 11.8,
+          "execution_success": 0.815,
+          "mean_output_tokens": 39135,
+          "mean_api_usd": null
+        },
+        {
+          "model": "GLM-5.3-Flash",
+          "access": "open",
+          "average_rank": 12.533,
+          "execution_success": 0.742,
+          "mean_output_tokens": 90005,
+          "mean_api_usd": null
+        },
+        {
+          "model": "Qwen3.8-Max",
+          "access": "closed",
+          "average_rank": 14.133,
+          "execution_success": 0.741,
+          "mean_output_tokens": 48646,
+          "mean_api_usd": null
+        },
+        {
+          "model": "Qwen3.8-Flash",
+          "access": "closed",
+          "average_rank": 14.933,
+          "execution_success": 0.739,
+          "mean_output_tokens": 49246,
+          "mean_api_usd": null
+        },
+        {
+          "model": "Qwen3.8-27B",
+          "access": "open",
+          "average_rank": 15.8,
+          "execution_success": 0.705,
+          "mean_output_tokens": 62086,
+          "mean_api_usd": null
+        },
+        {
+          "model": "MiniMax M3.1 Flash",
+          "access": "open",
+          "average_rank": 16.867,
+          "execution_success": 0.646,
+          "mean_output_tokens": 41370,
+          "mean_api_usd": null
+        },
+        {
+          "model": "MiniMax M3",
+          "access": "open",
+          "average_rank": 18.0,
+          "execution_success": 0.597,
+          "mean_output_tokens": 13167,
+          "mean_api_usd": null
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/html/2610.28416v2",
+        "https://code2video-compass.github.io/",
+        "https://code2video-compass.github.io/benchmark-data.js?v=arxiv-v2-board"
+      ],
+      "version": "arXiv v2, 2026-11-30",
+      "dataset_task_count": 2104,
+      "task_count": 1054,
+      "token_semantics": {
+        "aggregation": "mean API-reported output tokens per attempted task",
+        "includes_reasoning": true,
+        "denominator_note": "Website footnote specifies tasks with recorded usage."
+      },
+      "cost_semantics": {
+        "scope": "Paper Section 5.5 / Figure 8 reports estimated API costs graphically; exact per-model dollar values were not recovered from checked machine-readable data."
+      }
+    },
+    {
+      "id": "vibe",
+      "title": "VibeVideoBench",
+      "columns": [
+        {
+          "key": "rank",
+          "label": "L3 名次",
+          "format": "text"
+        },
+        {
+          "key": "model",
+          "label": "模型",
+          "format": "text"
+        },
+        {
+          "key": "headline_l3",
+          "label": "L3 ↑",
+          "format": "three"
+        },
+        {
+          "key": "strict_success_pct",
+          "label": "Strict % ↑",
+          "format": "one"
+        },
+        {
+          "key": "human_elo",
+          "label": "Human Elo ↑",
+          "format": "integer"
+        },
+        {
+          "key": "median_output_k",
+          "label": "输出 K 中位数",
+          "format": "one"
+        },
+        {
+          "key": "mean_api_usd",
+          "label": "平均 $／任务",
+          "format": "two"
+        },
+        {
+          "key": "median_api_usd",
+          "label": "中位 $／任务",
+          "format": "two"
+        }
+      ],
+      "rows": [
+        {
+          "rank": 1,
+          "model": "GPT-6 Astra",
+          "harness": "Codex CLI 0.162",
+          "effort": "max",
+          "headline_l3": 4.109,
+          "strict_success_pct": 74.5,
+          "human_elo": 1242,
+          "median_output_k": 60.9,
+          "mean_api_usd": 8.19,
+          "median_api_usd": 7.88,
+          "p90_api_usd": 11.88,
+          "mean_calls_with_usage": 46,
+          "usd_per_playable_video": 8.22
+        },
+        {
+          "rank": 2,
+          "model": "Claude Opus 5.5",
+          "harness": "Claude Code 2.1.301",
+          "effort": "max",
+          "headline_l3": 4.074,
+          "strict_success_pct": 76.3,
+          "human_elo": 1203,
+          "median_output_k": 130.7,
+          "mean_api_usd": 15.38,
+          "median_api_usd": 10.19,
+          "p90_api_usd": 31.22,
+          "mean_calls_with_usage": 51,
+          "usd_per_playable_video": 15.38
+        },
+        {
+          "rank": 3,
+          "model": "DeepSeek-V4.1-Flash",
+          "harness": "DSH 0.2.1",
+          "effort": "max",
+          "headline_l3": 3.911,
+          "strict_success_pct": 57.6,
+          "human_elo": 1022,
+          "median_output_k": 166.8,
+          "mean_api_usd": 0.47,
+          "median_api_usd": 0.45,
+          "p90_api_usd": 0.67,
+          "mean_calls_with_usage": 117,
+          "usd_per_playable_video": 0.48
+        },
+        {
+          "rank": 4,
+          "model": "Claude Sonnet 5.5",
+          "harness": "Claude Code 2.1.301",
+          "effort": "max",
+          "headline_l3": 3.88,
+          "strict_success_pct": 66.9,
+          "human_elo": 1121,
+          "median_output_k": 254.7,
+          "mean_api_usd": 8.26,
+          "median_api_usd": 7.09,
+          "p90_api_usd": 13.07,
+          "mean_calls_with_usage": 63,
+          "usd_per_playable_video": 8.51
+        },
+        {
+          "rank": 5,
+          "model": "Kimi K3",
+          "harness": "Kimi Code 2.2.0",
+          "effort": "max",
+          "headline_l3": 3.44,
+          "strict_success_pct": 46.3,
+          "human_elo": 997,
+          "median_output_k": 75.6,
+          "mean_api_usd": 3.53,
+          "median_api_usd": 3.53,
+          "p90_api_usd": 4.94,
+          "mean_calls_with_usage": 61,
+          "usd_per_playable_video": 3.96
+        },
+        {
+          "rank": 6,
+          "model": "GPT-5.6 Sol",
+          "harness": "Codex CLI 0.162",
+          "effort": "max",
+          "headline_l3": 3.317,
+          "strict_success_pct": 39.1,
+          "human_elo": 705,
+          "median_output_k": 129.7,
+          "mean_api_usd": 11.84,
+          "median_api_usd": 11.49,
+          "p90_api_usd": 19.59,
+          "mean_calls_with_usage": 106,
+          "usd_per_playable_video": 13.29
+        },
+        {
+          "rank": 7,
+          "model": "Gemini 4 Argon",
+          "harness": "Antigravity CLI",
+          "effort": "high",
+          "headline_l3": 3.069,
+          "strict_success_pct": 55.2,
+          "human_elo": 1081,
+          "median_output_k": 125.5,
+          "mean_api_usd": 2.94,
+          "median_api_usd": 2.84,
+          "p90_api_usd": 4.32,
+          "mean_calls_with_usage": 48,
+          "usd_per_playable_video": 3.82
+        },
+        {
+          "rank": 8,
+          "model": "Gemini 3.8 Flash",
+          "harness": "Antigravity CLI",
+          "effort": "high",
+          "headline_l3": 2.798,
+          "strict_success_pct": 26.6,
+          "human_elo": 723,
+          "median_output_k": 106.9,
+          "mean_api_usd": 2.44,
+          "median_api_usd": 2.09,
+          "p90_api_usd": 4.16,
+          "mean_calls_with_usage": 126,
+          "usd_per_playable_video": 3.03
+        },
+        {
+          "rank": 9,
+          "model": "GLM-5.3-Flash",
+          "harness": "ZCode 0.17.0",
+          "effort": "max",
+          "headline_l3": 2.79,
+          "strict_success_pct": 33.5,
+          "human_elo": 905,
+          "median_output_k": 103.3,
+          "mean_api_usd": 0.32,
+          "median_api_usd": 0.3,
+          "p90_api_usd": 0.45,
+          "mean_calls_with_usage": 65,
+          "usd_per_playable_video": 0.42
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/html/2610.35864v3"
+      ],
+      "version": "arXiv v3, 2026-12-01",
+      "task_count": 239,
+      "token_semantics": {
+        "aggregation": "median per run, Table F.1; not mean",
+        "includes_reasoning": true
+      },
+      "cost_semantics": {
+        "aggregation": "mean and median per task, Table G.1",
+        "scope": "list-price equivalents of logged API usage; not complete production cost",
+        "promotion_note": "Gemini prices include promotions in source; regular rates approximately double reported cost"
+      }
+    },
+    {
+      "id": "mmmc",
+      "title": "MMMC / TeachQuiz",
+      "columns": [
+        {
+          "key": "model",
+          "label": "Code2Video Agent 的底座",
+          "format": "text"
+        },
+        {
+          "key": "aesthetics_avg",
+          "label": "AES Avg ↑",
+          "format": "one"
+        },
+        {
+          "key": "teachquiz",
+          "label": "TeachQuiz ↑",
+          "format": "one"
+        },
+        {
+          "key": "mean_time_minutes",
+          "label": "平均分钟／topic",
+          "format": "one"
+        },
+        {
+          "key": "mean_tokens_k",
+          "label": "平均 token K／topic",
+          "format": "one"
+        },
+        {
+          "key": "mean_api_usd",
+          "label": "API $／topic",
+          "format": "two"
+        }
+      ],
+      "rows": [
+        {
+          "model": "Claude Opus 4.1",
+          "aesthetics_avg": 87.9,
+          "teachquiz": 86.0,
+          "mean_time_minutes": 13.8,
+          "mean_tokens_k": 43.1,
+          "mean_api_usd": null
+        },
+        {
+          "model": "GPT-4.1",
+          "aesthetics_avg": 79.0,
+          "teachquiz": 82.0,
+          "mean_time_minutes": 15.4,
+          "mean_tokens_k": 30.8,
+          "mean_api_usd": null
+        },
+        {
+          "model": "GPT-5",
+          "aesthetics_avg": 72.2,
+          "teachquiz": 80.0,
+          "mean_time_minutes": 8.8,
+          "mean_tokens_k": 19.3,
+          "mean_api_usd": null
+        },
+        {
+          "model": "GPT-o4 mini",
+          "aesthetics_avg": 67.8,
+          "teachquiz": 48.5,
+          "mean_time_minutes": 16.8,
+          "mean_tokens_k": 49.2,
+          "mean_api_usd": null
+        },
+        {
+          "model": "GPT-4o",
+          "aesthetics_avg": 60.0,
+          "teachquiz": 44.0,
+          "mean_time_minutes": 14.1,
+          "mean_tokens_k": 32.7,
+          "mean_api_usd": null
+        },
+        {
+          "model": "Gemini-2.5 Pro",
+          "aesthetics_avg": 57.4,
+          "teachquiz": 72.0,
+          "mean_time_minutes": 15.5,
+          "mean_tokens_k": 41.8,
+          "mean_api_usd": null
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/html/2510.01174v1"
+      ],
+      "version": "arXiv v1, 2025-10-01",
+      "token_semantics": {
+        "aggregation": "mean token consumption per topic",
+        "includes_reasoning": null,
+        "input_output_split": "not specified by Table 1"
+      },
+      "cost_semantics": {
+        "scope": "not reported per model in checked sources"
+      }
+    },
+    {
+      "id": "animation",
+      "title": "Animation2Code",
+      "columns": [
+        {
+          "key": "model",
+          "label": "模型，均为 2 FPS 图像帧输入",
+          "format": "text"
+        },
+        {
+          "key": "execution_pct",
+          "label": "Exec % ↑",
+          "format": "one"
+        },
+        {
+          "key": "appearance",
+          "label": "Appearance ↑",
+          "format": "two"
+        },
+        {
+          "key": "temporal",
+          "label": "Temporal ↑",
+          "format": "two"
+        },
+        {
+          "key": "mean_output_tokens",
+          "label": "实际 token／任务",
+          "format": "integer"
+        },
+        {
+          "key": "mean_api_usd",
+          "label": "API $／任务",
+          "format": "two"
+        }
+      ],
+      "rows": [
+        {
+          "model": "GPT-5.4",
+          "execution_pct": 100,
+          "appearance": 0.84,
+          "temporal": 0.29,
+          "mean_output_tokens": null,
+          "mean_api_usd": null
+        },
+        {
+          "model": "Claude Sonnet 4.6",
+          "execution_pct": 99.5,
+          "appearance": 0.82,
+          "temporal": 0.29,
+          "mean_output_tokens": null,
+          "mean_api_usd": null
+        },
+        {
+          "model": "Gemini 3 Flash Preview",
+          "execution_pct": 100,
+          "appearance": 0.8,
+          "temporal": 0.3,
+          "mean_output_tokens": null,
+          "mean_api_usd": null
+        },
+        {
+          "model": "Qwen3-VL-8B-Instruct",
+          "execution_pct": 80.4,
+          "appearance": 0.7,
+          "temporal": 0.24,
+          "mean_output_tokens": null,
+          "mean_api_usd": null
+        },
+        {
+          "model": "LLaMA 4 Scout",
+          "execution_pct": 97.7,
+          "appearance": 0.62,
+          "temporal": 0.21,
+          "mean_output_tokens": null,
+          "mean_api_usd": null
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/html/2606.28593v2",
+        "https://anya-ji.github.io/animation2code-website/"
+      ],
+      "version": "arXiv v2, 2026-11-08",
+      "dataset_task_count": 1069,
+      "token_semantics": {
+        "aggregation": null,
+        "scope": "actual consumption not reported; decoding limits are not consumption"
+      },
+      "cost_semantics": {
+        "scope": "not reported per model in checked sources"
+      }
+    },
+    {
+      "id": "datareel",
+      "title": "DATAREEL",
+      "columns": [
+        {
+          "key": "model",
+          "label": "模型，直接生成",
+          "format": "text"
+        },
+        {
+          "key": "overall",
+          "label": "Overall ↑",
+          "format": "two"
+        },
+        {
+          "key": "std_dev",
+          "label": "标准差",
+          "format": "two"
+        },
+        {
+          "key": "error_pct",
+          "label": "JS 错误率 % ↓",
+          "format": "two"
+        },
+        {
+          "key": "mean_output_tokens",
+          "label": "实际 token／样本",
+          "format": "integer"
+        },
+        {
+          "key": "mean_api_usd",
+          "label": "逐模型 $／样本",
+          "format": "two"
+        }
+      ],
+      "rows": [
+        {
+          "model": "Gemini 2.5 Pro",
+          "error_pct": 7.67,
+          "overall": 4.28,
+          "std_dev": 0.87,
+          "mean_output_tokens": null,
+          "mean_api_usd": null
+        },
+        {
+          "model": "GPT 4.1 mini",
+          "error_pct": 6.71,
+          "overall": 3.86,
+          "std_dev": 0.88,
+          "mean_output_tokens": null,
+          "mean_api_usd": null
+        },
+        {
+          "model": "GPT 5.4 mini",
+          "error_pct": 4.57,
+          "overall": 3.79,
+          "std_dev": 0.73,
+          "mean_output_tokens": null,
+          "mean_api_usd": null
+        },
+        {
+          "model": "Claude Opus 4.5",
+          "error_pct": 0.0,
+          "overall": 3.78,
+          "std_dev": 1.25,
+          "mean_output_tokens": null,
+          "mean_api_usd": null
+        },
+        {
+          "model": "Qwen 2.5 VL–32B",
+          "error_pct": 12.8,
+          "overall": 2.67,
+          "std_dev": 0.82,
+          "mean_output_tokens": null,
+          "mean_api_usd": null
+        },
+        {
+          "model": "InternVL 3.5–14B",
+          "error_pct": 26.3,
+          "overall": 1.79,
+          "std_dev": 0.77,
+          "mean_output_tokens": null,
+          "mean_api_usd": null
+        },
+        {
+          "model": "InternVL 3.5–8B",
+          "error_pct": 37.2,
+          "overall": 1.28,
+          "std_dev": 0.9,
+          "mean_output_tokens": null,
+          "mean_api_usd": null
+        },
+        {
+          "model": "Qwen 2.5 VL–7B",
+          "error_pct": 39.81,
+          "overall": 0.97,
+          "std_dev": 0.79,
+          "mean_output_tokens": null,
+          "mean_api_usd": null
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/html/2604.25220v2",
+        "https://github.com/vis-nlp/DataReel"
+      ],
+      "version": "arXiv v2, 2026-08-06",
+      "task_count": 328,
+      "token_semantics": {
+        "aggregation": null,
+        "scope": "actual generation token consumption not reported"
+      },
+      "cost_semantics": {
+        "scope": "no per-model prices; paper limitations give approximate sample-level costs"
+      },
+      "approximate_workflow_costs_usd": {
+        "ordinary_sample": 0.2,
+        "multi_agent_baseline_sample": 1.5,
+        "scope": "paper limitations: approximate generation/rendering/watch pipeline, no component breakdown"
+      }
+    }
+  ]
+}

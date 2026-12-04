@@ -2,6 +2,8 @@
 
 Reviewed on **2026-12-03**. Chinese discussion: [article](article.zh-CN.md). This guide compares billing structures and worked estimates, not matched end-to-end benchmark results.
 
+For dated model rankings and observed evaluation consumption, see the [six-benchmark comparison (中文)](benchmarks.zh-CN.md). It distinguishes AA total output, Compass mean output, Vibe per-run medians and paper-specific cost scopes.
+
 ## What is being generated
 
 | Dimension | Code-driven production | Seedance-style model generation |

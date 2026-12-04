@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-04
+
+- Added a Chinese comparison of six code-video benchmarks, with 76 model/setting rows and original source links.
+- Separated metric rankings, input settings, agent harnesses, token aggregation and dated API-cost scopes.
+- Added a structured dated snapshot, reproducible table rendering and CI consistency checks.
+- Distinguished Compass cost plots and DATAREEL workflow estimates from exact per-model API bills.
+
 ## 2026-12-03
 
 ### Resource and visual-guide expansion

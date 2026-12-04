@@ -2,7 +2,7 @@
 
 A curated guide to **programmatic video, video as code, code-based video generation and agentic video production**: frameworks, research, models, benchmarks and production economics.
 
-[简体中文](README.zh-CN.md) · [Visual gallery](docs/gallery.md) · [Project guide (中文)](docs/project-guide.zh-CN.md) · [Related lists](docs/related-lists.md) · [Chinese explainer](docs/article.zh-CN.md) · [Timeline](docs/timeline.md) · [Costs and tokens](docs/costs-and-tokens.md) · [Structured catalog](data/resources.json)
+[简体中文](README.zh-CN.md) · [Visual gallery](docs/gallery.md) · [Project guide (中文)](docs/project-guide.zh-CN.md) · [Related lists](docs/related-lists.md) · [Chinese explainer](docs/article.zh-CN.md) · [Timeline](docs/timeline.md) · [Costs and tokens](docs/costs-and-tokens.md) · [Benchmark comparison (中文)](docs/benchmarks.zh-CN.md) · [Structured catalog](data/resources.json)
 
 **Last reviewed: 2026-12-03.** The collection contains 41 entries: 37 project/research resources and 4 related collections. Coverage is selective, with primary links and scope notes. The catalog distinguishes tools, research, open weights and closed-model comparisons. Inclusion does not change an upstream license.
 
@@ -17,7 +17,7 @@ Original author preview from Video Shotcraft, retained under Apache-2.0. [Browse
 - **Build a video with web technologies:** start with [Remotion](https://www.remotion.dev/) or [HyperFrames](https://github.com/heygen-com/hyperframes), then follow the respective official agent guidance.
 - **Explain mathematical or algorithmic relationships:** start with [Manim](https://docs.manim.community/en/stable/) and the educational-agent papers.
 - **Understand the research progression:** read [LogoMotion](https://arxiv.org/abs/2405.07065), [TheoremExplainAgent](https://aclanthology.org/2025.acl-long.332/), then [Code2Video](https://arxiv.org/abs/2510.01174).
-- **Evaluate complete output:** separate execution success, visual design, temporal coherence, factual correctness and editing fidelity. See the benchmark section.
+- **Evaluate complete output:** separate execution success, visual design, temporal coherence, factual correctness and editing fidelity. See the [six-benchmark comparison with rankings, token use and costs (中文)](docs/benchmarks.zh-CN.md).
 - **Choose between code and a video model:** read the [cost and workflow comparison](docs/costs-and-tokens.md). A hybrid pipeline can use both.
 
 ## Terminology and scope
