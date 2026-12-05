@@ -6,6 +6,7 @@ Tools and research for generating, revising and evaluating videos with code. Sta
 
 ## Contents
 
+- [Top five models](#top-five-models)
 - [Choose a route](#choose-a-route)
 - [One brief, two cuts](#one-brief-two-cuts)
 - [Terminology and scope](#terminology-and-scope)
@@ -20,6 +21,34 @@ Tools and research for generating, revising and evaluating videos with code. Sta
 - [Timeline and illustrations](#timeline-and-illustrations)
 - [Evidence and maintenance](#evidence-and-maintenance)
 - [License](#license)
+
+## Top five models
+
+<!-- LEADERBOARDS:START -->
+
+Last synced **2026-12-05 23:45:42 (Beijing time, UTC+8)**. [Full rankings and metric definitions](docs/leaderboards.md)
+
+**Code2Video-AA**
+
+| Rank | Model and settings | Provider | Elo ↑ |
+|---:|---|---|---:|
+| 1 | Claude Opus 5.5 (Max, Default Fallback) | Anthropic | 1536 ± 26 |
+| 2 | Claude Sonnet 5.5 (Max, Default Fallback) | Anthropic | 1443 ± 24 |
+| 3 | GPT-6 Astra (Max) | OpenAI | 1427 ± 24 |
+| 4 | GPT-6.1 Sol (Max) | OpenAI | 1369 ± 23 |
+| 5 | Claude Fable 5.1 (Max, Default Fallback) | Anthropic | 1325 ± 22 |
+
+**Code2Video-Compass · Overall**
+
+| Model | Average rank ↓ | Execution success rate ↑ | Mean output tokens per task |
+|---|---:|---:|---:|
+| Claude Opus 5.5 | 1.067 | 0.958 | 26,159 |
+| Claude Sonnet 5.5 | 1.933 | 0.951 | 37,460 |
+| GPT-6 Astra | 4.500 | 0.862 | 13,867 |
+| Gemini 4 Argon | 4.600 | 0.921 | 16,411 |
+| GPT-6.1 Sol | 5.233 | 0.870 | 10,993 |
+
+<!-- LEADERBOARDS:END -->
 
 ## Choose a route
 

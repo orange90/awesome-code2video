@@ -6,6 +6,7 @@
 
 ## 分类目录
 
+- [模型榜单前五名](#模型榜单前五名)
 - [按任务选路线](#按任务选路线)
 - [一个需求，两版成片](#一个需求两版成片)
 - [名称与范围](#名称与范围)
@@ -20,6 +21,34 @@
 - [时间线与配图](#时间线与配图)
 - [贡献与维护](#贡献与维护)
 - [许可](#许可)
+
+## 模型榜单前五名
+
+<!-- LEADERBOARDS:START -->
+
+最近同步于 **2026-12-05 23:45:42（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
+
+**Code2Video-AA**
+
+| 排名 | 模型与推理设置 | 提供方 | Elo ↑ |
+|---:|---|---|---:|
+| 1 | Claude Opus 5.5 (Max, Default Fallback) | Anthropic | 1536 ± 26 |
+| 2 | Claude Sonnet 5.5 (Max, Default Fallback) | Anthropic | 1443 ± 24 |
+| 3 | GPT-6 Astra (Max) | OpenAI | 1427 ± 24 |
+| 4 | GPT-6.1 Sol (Max) | OpenAI | 1369 ± 23 |
+| 5 | Claude Fable 5.1 (Max, Default Fallback) | Anthropic | 1325 ± 22 |
+
+**Code2Video-Compass · Overall**
+
+| 模型 | 平均名次 ↓ | 成功交付率 ↑ | 每题平均输出 token |
+|---|---:|---:|---:|
+| Claude Opus 5.5 | 1.067 | 0.958 | 26,159 |
+| Claude Sonnet 5.5 | 1.933 | 0.951 | 37,460 |
+| GPT-6 Astra | 4.500 | 0.862 | 13,867 |
+| Gemini 4 Argon | 4.600 | 0.921 | 16,411 |
+| GPT-6.1 Sol | 5.233 | 0.870 | 10,993 |
+
+<!-- LEADERBOARDS:END -->
 
 ## 按任务选路线
 

@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""Build the daily ranking page from the two official responses downloaded by CI."""
+"""Build the daily rankings and bilingual README previews from the two official responses downloaded by CI."""
 
 import argparse
+from datetime import datetime
 import html
 from html.parser import HTMLParser
 import json
 import math
 from pathlib import Path
 import re
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = ROOT / "docs/leaderboards.md"
@@ -99,6 +101,34 @@ def compass_rows(source):
     return rows
 
 
+def homepage_preview(path, aa, compass, synced_at, chinese):
+    start = "<!-- LEADERBOARDS:START -->"
+    end = "<!-- LEADERBOARDS:END -->"
+    original = path.read_text(encoding="utf-8")
+    if original.count(start) != 1 or original.count(end) != 1 or original.index(start) > original.index(end):
+        raise ValueError(f"{path.name}: expected one leaderboard preview block")
+
+    if chinese:
+        status = f"最近同步于 **{synced_at}（北京时间，UTC+8）**。"
+        details = "[查看完整榜单与指标说明](docs/leaderboards.md)"
+        aa_header = "| 排名 | 模型与推理设置 | 提供方 | Elo ↑ |"
+        compass_header = "| 模型 | 平均名次 ↓ | 成功交付率 ↑ | 每题平均输出 token |"
+    else:
+        status = f"Last synced **{synced_at} (Beijing time, UTC+8)**."
+        details = "[Full rankings and metric definitions](docs/leaderboards.md)"
+        aa_header = "| Rank | Model and settings | Provider | Elo ↑ |"
+        compass_header = "| Model | Average rank ↓ | Execution success rate ↑ | Mean output tokens per task |"
+
+    block = [
+        f"{status} {details}", "",
+        "**Code2Video-AA**", "", aa_header, "|---:|---|---|---:|", *aa[:5], "",
+        "**Code2Video-Compass · Overall**", "", compass_header, "|---|---:|---:|---:|", *compass[:5],
+    ]
+    prefix, remainder = original.split(start)
+    _, suffix = remainder.split(end)
+    return prefix + start + "\n\n" + "\n".join(block) + "\n\n" + end + suffix
+
+
 def main():
     args = argparse.ArgumentParser(description=__doc__)
     args.add_argument("aa_html", type=Path)
@@ -106,9 +136,10 @@ def main():
     files = args.parse_args()
     aa = aa_rows(files.aa_html.read_text(encoding="utf-8"))
     compass = compass_rows(files.compass_js.read_text(encoding="utf-8"))
+    synced_at = datetime.now(ZoneInfo("Asia/Shanghai")).strftime("%Y-%m-%d %H:%M:%S")
     lines = [
         "# 代码视频模型能力榜单 · Code-to-video leaderboards", "",
-        "每天北京时间 08:17 计划核对两份官方榜单，数据变化时更新本页。"
+        f"最近同步于 **{synced_at}（北京时间，UTC+8）**。每天北京时间 08:17 计划核对两份官方榜单。"
         "[最近同步记录](https://github.com/orange90/awesome-code2video/actions/workflows/update-leaderboards.yml) · "
         "[评测方法、历史费用与 token 快照](benchmarks.zh-CN.md)", "",
         "## Code2Video-AA", "",
@@ -122,12 +153,14 @@ def main():
         "[官方数据](https://code2video-compass.github.io/benchmark-data.js)", "",
         "| 模型 | 平均名次 ↓ | ES ↑ | TC |", "|---|---:|---:|---:|", *compass, "",
     ]
-    # Finish validating both responses before replacing the last published page.
-    content = "\n".join(lines)
-    if not PAGE.exists() or PAGE.read_text(encoding="utf-8") != content:
-        temporary = PAGE.with_suffix(".md.tmp")
+    outputs = {PAGE: "\n".join(lines)}
+    for filename, chinese in [("README.md", False), ("README.zh-CN.md", True)]:
+        path = ROOT / filename
+        outputs[path] = homepage_preview(path, aa, compass, synced_at, chinese)
+    for path, content in outputs.items():
+        temporary = path.with_suffix(".md.tmp")
         temporary.write_text(content, encoding="utf-8")
-        temporary.replace(PAGE)
+        temporary.replace(path)
     print(f"Verified {len(aa)} AA rows and {len(compass)} Compass rows.")
 
 
