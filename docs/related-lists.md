@@ -21,6 +21,6 @@ Reviewed on **2026-12-03**. These collections helped identify gaps in this repos
 
 The canonical records are in [resources.json](../data/resources.json). New records retain **discovered_via** links when applicable, then list primary sources under **links**. Related collections are labeled separately from renderers, models and benchmarks.
 
-Run **python3 scripts/render_catalog.py** to refresh the bilingual managed tables and [llms.txt](../llms.txt), then **python3 scripts/validate_catalog.py**. No scheduled freshness automation is configured; updates happen when a contributor changes the repository.
+Run **python3 scripts/render_catalog.py** to refresh the bilingual managed tables and [llms.txt](../llms.txt), then **python3 scripts/validate_catalog.py**. Resource nominations are reviewed by contributors. The [daily leaderboards](leaderboards.md) follow the two official ranking sources independently of catalog reviews.
 
 See [CONTRIBUTING.md](../CONTRIBUTING.md) and the [project guide](project-guide.zh-CN.md) for the selection and evidence requirements.

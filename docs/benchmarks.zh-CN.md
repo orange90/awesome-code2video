@@ -2,7 +2,7 @@
 
 **核对日期：2026-12-04。** 这是原始论文与官方榜单的资料汇编，没有自行运行模型。网页榜单可能继续更新；论文结果固定到下列版本。金额均为 **USD**，K = 1,000 token。
 
-[返回中文目录](../README.zh-CN.md) · [成本与 Seedance 对照](costs-and-tokens.md) · [下载结构化快照](../data/benchmarks-2026-12-04.json)
+[查看每日同步的 AA 与 Compass 排名](leaderboards.md) · [返回中文目录](../README.zh-CN.md) · [成本与 Seedance 对照](costs-and-tokens.md) · [下载结构化快照](../data/benchmarks-2026-12-04.json)
 
 ## 先选对评测，再看排名
 
@@ -92,7 +92,7 @@
 
 ### 评测方式
 
-任务覆盖 T2V、I2V、V2V，以 HTML/CSS、SVG、Canvas、Three.js 编程，使用 Remotion 渲染。数据集有 2,104 任务，但论文实际对比使用统一的 **1,054 任务子集**，其中 T2V 360、I2V 347、V2V 347。
+任务覆盖 T2V、I2V、V2V，以 HTML/CSS、SVG、Canvas、[Three.js](https://threejs.org/examples/) 编程，使用 Remotion 渲染。数据集有 2,104 任务，但论文实际对比使用统一的 **1,054 任务子集**，其中 T2V 360、I2V 347、V2V 347。
 
 每题 **一次 API 调用**，使用提供商默认推理设置，不给予执行反馈或修复。评测含 12 个客观指标、5 个主观维度；失败输出的非运行指标记零。`ES` 是成功交付可播放视频的比例。`Avg. Rank` 对各指标名次求均值，**排除 ES 和 TC**，所以不是一个同时衡量质量、成功率和成本的综合分。[论文 §4.1 与 Table 2](https://arxiv.org/html/2610.28416v2#S4)
 
@@ -187,6 +187,8 @@ Harness 版本与推理档位取自 [论文 Appendix C](https://arxiv.org/html/2
 ### 评测方式
 
 Show Lab 的 Code2Video 由 Planner、Coder、Critic 组织 Manim 教育视频。MMMC 提供教育内容评测；Aesthetics 使用布局、美观、逻辑、视觉一致性、准确性与深度等维度。TeachQuiz 通过让模型遗忘概念、再观察视频后的答题恢复情况衡量知识传递，是**模型代理指标**，不能等同于真实学生的学习收益。[论文 §3、Table 1](https://arxiv.org/html/2510.01174v1#S3)
+
+相邻评测 VisualEDU 关注另一道问题：给定一道题，模型能否编写 Manim 代码，把解题推理逐步画对？TeachQuiz 则观察观看教学片后的答题变化。两者可分别用于检查解题过程与知识传递。[VisualEDU 论文](https://aclanthology.org/2025.findings-emnlp.889/)
 
 ### Agent 配置排名与消耗
 

@@ -1,6 +1,6 @@
 # Code-driven video timeline
 
-Reviewed on **2026-12-03**. This timeline selects milestones relevant to the accompanying article. Older graphics, animation, editing and rendering traditions predate these milestones.
+Updated on **2026-12-05**. This timeline selects milestones relevant to the accompanying article. Older graphics, animation, editing and rendering traditions predate these milestones.
 
 | Date | Milestone | Primary source |
 |---|---|---|
@@ -10,6 +10,7 @@ Reviewed on **2026-12-03**. This timeline selects milestones relevant to the acc
 | 2023-07-03 | Remotion 4.0 introduces Studio and interactive parameter editing | [Release](https://www.remotion.dev/blog/4-0) |
 | 2023-11-21 | GPT4Motion preprint: Blender scripts and physics as guidance for diffusion | [Paper](https://arxiv.org/abs/2311.12631) |
 | 2024-05-11 | LogoMotion first preprint: visual-grounded animation code and repair | [Paper](https://arxiv.org/abs/2405.07065) |
+| 2024-08-07 | Data Director preprint describes a multi-agent workflow for turning data into narrated animated stories. Compare the later DATAREEL benchmark. | [Data Director](https://arxiv.org/abs/2408.03876) · [DATAREEL](https://arxiv.org/abs/2604.25220) |
 | 2025-02-26 | TheoremExplainAgent first preprint; later ACL 2025 | [Paper](https://arxiv.org/abs/2502.19400) |
 | 2025-10-01 | Show Lab Code2Video and MMMC; later ICML 2026 | [Paper](https://arxiv.org/abs/2510.01174) |
 | 2025-12-03 | MoReGen first preprint: motion reasoning, simulation and rendering | [Paper](https://arxiv.org/abs/2512.04221) |

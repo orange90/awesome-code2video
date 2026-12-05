@@ -28,7 +28,7 @@ ZH_LINK_LABELS = {
     'gallery': '作品', 'history': '历史', 'index': '索引', 'leaderboard': '榜单',
     'license': '许可', 'paper': '论文', 'pricing': '价格', 'proceedings': '会议论文',
     'project': '项目页', 'release': '发布说明', 'rules': '渲染规则',
-    'template': '模板', 'weights': '权重',
+    'template': '模板', 'weights': '权重', 'export': '导出', 'book': '配套教材', 'dataset': '数据集',
 }
 
 

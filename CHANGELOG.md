@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-05
+
+- Added ALGOGEN, VisPhyWorld / VisPhyBench, LAVE, canvas-sketch and p5.js. Added Data Director to the timeline, VisualEDU to the evaluation guide, creative-coding textbooks and a Three.js examples link.
+- Added a daily comparison page for the official Code2Video-AA and Compass leaderboards.
+
 ## 2026-12-04
 
 - Added bilingual selection notes throughout the catalog, moved generated-footage comparisons and dated Seedance rates into the cost guide, and made the task routes and Folio example the first links in both contents lists.

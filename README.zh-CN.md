@@ -2,7 +2,7 @@
 
 这里收录用代码生成、修改或评测视频的工具与研究。可以从产品宣发、数学科普或 Agent 成片评测出发，先看效果，再看源码和采用条件。
 
-[English](README.md) · [作品画廊](docs/gallery.md) · [发展时间线](docs/timeline.md) · [知乎长文](docs/article.zh-CN.md)
+[English](README.md) · [每日模型榜单](docs/leaderboards.md) · [创意编程教材](docs/project-guide.zh-CN.md#学习资源) · [作品画廊](docs/gallery.md) · [发展时间线](docs/timeline.md) · [知乎长文](docs/article.zh-CN.md)
 
 ## 分类目录
 
@@ -51,7 +51,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 
 <!-- CATALOG:START -->
 
-主清单收录 35 个工具与研究项目，另附 4 个相关资料库。原始资料核对日期为 2026-12-03。
+主清单收录 40 个工具与研究项目，另附 4 个相关资料库。原始资料核对日期为 2026-12-05。
 
 ## 媒体与动画基础
 
@@ -59,6 +59,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 - [MoviePy](https://github.com/Zulko/moviepy) - 使用 Python 自动剪辑、处理和合成视频。已有片段、字幕和旁白，要按不同组合批量出片时，可以把剪辑步骤写成 Python 函数，每次传入一组素材。（官方文档 · [文档](https://zulko.github.io/moviepy/)）
 - [Blender](https://www.blender.org/) - 可通过脚本控制的三维场景、动画、渲染和模拟。制作产品环绕镜头时，可以用脚本固定相机路径，换一个三维模型就能沿用同一套运镜。（官方文档 · [文档](https://docs.blender.org/api/current/)）
 - [Manim Community](https://github.com/ManimCommunity/manim) - 数学动画引擎；社区分支形成于 2020 年。用 Python 控制公式和几何关系，需要自己调布局、渲染。（2020 · 社区文档与动画示例 · [文档](https://docs.manim.community/en/stable/) · [历史](https://docs.manim.community/en/stable/faq/installation.html) · [示例](https://docs.manim.community/en/stable/examples.html)）
+- [p5.js](https://p5js.org/) - 用 JavaScript 编写图形与动画的创意编程库。可从配套教材《The Nature of Code》挑一个力或粒子系统的示例，改一个参数，用 saveGif() 导出短动图。（官方文档与作者教材 · [配套教材](https://natureofcode.com/) · [导出](https://p5js.org/reference/p5/saveGif/)）
 
 ## 视频框架与 Agent 工具
 
@@ -69,6 +70,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 - [Revideo](https://github.com/midrender/revideo) - 使用 TypeScript 编写场景，提供无界面渲染 API 和 React 预览播放器；仓库已迁移至 midrender。应用需要在 React 里预览，又要在后台渲染同一段 TypeScript 场景时，可以共用一套场景代码。（官方文档 · [文档](https://docs.re.video/) · [详解](docs/project-guide.zh-CN.md#revideo)）
 - [Editly](https://github.com/mifi/editly) - 使用 Node.js 与 FFmpeg 按声明式配置剪辑素材，提供 JSON5、命令行和 JavaScript API。已有一组片段，主要工作是排顺序、设转场时，可以从示例剪辑清单改一份配置。（仓库示例 · [示例](https://github.com/mifi/editly/tree/master/examples) · [详解](docs/project-guide.zh-CN.md#editly)）
 - [Diffusion Studio Core](https://github.com/diffusionstudio/core) - 基于 TypeScript、Canvas 与 WebCodecs 的浏览器视频合成引擎，适合时间轴媒体应用。开发浏览器内的时间轴编辑器时可用它做合成。先核对目标浏览器的媒体能力与无水印导出条款。（官方文档 · [文档](https://docs.diffusion.studio/docs) · [详解](docs/project-guide.zh-CN.md#diffusion-studio-core)）
+- [canvas-sketch](https://github.com/mattdesl/canvas-sketch) - 在浏览器运行 JavaScript 生成动画，可导出编号帧序列或视频。还要做后期合成时导出逐帧图片，只需成片时可通过 FFmpeg 直接写出 MP4。（官方导出示例 · [导出](https://github.com/mattdesl/canvas-sketch/blob/master/docs/exporting-artwork.md)）
 
 ## 模板与镜头配方
 
@@ -83,6 +85,8 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 - [EcoVid](https://arxiv.org/abs/2611.40472) - 使用语音时间锚点、几何反馈与缓存感知上下文管理改善跨框架制作流程。制作连续讲解镜头时，如果配音和动作错位，或图形相互遮挡，可以借鉴论文的时间锚点和几何反馈方法。（2026 · 原始论文）
 - [Manim Video Agent](https://github.com/aviasthana1/manim-video-agent) - 从 Markdown brief 出发，规划、检查、渲染并配音 Manim 场景，支持按场景重试。带配音的课程需要分场景返工时，可先核对讲稿与公式，再单独重试有问题的一幕。（项目仓库 · [详解](docs/project-guide.zh-CN.md#manim-video-agent)）
 - [Paper2Video / PaperTalker](https://arxiv.org/abs/2510.05096) - 论文演讲视频工作流与评测，组织幻灯片、字幕、指针、语音及可选人物讲解。按管线要求准备论文源文件，核对讲解、图表与页序。（2025 · 论文与作者样片 · [源码](https://github.com/showlab/Paper2Video) · [项目页](https://showlab.github.io/Paper2Video/) · [详解](docs/project-guide.zh-CN.md#paper2video-papertalker)）
+- [ALGOGEN](https://arxiv.org/abs/2605.12159) - 先用 Python 记录算法执行轨迹，再按指定布局渲染动画。讲排序或遍历时，可先逐步核对元素状态，再调整画面布局。（2026 · 原始论文）
+- [LAVE](https://arxiv.org/abs/2402.10294) - 使用自然语言和 Agent 剪辑已有素材的研究原型。研究如何用一句话改剪辑时，可以沿着素材描述、编辑计划和时间线操作看一次修改怎样完成。（2024 · 原始论文）
 
 ## 训练与结构化动画模型
 
@@ -97,6 +101,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 - [GPT4Motion](https://arxiv.org/abs/2311.12631) - GPT-4 编写 Blender 物理脚本，模拟结果再引导扩散模型生成视频。希望物体怎么落下、怎么碰撞由模拟控制，画面外观交给视频模型时，可以看论文如何连接这两步。（2023 · 原始论文 · [会议论文](https://openaccess.thecvf.com/content/CVPR2024W/PBDL/papers/Lv_GPT4Motion_Scripting_Physical_Motions_in_Text-to-Video_Generation_via_Blender-Oriented_GPT_CVPRW_2024_paper.pdf)）
 - [MoReGen](https://arxiv.org/abs/2512.04221) - Agent、物理模拟器和渲染器生成运动视频，以 MoReSet 研究轨迹与物理有效性。验收条件涉及物体运动轨迹时，可以用 MoReSet 对照要求的路径与实际模拟结果。（2025 · 论文与代码 · [源码](https://github.com/ostadabbas/MoReGen-Multi-Agent-Motion-Reasoning-Engine)）
 - [Coda-DaVinci](https://arxiv.org/abs/2611.26595) - 按任务选择三维代理、模拟和提示方式，引导视频生成模型。镜头需要明确的三维布局或运动约束时，可以按论文中的任务对照，判断要给视频模型提供哪种三维参考。（2026 · 原始论文）
+- [VisPhyWorld / VisPhyBench](https://github.com/TIGER-AI-Lab/VisPhyWorld) - 从参考视频重建可执行的物理模拟，VisPhyBench 提供评测场景。用参考场景分别检查画面和运动，尤其适合观察碰撞或遮挡时物体是否沿合理轨迹移动。（2026 · 作者仓库与评测数据 · [论文](https://arxiv.org/abs/2602.13294) · [数据集](https://huggingface.co/datasets/TIGER-Lab/VisPhyBench-Data)）
 
 ## 基准与评测
 
@@ -105,7 +110,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 - [HeyGen Code2Video Benchmark](https://www.heygen.com/research/introducing-code2video-benchmark) - 在 HyperFrames 上执行创意 brief，使用五个维度评价动效设计。给 HyperFrames 短片设计评审表时，可以借用原始创意任务和五个评分维度。（2026 · 作者评测报告）
 - [Code2Video-AA](https://artificialanalysis.ai/articles/code2video-aa) - Artificial Analysis 对创意 brief 评测的独立实施，报告 token 和调用成本。适合看品牌短片，引用时保留推理设置和价格快照日期。（2026 · 官方榜单与评测方法 · [榜单](https://artificialanalysis.ai/evaluations/code2video-aa)）
 - [AVCodeEdit](https://arxiv.org/abs/2611.41298) - 检查音视频编辑正确性，以及未要求修改内容的保留情况。验收局部改稿时，可用它分别检查指定内容是否改对，以及相邻镜头和声音是否保留。（2026 · 论文与项目页 · [项目页](https://avcodeedit.github.io/)）
-- [DATAREEL](https://arxiv.org/abs/2604.25220) - 由数据表、表达意图、时长与风格参考生成可执行数据动画及同步字幕的评测。适合评估动态图表叙事，留意数值与字幕同步。（2026 · 论文与公开评测 · [源码](https://github.com/vis-nlp/DataReel) · [项目页](https://data-reel.github.io/) · [详解](docs/project-guide.zh-CN.md#datareel)）
+- [DATAREEL](https://arxiv.org/abs/2604.25220) - 由数据表、表达意图、时长与风格参考生成可执行数据动画及同步字幕的评测。适合评估动态图表叙事，留意数值与字幕同步。（2026 · 论文与公开评测 · [源码](https://github.com/vis-nlp/DataReel) · [项目页](https://data-reel.github.io/) · [Data Director](https://arxiv.org/abs/2408.03876) · [详解](docs/project-guide.zh-CN.md#datareel)）
 - [Animation2Code](https://arxiv.org/abs/2606.28593) - 从参考视频重建可执行网页动画，分开评估外观与时间动态是否一致。适合看参考动画还原，比较模型时对齐输入帧率。（2026 · 论文与作者案例 · [源码](https://github.com/anya-ji/animation2code) · [项目页](https://anya-ji.github.io/animation2code-website/)）
 - [VibeVideoBench](https://arxiv.org/abs/2610.35864) - 在不提供生图、生视频模型的环境中，评估 Agent 按要求交付完整音视频的能力。比较对象含模型与 Agent 工具环境，API 费用不含渲染和人工审片。（2026 · 论文与费用表）
 

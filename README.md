@@ -2,7 +2,7 @@
 
 Tools and research for generating, revising and evaluating videos with code. Start with a product launch, a math lesson or an agent evaluation, then inspect the output and its source.
 
-[简体中文](README.zh-CN.md) · [Project gallery](docs/gallery.md) · [Timeline](docs/timeline.md) · [Research guide (中文)](docs/article.zh-CN.md)
+[简体中文](README.zh-CN.md) · [Daily model rankings](docs/leaderboards.md) · [Creative coding tutorials](docs/project-guide.zh-CN.md#学习资源) · [Project gallery](docs/gallery.md) · [Timeline](docs/timeline.md) · [Research guide (中文)](docs/article.zh-CN.md)
 
 ## Contents
 
@@ -49,7 +49,7 @@ The core production loop is: brief → storyboard → program → render → vis
 
 <!-- CATALOG:START -->
 
-The main list covers 35 tools and research projects, followed by 4 related collections. Catalog sources reviewed on 2026-12-03.
+The main list covers 40 tools and research projects, followed by 4 related collections. Catalog sources reviewed on 2026-12-05.
 
 ## Foundations
 
@@ -57,6 +57,7 @@ The main list covers 35 tools and research projects, followed by 4 related colle
 - [MoviePy](https://github.com/Zulko/moviepy) - Python video editing and composition automation. If each variant uses a different clip, caption or voice-over, put the edit in a Python function and pass in the assets for each cut (Official documentation · [docs](https://zulko.github.io/moviepy/)).
 - [Blender](https://www.blender.org/) - Scriptable 3D scenes, animation, rendering and simulation. For a product turntable, script the camera path once and reuse it when the product model changes (Official documentation · [docs](https://docs.blender.org/api/current/)).
 - [Manim Community](https://github.com/ManimCommunity/manim) - Programmatic mathematical animation; the community fork formed in 2020. Use Python to control formulas and geometry. Budget for layout and rendering (2020 · Community docs and examples · [docs](https://docs.manim.community/en/stable/) · [history](https://docs.manim.community/en/stable/faq/installation.html) · [examples](https://docs.manim.community/en/stable/examples.html)).
+- [p5.js](https://p5js.org/) - JavaScript library for drawing and animating sketches. Try a force or particle sketch from The Nature of Code, change one parameter, then export a short loop with saveGif() (Library reference and author textbook · [book](https://natureofcode.com/) · [export](https://p5js.org/reference/p5/saveGif/)).
 
 ## Video frameworks and agent tools
 
@@ -67,6 +68,7 @@ The main list covers 35 tools and research projects, followed by 4 related colle
 - [Revideo](https://github.com/midrender/revideo) - TypeScript scenes, headless rendering and a React preview player; canonical repository moved to midrender. Choose it when an app needs both an interactive React preview and unattended rendering of the same TypeScript scene (Official documentation · [docs](https://docs.re.video/) · [Guide (中文)](docs/project-guide.zh-CN.md#revideo)).
 - [Editly](https://github.com/mifi/editly) - Node.js/FFmpeg declarative video editing from clips, images, text and audio; JSON5, CLI and JavaScript API. Use the example cut lists when your edit is a sequence of supplied clips and transitions that can be described in a configuration file (Repository examples · [examples](https://github.com/mifi/editly/tree/master/examples) · [Guide (中文)](docs/project-guide.zh-CN.md#editly)).
 - [Diffusion Studio Core](https://github.com/diffusionstudio/core) - TypeScript browser compositing engine using Canvas and WebCodecs for timeline-based media applications. Use it to build a timeline editor in the browser. Check the target browsers’ media support and the terms for exporting without a watermark (Official documentation · [docs](https://docs.diffusion.studio/docs) · [Guide (中文)](docs/project-guide.zh-CN.md#diffusion-studio-core)).
+- [canvas-sketch](https://github.com/mattdesl/canvas-sketch) - Renders JavaScript sketches in the browser and exports numbered frames or video. Keep individual frames for compositing, or stream them to FFmpeg to write an MP4 directly (Official export examples · [export](https://github.com/mattdesl/canvas-sketch/blob/master/docs/exporting-artwork.md)).
 
 ## Templates and shot recipes
 
@@ -81,6 +83,8 @@ The main list covers 35 tools and research projects, followed by 4 related colle
 - [EcoVid](https://arxiv.org/abs/2611.40472) - Speech timing anchors, geometry feedback and cache-aware context management across video frameworks. Consult the timing and geometry feedback methods when a narrated sequence drifts out of sync or its objects overlap (2026 · Research paper).
 - [Manim Video Agent](https://github.com/aviasthana1/manim-video-agent) - Markdown brief to planned, reviewed, rendered and narrated Manim scenes with per-scene retries. Use it when a narrated lesson needs scene-by-scene revision. Inspect the script and math before retrying an individual scene (Project repository · [Guide (中文)](docs/project-guide.zh-CN.md#manim-video-agent)).
 - [Paper2Video / PaperTalker](https://arxiv.org/abs/2510.05096) - Scientific-paper presentation pipeline and benchmark: slides, subtitles, cursor alignment, speech and optional talking head. Prepare the paper sources required by the pipeline. Check narration and slide order (2025 · Paper and author examples · [code](https://github.com/showlab/Paper2Video) · [project](https://showlab.github.io/Paper2Video/) · [Guide (中文)](docs/project-guide.zh-CN.md#paper2video-papertalker)).
+- [ALGOGEN](https://arxiv.org/abs/2605.12159) - Turns algorithm execution traces into animations with a deterministic renderer. For a sorting or traversal lesson, inspect the sequence of states before adjusting the drawing (2026 · Research paper).
+- [LAVE](https://arxiv.org/abs/2402.10294) - Research prototype for editing existing footage with a language-guided agent. Study how footage descriptions help an editor turn a request into a sequence of timeline edits (2024 · Research paper).
 
 ## Training and structured animation models
 
@@ -95,6 +99,7 @@ The main list covers 35 tools and research projects, followed by 4 related colle
 - [GPT4Motion](https://arxiv.org/abs/2311.12631) - GPT-4 authors Blender physics scripts whose renders condition a diffusion model. Read this when you want the motion of a falling or colliding object to come from a simulation and its appearance from a video model (2023 · Research paper · [proceedings](https://openaccess.thecvf.com/content/CVPR2024W/PBDL/papers/Lv_GPT4Motion_Scripting_Physical_Motions_in_Text-to-Video_Generation_via_Blender-Oriented_GPT_CVPRW_2024_paper.pdf)).
 - [MoReGen](https://arxiv.org/abs/2512.04221) - Agents, physics simulators and renderers produce code-based motion videos; MoReSet evaluates trajectories. Use MoReSet when the acceptance criterion is an object's trajectory. Compare the simulated movement with the requested path (2025 · Paper and code · [code](https://github.com/ostadabbas/MoReGen-Multi-Agent-Motion-Reasoning-Engine)).
 - [Coda-DaVinci](https://arxiv.org/abs/2611.26595) - Task-adaptive 3D proxies, simulation and prompting to guide a video generator. Read this when a shot needs explicit 3D layout or motion guidance. The paper shows how the choice of proxy depends on the task (2026 · Research paper).
+- [VisPhyWorld / VisPhyBench](https://github.com/TIGER-AI-Lab/VisPhyWorld) - Reconstructs observed motion as executable simulation code. Use the reference scenes to check both appearance and motion when objects collide or pass behind one another (2026 · Author repository and benchmark · [paper](https://arxiv.org/abs/2602.13294) · [dataset](https://huggingface.co/datasets/TIGER-Lab/VisPhyBench-Data)).
 
 ## Benchmarks and evaluation
 
@@ -103,7 +108,7 @@ The main list covers 35 tools and research projects, followed by 4 related colle
 - [HeyGen Code2Video Benchmark](https://www.heygen.com/research/introducing-code2video-benchmark) - Creative briefs rendered with HyperFrames; five-axis motion-design evaluation. Use the creative briefs and judging axes to design a motion-design review for a HyperFrames project (2026 · Author evaluation report).
 - [Code2Video-AA](https://artificialanalysis.ai/articles/code2video-aa) - Artificial Analysis implementation of the creative-brief evaluation with token and cost reporting. Use for short brand briefs. Keep the model setting and cost snapshot date (2026 · Published leaderboard and methodology · [leaderboard](https://artificialanalysis.ai/evaluations/code2video-aa)).
 - [AVCodeEdit](https://arxiv.org/abs/2611.41298) - Audio-video editing benchmark covering requested edits and preservation of untouched content. Use it for revision tests where the requested change must land and the surrounding audio and shots must stay intact (2026 · Paper and project page · [project](https://avcodeedit.github.io/)).
-- [DATAREEL](https://arxiv.org/abs/2604.25220) - Data table, intent, duration and style reference to executable animated data stories with synchronized subtitles. Use this to evaluate chart stories. Check data accuracy and subtitle timing (2026 · Paper and released benchmark · [code](https://github.com/vis-nlp/DataReel) · [project](https://data-reel.github.io/) · [Guide (中文)](docs/project-guide.zh-CN.md#datareel)).
+- [DATAREEL](https://arxiv.org/abs/2604.25220) - Data table, intent, duration and style reference to executable animated data stories with synchronized subtitles. Use this to evaluate chart stories. Check data accuracy and subtitle timing (2026 · Paper and released benchmark · [code](https://github.com/vis-nlp/DataReel) · [project](https://data-reel.github.io/) · [Data Director](https://arxiv.org/abs/2408.03876) · [Guide (中文)](docs/project-guide.zh-CN.md#datareel)).
 - [Animation2Code](https://arxiv.org/abs/2606.28593) - Reconstructs executable web animations from reference video; separates visual appearance from temporal fidelity. Compare reference reconstruction at the same input frame rate (2026 · Paper and author examples · [code](https://github.com/anya-ji/animation2code) · [project](https://anya-ji.github.io/animation2code-website/)).
 - [VibeVideoBench](https://arxiv.org/abs/2610.35864) - End-to-end agent video-delivery benchmark with audio requirements and no image/video generation models available. Compare model plus agent harness. API costs omit rendering and human review (2026 · Paper and cost tables).
 

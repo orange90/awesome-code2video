@@ -1,0 +1,41 @@
+name: Update model leaderboards
+
+on:
+  schedule:
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: update-model-leaderboards
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download official leaderboard sources
+        run: |
+          curl -fsSL --retry 3 --max-time 50 https://artificialanalysis.ai/evaluations/code2video-aa -o "$RUNNER_TEMP/aa.html"
+          curl -fsSL --retry 3 --max-time 50 https://code2video-compass.github.io/benchmark-data.js -o "$RUNNER_TEMP/compass.js"
+      - name: Build and validate rankings
+        run: |
+          python3 scripts/update_leaderboards.py "$RUNNER_TEMP/aa.html" "$RUNNER_TEMP/compass.js"
+          python3 scripts/validate_catalog.py
+          python3 scripts/render_benchmarks.py --check
+      - name: Publish changes
+        run: |
+          if git diff --quiet -- docs/leaderboards.md; then
+            echo 'Rankings are unchanged.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- docs/leaderboards.md
+          git commit -m 'Refresh official code-to-video rankings'
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

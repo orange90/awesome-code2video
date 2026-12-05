@@ -1,7 +1,7 @@
 {
   "title": "Awesome Code2Video",
   "schema_version": 1,
-  "last_reviewed": "2026-12-03",
+  "last_reviewed": "2026-12-05",
   "scope": "Curated primary-source resources on programmatic video, video as code, code-based generation and agentic production. Adjacent and closed-model comparisons are labeled.",
   "verification_note": "Metadata, primary links and described scope reviewed; upstream previews are attributed demonstrations, not local renders. Related lists are discovery references. No unified runtime reproduction. Dates and availability notes are explicit.",
   "resources": [
@@ -715,7 +715,8 @@
       "links": {
         "paper": "https://arxiv.org/abs/2604.25220",
         "code": "https://github.com/vis-nlp/DataReel",
-        "project": "https://data-reel.github.io/"
+        "project": "https://data-reel.github.io/",
+        "Data Director": "https://arxiv.org/abs/2408.03876"
       },
       "first_publication": "2026-04-28",
       "availability": "Research and public repository; do not infer dataset redistribution permission from repository visibility.",
@@ -848,6 +849,111 @@
         "evidence_zh": "原目录",
         "use_note_en": "Use its animation-stack categories to locate the layer you need, such as rendering or animation authoring.",
         "use_note_zh": "拿不准应该找渲染器还是动画创作工具时，可先按技术栈分层定位。"
+      }
+    },
+    {
+      "id": "algogen",
+      "name": "ALGOGEN",
+      "category": "agents",
+      "year": 2026,
+      "summary_en": "Turns algorithm execution traces into animations with a deterministic renderer.",
+      "summary_zh": "先用 Python 记录算法执行轨迹，再按指定布局渲染动画。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.12159"
+      },
+      "discovered_via": [
+        "https://github.com/zsyverse/awesome-code2video"
+      ],
+      "selection": {
+        "evidence_en": "Research paper",
+        "evidence_zh": "原始论文",
+        "use_note_en": "For a sorting or traversal lesson, inspect the sequence of states before adjusting the drawing.",
+        "use_note_zh": "讲排序或遍历时，可先逐步核对元素状态，再调整画面布局。"
+      }
+    },
+    {
+      "id": "visphyworld",
+      "name": "VisPhyWorld / VisPhyBench",
+      "category": "hybrid",
+      "year": 2026,
+      "summary_en": "Reconstructs observed motion as executable simulation code.",
+      "summary_zh": "从参考视频重建可执行的物理模拟，VisPhyBench 提供评测场景。",
+      "links": {
+        "code": "https://github.com/TIGER-AI-Lab/VisPhyWorld",
+        "paper": "https://arxiv.org/abs/2602.13294",
+        "dataset": "https://huggingface.co/datasets/TIGER-Lab/VisPhyBench-Data"
+      },
+      "discovered_via": [
+        "https://github.com/zsyverse/awesome-code2video"
+      ],
+      "selection": {
+        "evidence_en": "Author repository and benchmark",
+        "evidence_zh": "作者仓库与评测数据",
+        "use_note_en": "Use the reference scenes to check both appearance and motion when objects collide or pass behind one another.",
+        "use_note_zh": "用参考场景分别检查画面和运动，尤其适合观察碰撞或遮挡时物体是否沿合理轨迹移动。"
+      }
+    },
+    {
+      "id": "lave",
+      "name": "LAVE",
+      "category": "agents",
+      "year": 2024,
+      "summary_en": "Research prototype for editing existing footage with a language-guided agent.",
+      "summary_zh": "使用自然语言和 Agent 剪辑已有素材的研究原型。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2402.10294"
+      },
+      "discovered_via": [
+        "https://github.com/zsyverse/awesome-code2video"
+      ],
+      "selection": {
+        "evidence_en": "Research paper",
+        "evidence_zh": "原始论文",
+        "use_note_en": "Study how footage descriptions help an editor turn a request into a sequence of timeline edits.",
+        "use_note_zh": "研究如何用一句话改剪辑时，可以沿着素材描述、编辑计划和时间线操作看一次修改怎样完成。"
+      }
+    },
+    {
+      "id": "canvas-sketch",
+      "name": "canvas-sketch",
+      "category": "frameworks",
+      "year": null,
+      "summary_en": "Renders JavaScript sketches in the browser and exports numbered frames or video.",
+      "summary_zh": "在浏览器运行 JavaScript 生成动画，可导出编号帧序列或视频。",
+      "links": {
+        "code": "https://github.com/mattdesl/canvas-sketch",
+        "export": "https://github.com/mattdesl/canvas-sketch/blob/master/docs/exporting-artwork.md"
+      },
+      "discovered_via": [
+        "https://github.com/terkelg/awesome-creative-coding"
+      ],
+      "selection": {
+        "evidence_en": "Official export examples",
+        "evidence_zh": "官方导出示例",
+        "use_note_en": "Keep individual frames for compositing, or stream them to FFmpeg to write an MP4 directly.",
+        "use_note_zh": "还要做后期合成时导出逐帧图片，只需成片时可通过 FFmpeg 直接写出 MP4。"
+      }
+    },
+    {
+      "id": "p5js",
+      "name": "p5.js",
+      "category": "foundations",
+      "year": null,
+      "summary_en": "JavaScript library for drawing and animating sketches.",
+      "summary_zh": "用 JavaScript 编写图形与动画的创意编程库。",
+      "links": {
+        "project": "https://p5js.org/",
+        "book": "https://natureofcode.com/",
+        "export": "https://p5js.org/reference/p5/saveGif/"
+      },
+      "discovered_via": [
+        "https://github.com/terkelg/awesome-creative-coding"
+      ],
+      "selection": {
+        "evidence_en": "Library reference and author textbook",
+        "evidence_zh": "官方文档与作者教材",
+        "use_note_en": "Try a force or particle sketch from The Nature of Code, change one parameter, then export a short loop with saveGif().",
+        "use_note_zh": "可从配套教材《The Nature of Code》挑一个力或粒子系统的示例，改一个参数，用 saveGif() 导出短动图。"
       }
     }
   ]

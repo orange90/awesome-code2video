@@ -1,0 +1,135 @@
+#!/usr/bin/env python3
+"""Build the daily ranking page from the two official responses downloaded by CI."""
+
+import argparse
+import html
+from html.parser import HTMLParser
+import json
+import math
+from pathlib import Path
+import re
+
+ROOT = Path(__file__).resolve().parents[1]
+PAGE = ROOT / "docs/leaderboards.md"
+
+
+class Tables(HTMLParser):
+    """Read visible HTML table cells, including text split by nested spans."""
+
+    def __init__(self):
+        super().__init__()
+        self.tables = []
+        self.table = self.row = self.cell = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "table":
+            self.table = []
+        elif self.table is not None and tag == "tr":
+            self.row = []
+        elif self.row is not None and tag in ("th", "td"):
+            self.cell = []
+
+    def handle_data(self, data):
+        if self.cell is not None:
+            self.cell.append(data)
+
+    def handle_endtag(self, tag):
+        if tag in ("th", "td") and self.cell is not None:
+            self.row.append(" ".join("".join(self.cell).split()))
+            self.cell = None
+        elif tag == "tr" and self.row is not None:
+            self.table.append(self.row)
+            self.row = None
+        elif tag == "table" and self.table is not None:
+            self.tables.append(self.table)
+            self.table = None
+
+
+def label(value):
+    if not isinstance(value, str) or not value.strip() or len(value) > 250:
+        raise ValueError("Invalid model or provider name")
+    plain = " ".join(value.split())
+    return re.sub(r"([\\|`*_\[\]~])", r"\\\1", html.escape(plain, quote=False))
+
+
+def aa_rows(source):
+    parser = Tables()
+    parser.feed(source)
+    parser.close()
+    matches = [table[1:] for table in parser.tables
+               if table and table[0] == ["", "Creator", "Name", "Elo"]]
+    counts = set(re.findall(r"See all (\d+) models", source))
+    if len(matches) != 1 or counts != {str(len(matches[0]))} or not matches[0]:
+        raise ValueError("AA ranking table missing, incomplete, or total no longer verifiable")
+    rows = []
+    seen = set()
+    last_elo = math.inf
+    for place, (rank, creator, model, score) in enumerate(matches[0], 1):
+        parts = re.fullmatch(r"(\d+)\s*±\s*(\d+)", score)
+        if int(rank) != place or not parts or (creator, model) in seen:
+            raise ValueError(f"Invalid AA rank, score or duplicate at row {place}")
+        elo, margin = map(int, parts.groups())
+        if elo > last_elo:
+            raise ValueError("AA results no longer ordered by Elo")
+        last_elo = elo
+        seen.add((creator, model))
+        rows.append(f"| {place} | {label(model)} | {label(creator)} | {elo} ± {margin} |")
+    return rows
+
+
+def compass_rows(source):
+    prefix = "window.COMPASS_DATA = "
+    source = source.strip()
+    if not source.startswith(prefix):
+        raise ValueError("Unexpected Compass data format")
+    data = json.loads(source.removeprefix(prefix).removesuffix(";"))
+    models = {m["id"]: label(m["name"]) for m in data["models"]}
+    results = [r for r in data["results"] if r["setting"] == "Overall"]
+    if (not models or len(results) != len(models) or len(models) != data["counts"]["models"]
+            or len(models) != len(data["models"]) or {r["model"] for r in results} != models.keys()):
+        raise ValueError("Compass Overall results do not match the published model inventory")
+    rows = []
+    for row in sorted(results, key=lambda r: (r["paper_average_rank"], r["model"])):
+        rank = row["paper_average_rank"]
+        success = row["metrics"]["ES"]["value"]
+        tokens = row["metrics"]["TC"]["value"]
+        if not (1 <= rank <= len(models) and 0 <= success <= 1 and math.isfinite(tokens) and tokens >= 0):
+            raise ValueError(f"Invalid Compass metrics for {row['model']}")
+        rows.append(f"| {models[row['model']]} | {rank:.3f} | {success:.3f} | {tokens:,g} |")
+    return rows
+
+
+def main():
+    args = argparse.ArgumentParser(description=__doc__)
+    args.add_argument("aa_html", type=Path)
+    args.add_argument("compass_js", type=Path)
+    files = args.parse_args()
+    aa = aa_rows(files.aa_html.read_text(encoding="utf-8"))
+    compass = compass_rows(files.compass_js.read_text(encoding="utf-8"))
+    lines = [
+        "# 代码视频模型能力榜单 · Code-to-video leaderboards", "",
+        "每天北京时间 08:17 计划核对两份官方榜单，数据变化时更新本页。"
+        "[最近同步记录](https://github.com/orange90/awesome-code2video/actions/workflows/update-leaderboards.yml) · "
+        "[评测方法、历史费用与 token 快照](benchmarks.zh-CN.md)", "",
+        "## Code2Video-AA", "",
+        f"产品与品牌短片生成，共 {len(aa)} 个模型设置。按官方 Elo 从高到低排列，保留原站的不确定度。"
+        "[Artificial Analysis 原榜](https://artificialanalysis.ai/evaluations/code2video-aa)", "",
+        "| 排名 | 模型与推理设置 | 提供方 | Elo ↑ |", "|---:|---|---|---:|", *aa, "",
+        "## Code2Video-Compass", "",
+        f"文字、图片和视频参考生成视频代码，共 {len(compass)} 个模型，取官方 Overall 表。"
+        "平均名次越低越好。ES 是成功交付可播放视频的比例，TC 是每道尝试任务的平均输出 token（含推理）。"
+        "[项目榜单](https://code2video-compass.github.io/#leaderboard) · "
+        "[官方数据](https://code2video-compass.github.io/benchmark-data.js)", "",
+        "| 模型 | 平均名次 ↓ | ES ↑ | TC |", "|---|---:|---:|---:|", *compass, "",
+    ]
+    # Finish validating both responses before replacing the last published page.
+    content = "\n".join(lines)
+    if not PAGE.exists() or PAGE.read_text(encoding="utf-8") != content:
+        temporary = PAGE.with_suffix(".md.tmp")
+        temporary.write_text(content, encoding="utf-8")
+        temporary.replace(PAGE)
+    print(f"Verified {len(aa)} AA rows and {len(compass)} Compass rows.")
+
+
+if __name__ == "__main__":
+    main()
