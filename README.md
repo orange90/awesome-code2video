@@ -8,7 +8,6 @@ Tools and research for generating, revising and evaluating videos with code. Sta
 
 - [Top five models](#top-five-models)
 - [Choose a route](#choose-a-route)
-- [One brief, two cuts](#one-brief-two-cuts)
 - [Terminology and scope](#terminology-and-scope)
 - [Foundations](#foundations)
 - [Video frameworks and agent tools](#video-frameworks-and-agent-tools)
@@ -59,14 +58,6 @@ Last synced **2026-12-05 23:45:57 (Beijing time, UTC+8)**. [Full rankings and me
 | An agent that delivers a finished video | [Nine systems compared (中文)](docs/benchmarks.zh-CN.md#vibevideobench) | [VibeVideoBench protocol and results](https://arxiv.org/html/2610.35864v3) | Compare playable delivery, quality and API cost under the same task and tool budget. |
 
 [When to use generated footage and what Seedance costs](docs/costs-and-tokens.md#when-to-use-generated-footage)
-
-## One brief, two cuts
-
-**Folio** is our ten-second product update for a fictional task manager. The revision swaps a board for a weekly calendar. Both cuts use the same opening and closing shots.
-
-![Two renders side by side. The original uses a mint task board and the revision uses an apricot calendar.](examples/folio/comparison.png)
-
-[Play the side-by-side preview](examples/folio/comparison.webp) · [Download both cuts and reproduce the edit](examples/folio/README.md) · [Editable renderer](examples/folio/render.py)
 
 ## Terminology and scope
 

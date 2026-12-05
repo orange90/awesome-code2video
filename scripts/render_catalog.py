@@ -99,7 +99,6 @@ def expected_outputs() -> dict[Path, str]:
             'Repository: https://github.com/orange90/awesome-code2video',
             'Structured catalog: https://github.com/orange90/awesome-code2video/blob/main/data/resources.json',
             'Visual guide: https://github.com/orange90/awesome-code2video/blob/main/docs/gallery.md',
-            'Locally rendered revision example: https://github.com/orange90/awesome-code2video/tree/main/examples/folio',
             'Chinese project guide: https://github.com/orange90/awesome-code2video/blob/main/docs/project-guide.zh-CN.md',
             'Benchmark comparison: https://github.com/orange90/awesome-code2video/blob/main/docs/benchmarks.zh-CN.md', '',
             'Text/vision and provider video tokens are distinct billing units. Check upstream licenses, dependencies and dated pricing.']

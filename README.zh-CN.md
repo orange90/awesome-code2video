@@ -8,7 +8,6 @@
 
 - [模型榜单前五名](#模型榜单前五名)
 - [按任务选路线](#按任务选路线)
-- [一个需求，两版成片](#一个需求两版成片)
 - [名称与范围](#名称与范围)
 - [媒体与动画基础](#媒体与动画基础)
 - [视频框架与 Agent 工具](#视频框架与-agent-工具)
@@ -59,14 +58,6 @@
 | 让 Agent 独立交成片 | [九套系统的成片质量与费用](docs/benchmarks.zh-CN.md#vibevideobench) | [VibeVideoBench 原始实验](https://arxiv.org/html/2610.35864v3) | 对齐任务、时间预算和工具环境，再比较可播放率、质量与 API 费用。 |
 
 [什么时候需要生成式视频素材？看 Seedance 的用法与费用对照](docs/costs-and-tokens.md#when-to-use-generated-footage)
-
-## 一个需求，两版成片
-
-**Folio** 是本仓库制作的 10 秒虚构产品更新片。第一版介绍任务看板，第二版换成周日历。片头和片尾沿用，可以并排看改稿效果，也可以改成自己的界面重渲染。
-
-![同一时间点的两版画面。左侧是薄荷绿看板，右侧是杏色周日历。](examples/folio/comparison.png)
-
-[播放双版对照动图](examples/folio/comparison.webp) · [下载成片、查看改稿耗时与复现步骤](examples/folio/README.md) · [可编辑渲染源码](examples/folio/render.py)
 
 ## 名称与范围
 

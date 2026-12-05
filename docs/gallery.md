@@ -4,12 +4,6 @@
 
 The entries under Video Shotcraft, Revideo, Show Lab and PaperTalker are **upstream author previews and method figures**, not videos rendered or benchmarked by this repository. Images are stored locally at their original bytes with pinned source commits, attribution and license files. Click an image for its original size; follow the demonstration links to see motion.
 
-## Made here · Folio
-
-[Watch both ten-second cuts, inspect the editable inputs and reproduce the comparison](../examples/folio/README.md). The two original product screens show the same tasks in board and calendar views.
-
-![Folio board and calendar in the same shot](../examples/folio/comparison.png)
-
 ## Product promotion — Video Shotcraft
 
 ![Upstream Video Shotcraft shot previews](../assets/upstream/shotcraft.webp)
