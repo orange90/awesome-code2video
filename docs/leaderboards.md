@@ -1,6 +1,6 @@
 # 代码视频模型能力榜单 · Code-to-video leaderboards
 
-最近同步于 **2026-12-05 23:45:57（北京时间，UTC+8）**。每天北京时间 08:17 计划核对两份官方榜单。[最近同步记录](https://github.com/orange90/awesome-code2video/actions/workflows/update-leaderboards.yml) · [评测方法、历史费用与 token 快照](benchmarks.zh-CN.md)
+最近同步于 **2026-12-06 15:38:14（北京时间，UTC+8）**。每天北京时间 08:17 计划核对两份官方榜单。[最近同步记录](https://github.com/orange90/awesome-code2video/actions/workflows/update-leaderboards.yml) · [评测方法、历史费用与 token 快照](benchmarks.zh-CN.md)
 
 ## Code2Video-AA
 

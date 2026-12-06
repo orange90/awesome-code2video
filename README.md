@@ -25,7 +25,7 @@ Tools and research for generating, revising and evaluating videos with code. Sta
 
 <!-- LEADERBOARDS:START -->
 
-Last synced **2026-12-05 23:45:57 (Beijing time, UTC+8)**. [Full rankings and metric definitions](docs/leaderboards.md)
+Last synced **2026-12-06 15:38:14 (Beijing time, UTC+8)**. [Full rankings and metric definitions](docs/leaderboards.md)
 
 **Code2Video-AA**
 
