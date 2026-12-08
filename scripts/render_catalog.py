@@ -19,7 +19,6 @@ CATEGORIES = [
     ('hybrid', 'Physics, simulation and code–pixel hybrids', '物理模拟与代码和像素混合路线'),
     ('benchmarks', 'Benchmarks and evaluation', '基准与评测'),
     ('comparisons', 'Video-model comparisons', '视频生成模型对照'),
-    ('related', 'Related resource collections', '相关资料库'),
 ]
 
 
@@ -64,19 +63,18 @@ def replace_block(text: str, content: str) -> str:
 def expected_outputs() -> dict[Path, str]:
     data = json.loads((ROOT / 'data/resources.json').read_text(encoding='utf-8'))
     records = data['resources']
-    related = sum(r['category'] == 'related' for r in records)
     comparisons = [r for r in records if r['category'] == 'comparisons']
-    core = len(records) - related - len(comparisons)
+    core = len(records) - len(comparisons)
     reviewed = data['last_reviewed']
     outputs = {}
     for file, lang in [('README.md', 'en'), ('README.zh-CN.md', 'zh')]:
         path = ROOT / file
         if lang == 'zh':
-            overview = (f'主清单收录 {core} 个工具与研究项目，另附 {related} 个相关资料库。'
+            overview = (f'主清单收录 {core} 个工具与研究项目。'
                         f'原始资料核对日期为 {reviewed}。')
         else:
-            overview = (f'The main list covers {core} tools and research projects, followed by '
-                        f'{related} related collections. Catalog sources reviewed on {reviewed}.')
+            overview = (f'The main list covers {core} tools and research projects. '
+                        f'Catalog sources reviewed on {reviewed}.')
         parts = [overview]
         for category, en, zh in CATEGORIES:
             if category == 'comparisons':

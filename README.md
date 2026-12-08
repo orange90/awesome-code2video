@@ -16,7 +16,6 @@ Tools and research for generating, revising and evaluating videos with code. Sta
 - [Training and structured animation models](#training-and-structured-animation-models)
 - [Physics, simulation and code–pixel hybrids](#physics-simulation-and-codepixel-hybrids)
 - [Benchmarks and evaluation](#benchmarks-and-evaluation)
-- [Related resource collections](#related-resource-collections)
 - [Timeline and illustrations](#timeline-and-illustrations)
 - [Evidence and maintenance](#evidence-and-maintenance)
 - [License](#license)
@@ -69,7 +68,7 @@ The core production loop is: brief → storyboard → program → render → vis
 
 <!-- CATALOG:START -->
 
-The main list covers 40 tools and research projects, followed by 4 related collections. Catalog sources reviewed on 2026-12-05.
+The main list covers 40 tools and research projects. Catalog sources reviewed on 2026-12-05.
 
 ## Foundations
 
@@ -131,13 +130,6 @@ The main list covers 40 tools and research projects, followed by 4 related colle
 - [DATAREEL](https://arxiv.org/abs/2604.25220) - Data table, intent, duration and style reference to executable animated data stories with synchronized subtitles. Use this to evaluate chart stories. Check data accuracy and subtitle timing (2026 · Paper and released benchmark · [code](https://github.com/vis-nlp/DataReel) · [project](https://data-reel.github.io/) · [Data Director](https://arxiv.org/abs/2408.03876) · [Guide (中文)](docs/project-guide.zh-CN.md#datareel)).
 - [Animation2Code](https://arxiv.org/abs/2606.28593) - Reconstructs executable web animations from reference video; separates visual appearance from temporal fidelity. Compare reference reconstruction at the same input frame rate (2026 · Paper and author examples · [code](https://github.com/anya-ji/animation2code) · [project](https://anya-ji.github.io/animation2code-website/)).
 - [VibeVideoBench](https://arxiv.org/abs/2610.35864) - End-to-end agent video-delivery benchmark with audio requirements and no image/video generation models available. Compare model plus agent harness. API costs omit rendering and human review (2026 · Paper and cost tables).
-
-## Related resource collections
-
-- [zsyverse/awesome-code2video](https://github.com/zsyverse/awesome-code2video) - Research-oriented list covering papers, benchmarks, training, simulation and production agents. Follow its paper categories when tracing the literature behind a benchmark or training method (Upstream catalog).
-- [imjszhang/awesome-code-video](https://github.com/imjszhang/awesome-code-video) - Creator-oriented collection of previews, editable examples, shot recipes, styles and reuse notes. Browse the previews when you know the shot you want but need an editable example to start from (Upstream catalog).
-- [ZanePoe/awesome_ai_video_creation](https://github.com/ZanePoe/awesome_ai_video_creation) - Broad creator-tool catalog grouping editors, agents, code-video tools and adjacent media workflows. Use it to find tools for the wider production workflow, especially when an edit also needs an asset or an external editor (Upstream catalog).
-- [wjlgatech/animate-anything](https://github.com/wjlgatech/animate-anything) - Animation-stack taxonomy with structured indexes and agent-readable discovery. Use its animation-stack categories to locate the layer you need, such as rendering or animation authoring (Upstream catalog).
 
 <!-- CATALOG:END -->
 

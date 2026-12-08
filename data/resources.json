@@ -3,7 +3,7 @@
   "schema_version": 1,
   "last_reviewed": "2026-12-05",
   "scope": "Curated primary-source resources on programmatic video, video as code, code-based generation and agentic production. Adjacent and closed-model comparisons are labeled.",
-  "verification_note": "Metadata, primary links and described scope reviewed; upstream previews are attributed demonstrations, not local renders. Related lists are discovery references. No unified runtime reproduction. Dates and availability notes are explicit.",
+  "verification_note": "Metadata, primary links and described scope reviewed; upstream previews are attributed demonstrations, not local renders. No unified runtime reproduction. Dates and availability notes are explicit.",
   "resources": [
     {
       "id": "ffmpeg",
@@ -777,78 +777,6 @@
         "evidence_zh": "论文与费用表",
         "use_note_en": "Compare model plus agent harness. API costs omit rendering and human review.",
         "use_note_zh": "比较对象含模型与 Agent 工具环境，API 费用不含渲染和人工审片。"
-      }
-    },
-    {
-      "id": "related-code2video",
-      "name": "zsyverse/awesome-code2video",
-      "category": "related",
-      "year": null,
-      "summary_en": "Research-oriented list covering papers, benchmarks, training, simulation and production agents.",
-      "summary_zh": "偏研究的论文与评测目录，覆盖训练、模拟和制作 Agent。",
-      "links": {
-        "code": "https://github.com/zsyverse/awesome-code2video"
-      },
-      "scope_note": "Discovery and organizational reference; individual resources are checked against their own primary sources.",
-      "selection": {
-        "evidence_en": "Upstream catalog",
-        "evidence_zh": "原目录",
-        "use_note_en": "Follow its paper categories when tracing the literature behind a benchmark or training method.",
-        "use_note_zh": "追查某个评测或训练方法的相关论文时，可沿这个目录的研究分类继续读。"
-      }
-    },
-    {
-      "id": "related-code-video",
-      "name": "imjszhang/awesome-code-video",
-      "category": "related",
-      "year": null,
-      "summary_en": "Creator-oriented collection of previews, editable examples, shot recipes, styles and reuse notes.",
-      "summary_zh": "偏创作的作品预览、可编辑案例、镜头配方、风格与复用说明。",
-      "links": {
-        "code": "https://github.com/imjszhang/awesome-code-video"
-      },
-      "scope_note": "Discovery and organizational reference; individual resources are checked against their own primary sources.",
-      "selection": {
-        "evidence_en": "Upstream catalog",
-        "evidence_zh": "原目录",
-        "use_note_en": "Browse the previews when you know the shot you want but need an editable example to start from.",
-        "use_note_zh": "已经知道想要的镜头效果时，可先浏览预览，再挑能改源码的示例。"
-      }
-    },
-    {
-      "id": "related-ai-creation",
-      "name": "ZanePoe/awesome_ai_video_creation",
-      "category": "related",
-      "year": null,
-      "summary_en": "Broad creator-tool catalog grouping editors, agents, code-video tools and adjacent media workflows.",
-      "summary_zh": "覆盖编辑器、Agent、代码视频和相邻媒体工作流的创作者工具目录。",
-      "links": {
-        "code": "https://github.com/ZanePoe/awesome_ai_video_creation"
-      },
-      "scope_note": "Discovery and organizational reference; individual resources are checked against their own primary sources.",
-      "selection": {
-        "evidence_en": "Upstream catalog",
-        "evidence_zh": "原目录",
-        "use_note_en": "Use it to find tools for the wider production workflow, especially when an edit also needs an asset or an external editor.",
-        "use_note_zh": "制作流程还缺素材工具或外部编辑器时，可以从这里扩展检索范围。"
-      }
-    },
-    {
-      "id": "related-animation",
-      "name": "wjlgatech/animate-anything",
-      "category": "related",
-      "year": null,
-      "summary_en": "Animation-stack taxonomy with structured indexes and agent-readable discovery.",
-      "summary_zh": "按动画技术栈分层，并提供结构化和 Agent 可读索引的目录。",
-      "links": {
-        "code": "https://github.com/wjlgatech/animate-anything"
-      },
-      "scope_note": "Discovery and organizational reference; individual resources are checked against their own primary sources.",
-      "selection": {
-        "evidence_en": "Upstream catalog",
-        "evidence_zh": "原目录",
-        "use_note_en": "Use its animation-stack categories to locate the layer you need, such as rendering or animation authoring.",
-        "use_note_zh": "拿不准应该找渲染器还是动画创作工具时，可先按技术栈分层定位。"
       }
     },
     {

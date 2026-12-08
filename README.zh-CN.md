@@ -16,7 +16,6 @@
 - [训练与结构化动画模型](#训练与结构化动画模型)
 - [物理模拟与代码和像素混合路线](#物理模拟与代码和像素混合路线)
 - [基准与评测](#基准与评测)
-- [相关资料库](#相关资料库)
 - [时间线与配图](#时间线与配图)
 - [贡献与维护](#贡献与维护)
 - [许可](#许可)
@@ -71,7 +70,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 
 <!-- CATALOG:START -->
 
-主清单收录 40 个工具与研究项目，另附 4 个相关资料库。原始资料核对日期为 2026-12-05。
+主清单收录 40 个工具与研究项目。原始资料核对日期为 2026-12-05。
 
 ## 媒体与动画基础
 
@@ -134,13 +133,6 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 - [Animation2Code](https://arxiv.org/abs/2606.28593) - 从参考视频重建可执行网页动画，分开评估外观与时间动态是否一致。适合看参考动画还原，比较模型时对齐输入帧率。（2026 · 论文与作者案例 · [源码](https://github.com/anya-ji/animation2code) · [项目页](https://anya-ji.github.io/animation2code-website/)）
 - [VibeVideoBench](https://arxiv.org/abs/2610.35864) - 在不提供生图、生视频模型的环境中，评估 Agent 按要求交付完整音视频的能力。比较对象含模型与 Agent 工具环境，API 费用不含渲染和人工审片。（2026 · 论文与费用表）
 
-## 相关资料库
-
-- [zsyverse/awesome-code2video](https://github.com/zsyverse/awesome-code2video) - 偏研究的论文与评测目录，覆盖训练、模拟和制作 Agent。追查某个评测或训练方法的相关论文时，可沿这个目录的研究分类继续读。（原目录）
-- [imjszhang/awesome-code-video](https://github.com/imjszhang/awesome-code-video) - 偏创作的作品预览、可编辑案例、镜头配方、风格与复用说明。已经知道想要的镜头效果时，可先浏览预览，再挑能改源码的示例。（原目录）
-- [ZanePoe/awesome_ai_video_creation](https://github.com/ZanePoe/awesome_ai_video_creation) - 覆盖编辑器、Agent、代码视频和相邻媒体工作流的创作者工具目录。制作流程还缺素材工具或外部编辑器时，可以从这里扩展检索范围。（原目录）
-- [wjlgatech/animate-anything](https://github.com/wjlgatech/animate-anything) - 按动画技术栈分层，并提供结构化和 Agent 可读索引的目录。拿不准应该找渲染器还是动画创作工具时，可先按技术栈分层定位。（原目录）
-
 <!-- CATALOG:END -->
 
 ## 时间线与配图
@@ -153,7 +145,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 
 [六套评测的排名、token 与费用](docs/benchmarks.zh-CN.md) · [九个项目详解](docs/project-guide.zh-CN.md) · [结构化目录](data/resources.json) · [推荐项目](https://github.com/orange90/awesome-code2video/issues/new?template=resource.md) · [纠正排名或价格](https://github.com/orange90/awesome-code2video/issues/new?template=correction.md)
 
-[贡献指南](CONTRIBUTING.md) · [变更记录](CHANGELOG.md) · [原始来源与收录方式](docs/related-lists.md)
+[贡献指南](CONTRIBUTING.md) · [变更记录](CHANGELOG.md)
 
 ## 许可
 

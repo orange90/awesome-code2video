@@ -77,10 +77,3 @@ Text/vision and provider video tokens are distinct billing units. Check upstream
 
 - [Seedance 2.0](https://seed.bytedance.com/en/blog/official-launch-of-seedance-2-0/): Multimodal video-generation model included as a comparison and potential asset source. Consider it for a reference-guided footage insert. Keep the resulting clip as a replaceable asset on the code timeline.
 - [Seedance 2.5](https://seed.bytedance.com/en/seedance2_5): Joint audio-video generation with references and editing; useful for hybrid workflows. Consider it when an insert needs coordinated picture and sound or a reference-guided edit. Budget for the selected resolution and any video input.
-
-## Related resource collections
-
-- [zsyverse/awesome-code2video](https://github.com/zsyverse/awesome-code2video): Research-oriented list covering papers, benchmarks, training, simulation and production agents. Follow its paper categories when tracing the literature behind a benchmark or training method.
-- [imjszhang/awesome-code-video](https://github.com/imjszhang/awesome-code-video): Creator-oriented collection of previews, editable examples, shot recipes, styles and reuse notes. Browse the previews when you know the shot you want but need an editable example to start from.
-- [ZanePoe/awesome_ai_video_creation](https://github.com/ZanePoe/awesome_ai_video_creation): Broad creator-tool catalog grouping editors, agents, code-video tools and adjacent media workflows. Use it to find tools for the wider production workflow, especially when an edit also needs an asset or an external editor.
-- [wjlgatech/animate-anything](https://github.com/wjlgatech/animate-anything): Animation-stack taxonomy with structured indexes and agent-readable discovery. Use its animation-stack categories to locate the layer you need, such as rendering or animation authoring.
