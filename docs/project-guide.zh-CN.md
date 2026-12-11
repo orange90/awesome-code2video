@@ -11,6 +11,7 @@
 | 产品功能、SaaS 宣传片 | Video Shotcraft | 真实截图、准确文案、品牌样式、镜头安排 |
 | 对话故事、手机展示、短场景模板 | varg code2video templates | 对话 JSON、页面或素材，以及具体模板要求的输入 |
 | 自己搭建视频生成服务 | Revideo、Remotion、HyperFrames | 场景代码、参数接口、渲染环境与任务队列 |
+| 用 HTML 做短片并检查字幕版式 | givemotion | 可编辑的 HTML 工程、字体与素材；先用作者演示了解效果 |
 | 已有素材自动剪辑 | Editly | 视频、图片、音频与剪辑配置 |
 | 浏览器里的时间轴编辑器 | Diffusion Studio Core | 时间轴、交互界面、浏览器媒体能力与部署设置 |
 | 带配音的数学或算法解释 | Manim Video Agent、Show Lab Code2Video | 内容、知识核验、布局检查、模型与声音服务配置 |
@@ -54,6 +55,14 @@ Revideo 通过 TypeScript 场景描述图形、文字、媒体和动作，提供
 图中的魔方示例包含明确的组件与运动过程。实际复用时，可以沿着这种方式把可重复出现的对象做成组件，再通过场景函数组织时间。它提供的是渲染与场景能力，脚本、声音和 Agent 编排可以由外层应用补充。
 
 一些旧目录使用 redotvideo/revideo 地址；当前原始仓库已经迁到 midrender/revideo，本目录使用新地址。主体采用 MIT。README 还披露了匿名渲染计数及关闭设置，部署前可以查看当前遥测实现。模型调用、外部素材和托管计算另行计费。
+
+## givemotion
+
+[原始仓库](https://github.com/givemotion/givemotion) · [作者发布的演示与生成记录](https://givemotion.org/#styles)
+
+givemotion 让编程 Agent 用 HTML、CSS 和 JavaScript 写可编辑的视频，用无界面 Chrome 逐帧取图，再用 FFmpeg 导出 MP4。它也提供选帧预览和文本裁切、重叠等版式检查。适合需要反复改标题或字幕的短片，例如先做一段带字幕的图表解释，再查看文字最密集的帧。
+
+代码采用 MIT。项目页列出的示例是作者发布的单次生成记录，不是本仓库实测或独立质量比较。本地渲染和外部编程模型费用应分开计算。
 
 ## Editly
 
