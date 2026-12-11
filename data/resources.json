@@ -142,6 +142,26 @@
       }
     },
     {
+      "id": "givemotion",
+      "name": "givemotion",
+      "category": "frameworks",
+      "year": 2026,
+      "summary_en": "HTML/CSS/JavaScript video engine for coding agents, with frame previews, automated layout checks and local MP4 export.",
+      "summary_zh": "面向编程 Agent 的 HTML/CSS/JavaScript 视频引擎，支持帧预览、自动版式检查和本地 MP4 导出。",
+      "links": {
+        "code": "https://github.com/givemotion/givemotion",
+        "examples": "https://givemotion.org/#styles"
+      },
+      "availability": "MIT. Published author examples are not maintenance-team renders. Local rendering does not include the cost of any external coding model.",
+      "profile": "docs/project-guide.zh-CN.md#givemotion",
+      "selection": {
+        "evidence_en": "Author docs and published demos; not locally rendered",
+        "evidence_zh": "作者文档及演示，未在本项目实跑",
+        "use_note_en": "For a short explainer, inspect selected frames for clipped captions before exporting the editable HTML project to MP4.",
+        "use_note_zh": "做解释短片时，可以先抽帧检查字幕是否被裁切，再把可编辑的 HTML 工程导出为 MP4。"
+      }
+    },
+    {
       "id": "remotion-skills",
       "name": "Remotion Agent Skills",
       "category": "frameworks",
