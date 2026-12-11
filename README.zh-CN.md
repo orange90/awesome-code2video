@@ -24,7 +24,7 @@
 
 <!-- LEADERBOARDS:START -->
 
-最近同步于 **2026-12-10 22:30:55（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
+最近同步于 **2026-12-11 23:11:13（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
 
 **Code2Video-AA**
 
