@@ -54,6 +54,8 @@ Source: showlab/Paper2Video, MIT. [Pinned source and license](../THIRD_PARTY_NOT
 
 ## Official model showcase — GPT-6.3 Astra
 
+[![Official YouTube preview. Click to play the original video.](https://i.ytimg.com/vi/i-dwTuumiPA/hqdefault.jpg)](https://www.youtube.com/watch?v=i-dwTuumiPA)
+
 [Watch the OpenAI showcase](https://www.youtube.com/watch?v=i-dwTuumiPA) · [OpenAI release notes](https://openai.com/index/introducing-gpt-6-3-astra/)
 
 **What to observe:** how the finished piece introduces the product, sequences its scenes and uses motion to direct attention. OpenAI attributes the video to GPT-6.3 Astra. The linked sources do not provide an editable project or render settings for this specific video. This is a vendor showcase, not a local reproduction or a benchmark result.
