@@ -70,7 +70,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 
 <!-- CATALOG:START -->
 
-主清单收录 41 个工具与研究项目。原始资料核对日期为 2026-12-05。
+主清单收录 42 个工具与研究项目。原始资料核对日期为 2026-12-05。
 
 ## 媒体与动画基础
 
@@ -86,6 +86,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 - [Motion Canvas](https://github.com/motion-canvas/motion-canvas) - 使用 TypeScript 编排矢量动画，并与配音同步。讲解流程图时，如果箭头要对准旁白中的某个词出现，可以先录音，再按语音提示点编排动画。（官方文档 · [文档](https://motioncanvas.io/docs/)）
 - [HyperFrames](https://github.com/heygen-com/hyperframes) - 使用 HTML、CSS、媒体及可定位时间的动画生成视频，支持 Agent 与 Studio 工作流。已有 HTML 和 CSS 版式时可以从这里开始。先检查渲染器跳到任意一帧时，动画能否还原到正确状态。（2026 · 官方文档 · [项目页](https://hyperframes.studio/) · [渲染规则](https://github.com/heygen-com/hyperframes/blob/main/docs/concepts/determinism.mdx)）
 - [givemotion](https://github.com/givemotion/givemotion) - 面向编程 Agent 的 HTML/CSS/JavaScript 视频引擎，支持帧预览、自动版式检查和本地 MP4 导出。做解释短片时，可以先抽帧检查字幕是否被裁切，再把可编辑的 HTML 工程导出为 MP4。（2026 · 作者文档及演示，未在本项目实跑 · [示例](https://givemotion.org/#styles) · [详解](docs/project-guide.zh-CN.md#givemotion)）
+- [OpenFilm](https://github.com/openfilm/openfilm) - 面向编程 Agent 的 HTML 视频格式和工具链，支持可手动编辑的时间线、可复用的网页镜头与命令行预览。Agent 写好网页镜头后，可以在 film.html 里覆盖标题而不改写镜头，再用命令行生成缩略图总览来检查。（2026 · 官方格式规范、CLI 文档与 v0.5.5 发布记录，未在本项目实跑 · [spec](https://openfilm.dev/spec/) · [guide](https://openfilm.dev/docs/cli/) · [发布说明](https://github.com/openfilm/openfilm/releases/tag/v0.5.5) · [详解](docs/project-guide.zh-CN.md#openfilm)）
 - [Remotion Agent Skills](https://github.com/remotion-dev/skills) - 指导编程 Agent 制作 Remotion 视频的官方技能。让编程 Agent 修改现有 Remotion 工程时，可以按任务选用字幕或镜头编排规则。（2026 · 官方文档 · [文档](https://www.remotion.dev/docs/agents/skills)）
 - [Revideo](https://github.com/midrender/revideo) - 使用 TypeScript 编写场景，提供无界面渲染 API 和 React 预览播放器；仓库已迁移至 midrender。应用需要在 React 里预览，又要在后台渲染同一段 TypeScript 场景时，可以共用一套场景代码。（官方文档 · [文档](https://docs.re.video/) · [详解](docs/project-guide.zh-CN.md#revideo)）
 - [Editly](https://github.com/mifi/editly) - 使用 Node.js 与 FFmpeg 按声明式配置剪辑素材，提供 JSON5、命令行和 JavaScript API。已有一组片段，主要工作是排顺序、设转场时，可以从示例剪辑清单改一份配置。（仓库示例 · [示例](https://github.com/mifi/editly/tree/master/examples) · [详解](docs/project-guide.zh-CN.md#editly)）

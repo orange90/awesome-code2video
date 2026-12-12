@@ -162,6 +162,29 @@
       }
     },
     {
+      "id": "openfilm",
+      "name": "OpenFilm",
+      "category": "frameworks",
+      "year": 2026,
+      "summary_en": "An HTML film format and toolchain for coding agents, with a hand-editable timeline, reusable web-page shots and CLI previews.",
+      "summary_zh": "面向编程 Agent 的 HTML 视频格式和工具链，支持可手动编辑的时间线、可复用的网页镜头与命令行预览。",
+      "links": {
+        "code": "https://github.com/openfilm/openfilm",
+        "spec": "https://openfilm.dev/spec/",
+        "guide": "https://openfilm.dev/docs/cli/",
+        "release": "https://github.com/openfilm/openfilm/releases/tag/v0.5.5"
+      },
+      "date_note": "v0.5.5 published 2026-12-08; not the initial launch date.",
+      "availability": "MIT repository. Features described from official documentation; not tested by this catalog.",
+      "profile": "docs/project-guide.zh-CN.md#openfilm",
+      "selection": {
+        "evidence_en": "Official format spec, CLI docs and v0.5.5 release notes; not locally rendered",
+        "evidence_zh": "官方格式规范、CLI 文档与 v0.5.5 发布记录，未在本项目实跑",
+        "use_note_en": "When an agent drafts a web-page shot, override the title in film.html without rewriting the shot, then use the CLI contact sheet to review the edit.",
+        "use_note_zh": "Agent 写好网页镜头后，可以在 film.html 里覆盖标题而不改写镜头，再用命令行生成缩略图总览来检查。"
+      }
+    },
+    {
       "id": "remotion-skills",
       "name": "Remotion Agent Skills",
       "category": "frameworks",

@@ -12,6 +12,7 @@
 | 对话故事、手机展示、短场景模板 | varg code2video templates | 对话 JSON、页面或素材，以及具体模板要求的输入 |
 | 自己搭建视频生成服务 | Revideo、Remotion、HyperFrames | 场景代码、参数接口、渲染环境与任务队列 |
 | 用 HTML 做短片并检查字幕版式 | givemotion | 可编辑的 HTML 工程、字体与素材；先用作者演示了解效果 |
+| 修改 Agent 生成的网页镜头并保留源镜头 | OpenFilm | 可编辑的 film.html 时间线、网页镜头和命令行缩略图总览 |
 | 已有素材自动剪辑 | Editly | 视频、图片、音频与剪辑配置 |
 | 浏览器里的时间轴编辑器 | Diffusion Studio Core | 时间轴、交互界面、浏览器媒体能力与部署设置 |
 | 带配音的数学或算法解释 | Manim Video Agent、Show Lab Code2Video | 内容、知识核验、布局检查、模型与声音服务配置 |
@@ -63,6 +64,14 @@ Revideo 通过 TypeScript 场景描述图形、文字、媒体和动作，提供
 givemotion 让编程 Agent 用 HTML、CSS 和 JavaScript 写可编辑的视频，用无界面 Chrome 逐帧取图，再用 FFmpeg 导出 MP4。它也提供选帧预览和文本裁切、重叠等版式检查。适合需要反复改标题或字幕的短片，例如先做一段带字幕的图表解释，再查看文字最密集的帧。
 
 代码采用 MIT。项目页列出的示例是作者发布的单次生成记录，不是本仓库实测或独立质量比较。本地渲染和外部编程模型费用应分开计算。
+
+## OpenFilm
+
+[原始仓库](https://github.com/openfilm/openfilm) · [格式规范](https://openfilm.dev/spec/) · [CLI 文档](https://openfilm.dev/docs/cli/) · [v0.5.5 发布记录](https://github.com/openfilm/openfilm/releases/tag/v0.5.5)
+
+OpenFilm 把镜头和剪辑分开：网页负责画出镜头，`film.html` 负责把镜头、素材与音轨排到时间线上。比如 Agent 已经生成标题镜头，只想改标题时，可以用时间线中的元素覆盖保留源镜头，再用 `film look` 生成缩略图总览查看结果。官方文档还说明了同一时间点的重复取帧检查，但这不代表不同机器的渲染结果一致。
+
+**证据：** 官方规范、CLI 文档和 2026-12-08 的 v0.5.5 发布记录；未安装或实跑。
 
 ## Editly
 
