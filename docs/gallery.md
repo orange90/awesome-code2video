@@ -52,6 +52,14 @@ Source: showlab/Code2Video, MIT. [Pinned source and license](../THIRD_PARTY_NOTI
 
 Source: showlab/Paper2Video, MIT. [Pinned source and license](../THIRD_PARTY_NOTICES.md)
 
+## Official model showcase — GPT-6.3 Astra
+
+[Watch the OpenAI showcase](https://www.youtube.com/watch?v=i-dwTuumiPA) · [OpenAI release notes](https://openai.com/index/introducing-gpt-6-3-astra/)
+
+**What to observe:** how the finished piece introduces the product, sequences its scenes and uses motion to direct attention. OpenAI attributes the video to GPT-6.3 Astra. The linked sources do not provide an editable project or render settings for this specific video. This is a vendor showcase, not a local reproduction or a benchmark result.
+
+**中文：** 这是 OpenAI 发布、由 GPT-6.3 Astra 制作的官方样片，可参考产品介绍的分镜节奏和动效。所列来源未提供这支片的可编辑源工程或渲染配置。本仓库未复现，不把它作为跑分或模型对比证据。
+
 ## Further visual references
 
 - [varg code2video templates](https://github.com/vargHQ/code2video-templates): chat stories, phone/product presentation and caption templates; local and generative routes are documented separately.
