@@ -216,6 +216,30 @@
       }
     },
     {
+      "id": "nanolize-nano-code2video",
+      "name": "nanolize / nano-code2video",
+      "category": "frameworks",
+      "layer": "resources",
+      "year": 2026,
+      "summary_en": "A coding-agent skill from NVIDIA Research for writing compact procedural video source, using shared helpers, declarative shot tables, and a single render path.",
+      "summary_zh": "NVIDIA Research 的编程 Agent 技能，通过复用函数、用表格描述镜头和统一渲染入口来精简程序化视频源码。",
+      "links": {
+        "code": "https://github.com/NVlabs/nanolize/tree/main/nano-skill/nano-code2video",
+        "project": "https://github.com/NVlabs/nanolize",
+        "demo": "https://nanolize.github.io/nanolize-code2video-page/",
+        "examples": "https://github.com/nanolize/code2video-nano"
+      },
+      "availability": "Skill source and paired example code are public. Model and renderer requirements depend on the selected workflow.",
+      "scope_note": "The upstream side-by-side demo is not an independent quality or cost benchmark.",
+      "profile": "docs/project-guide.zh-CN.md#nanolize--nano-code2video",
+      "selection": {
+        "evidence_en": "Official skill, author comparisons and released example code; not run locally",
+        "evidence_zh": "官方技能、作者对照样例与公开示例源码；未本地实跑",
+        "use_note_en": "Use it when a coding agent's renders already meet the brief but the source or session is getting too large. Compare the same brief with and without the skill, and check video quality separately from session tokens, code size and cost.",
+        "use_note_zh": "程序化视频已经能满足需求，但源代码或会话太长时可试。用同一份 brief 对照有无技能的结果，分开检查成片质量、会话 token、代码体积和费用。"
+      }
+    },
+    {
       "id": "cinetic",
       "name": "cinetic",
       "category": "frameworks",
@@ -392,6 +416,29 @@
         "evidence_zh": "论文与代码",
         "use_note_en": "Use MoReSet when the acceptance criterion is an object's trajectory. Compare the simulated movement with the requested path.",
         "use_note_zh": "验收条件涉及物体运动轨迹时，可以用 MoReSet 对照要求的路径与实际模拟结果。"
+      }
+    },
+    {
+      "id": "codingdino",
+      "name": "CodingDINO",
+      "category": "models",
+      "layer": "models",
+      "year": 2026,
+      "summary_en": "Vision-to-code model with render feedback that reconstructs reference images and videos as editable programs.",
+      "summary_zh": "借助渲染反馈，将参考图像和视频重建为可编辑程序的视觉转代码模型。",
+      "links": {
+        "code": "https://github.com/Skywalker-yqz/CodingDINO",
+        "paper": "https://arxiv.org/abs/2611.40817",
+        "project": "https://skywalker-yqz.github.io/CodingDINO/",
+        "weights": "https://huggingface.co/Skywalker0410/CodingDINO"
+      },
+      "availability": "Author code and weights are available; documented inference uses vLLM and format-specific renderers.",
+      "scope_note": "Reconstructs a new program from a visual reference; does not recover the original source.",
+      "selection": {
+        "evidence_en": "Paper, author code and weights, and an author edit example; not run locally",
+        "evidence_zh": "论文、作者发布的代码与权重、作者编辑示例；未本地实跑",
+        "use_note_en": "Use as a research starting point for turning a reference clip into an editable scene. In Figure 9, a one-line edit widens a carton in the reconstructed Three.js scene while the robot keeps its path.",
+        "use_note_zh": "已有参考视频、希望得到可编辑场景时，可从这里了解研究路线。论文图 9 在重建的 Three.js 场景里只改一行就加宽了纸箱，机器人仍沿原路径运动。"
       }
     },
     {

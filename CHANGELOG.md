@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-19
+
+- Added NVIDIA Research’s nano-code2video skill and linked the author’s paired examples with separate code, session-token and cost measures.
+
+- Added CodingDINO to the model layer as editable reconstruction from visual references, with a guide example and an Animation2Code cross-reference.
+
 ## 2026-12-14
 
 - Grouped the bilingual catalog and llms.txt into six layers. Each main entry has a primary `layer` in the JSON index and retains its original topic in `category`.
