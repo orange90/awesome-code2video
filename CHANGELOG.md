@@ -2,6 +2,8 @@
 
 ## 2026-12-19
 
+- Added NVIDIA Research’s nano-code2video skill and linked the author’s paired examples with separate code, session-token and cost measures.
+
 - Added CodingDINO to the model layer as editable reconstruction from visual references, with a guide example and an Animation2Code cross-reference.
 
 ## 2026-12-14

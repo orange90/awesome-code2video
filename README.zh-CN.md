@@ -93,7 +93,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 
 <!-- CATALOG:START -->
 
-主清单收录 48 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
+主清单收录 49 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
 
 本目录按项目的主要用途分为六层，每项只收录一次。例如 [HyperFrames](#创作框架层) 用于编排场景，也提供 [Studio 智能体](https://hyperframes.studio/) 和[可复用组件](https://hyperframes.heygen.com/catalog)。
 
@@ -134,6 +134,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 技能指南（Skills）说明如何制作，模板和组件提供可以直接修改的镜头。
 
 - [Remotion Agent Skills](https://github.com/remotion-dev/skills) - 指导编程 Agent 制作 Remotion 视频的官方技能。让编程 Agent 修改现有 Remotion 工程时，可以按任务选用字幕或镜头编排规则。（2026 · 官方文档 · [文档](https://www.remotion.dev/docs/agents/skills)）
+- [nanolize / nano-code2video](https://github.com/NVlabs/nanolize/tree/main/nano-skill/nano-code2video) - NVIDIA Research 的编程 Agent 技能，通过复用函数、用表格描述镜头和统一渲染入口来精简程序化视频源码。程序化视频已经能满足需求，但源代码或会话太长时可试。用同一份 brief 对照有无技能的结果，分开检查成片质量、会话 token、代码体积和费用。（2026 · 官方技能、作者对照样例与公开示例源码；未本地实跑 · [项目页](https://github.com/NVlabs/nanolize) · [demo](https://nanolize.github.io/nanolize-code2video-page/) · [示例](https://github.com/nanolize/code2video-nano) · [详解](docs/project-guide.zh-CN.md#nanolize--nano-code2video)）
 - [cinetic](https://github.com/Leonxlnx/cinetic) - 面向产品发布片与功能更新视频的 Remotion Agent 技能和组件库，提供抽帧与转场检查工具。做产品发布短片时，可以用组件库编排一段界面演示，再逐帧检查一个转场，确认焦点没有跳丢。（2026 · 作者 README、发布样片及 v2.0.0 发布记录；未本地渲染 · [示例](https://github.com/Leonxlnx/cinetic#readme) · [发布说明](https://github.com/Leonxlnx/cinetic/releases/tag/v2.0.0) · [详解](docs/project-guide.zh-CN.md#cinetic)）
 - [Huashu Motion](https://github.com/alchaincyf/huashu-motion) - 面向产品发布片的编程 Agent 技能和浏览器编辑器，影片以可编辑 HTML 保存，支持在画面上批注。审阅 Agent 制作的发布片时，可暂停到有问题的一帧，点中具体元素留下带时间点的批注，让 Agent 知道该改哪段 HTML。（2026 · 固定版本的技能源码、作者文档及样片；未本地实跑 · [demo](https://github.com/alchaincyf/huashu-motion/blob/v0.6.1/README.md#指着画面改) · [发布说明](https://github.com/alchaincyf/huashu-motion/releases/tag/v0.6.1) · [许可](https://github.com/alchaincyf/huashu-motion/blob/v0.6.1/LICENSE) · [详解](docs/project-guide.zh-CN.md#huashu-motion)）
 - [Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion) - 面向中文创作的代码动画 Agent 技能，用可编辑的场景配置和时间点制作艺术动画与旁白解说。做旁白图表时，可从可编辑 JSON 入手，单独改一个数据值或一个动效时间点，不用重写整幕。（2026 · 作者文档及固定版本的示例源码；未本地渲染 · [example](https://github.com/alchaincyf/huashu-art-motion/blob/ca7faa69ef7fd4e811a097ed4363d04810767157/scripts/engine/examples/t3_finance_chart.json) · [发布说明](https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.3.2) · [详解](docs/project-guide.zh-CN.md#huashu-art-motion)）

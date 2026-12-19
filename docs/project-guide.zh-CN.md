@@ -185,6 +185,12 @@ DATAREEL 研究从数据表、表达意图、目标时长和风格参考出发�
 
 如果手上已有一段参考视频，目标是拿到可修改的场景代码，可以看 [CodingDINO](https://skywalker-yqz.github.io/CodingDINO/)。它重建的是新程序，并不恢复视频的原始工程。[论文图 9](https://arxiv.org/html/2611.40817#S9) 展示了一个局部修改：作者改一行 Three.js 代码加宽纸箱，机器人仍沿原路径运动。这是作者示例，未本地复现。想比较重建效果时，可搭配阅读 [Animation2Code](https://arxiv.org/abs/2606.28593)，把外观和时间动态分开检查。
 
+## nanolize / nano-code2video
+
+[nano-code2video 技能](https://github.com/NVlabs/nanolize/tree/main/nano-skill/nano-code2video)面向已经用编程 Agent 写程序化视频的人。它用共享函数、镜头表和统一渲染入口减少重复，覆盖 Three.js、GLSL、Blender 等。可以先拿同一份 brief 对照有无技能的两次结果。
+
+[作者演示](https://nanolize.github.io/nanolize-code2video-page/)与[示例源码](https://github.com/nanolize/code2video-nano)涵盖 21 个项目、23 组对照。按演示页逐组百分比取算术平均，17 组 GPT-6.3 Astra（xhigh）对照中，代码 token 平均少约 43%，会话 token 少约 77%，费用少约 58%。部分费用是估算；代码 token 是衡量源码体积的口径，有别于会话 token。作者披露有开发集样例，不能据此断言成片等质或每次都省一半。未独立复现，未纳入榜单。
+
 ## 几项评测应该怎样搭配阅读
 
 | 关注的问题 | 评测入口 | 评估重点 |
