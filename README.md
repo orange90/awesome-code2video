@@ -91,7 +91,7 @@ The core production loop is: brief → storyboard → program → render → vis
 
 <!-- CATALOG:START -->
 
-The main list covers 47 tools and research projects. Catalog review dated 2026-12-05. [Later additions](CHANGELOG.md).
+The main list covers 48 tools and research projects. Catalog review dated 2026-12-05. [Later additions](CHANGELOG.md).
 
 Each project appears once, grouped by its primary role across six layers. For example, [HyperFrames](#authoring-frameworks) supports scene authoring and also offers a [Studio agent](https://hyperframes.studio/) and [reusable components](https://hyperframes.heygen.com/catalog).
 
@@ -101,6 +101,7 @@ Each project appears once, grouped by its primary role across six layers. For ex
 
 Models learn to turn prompts and references into animation code or editable graphics.
 
+- [CodingDINO](https://github.com/Skywalker-yqz/CodingDINO) - Vision-to-code model with render feedback that reconstructs reference images and videos as editable programs. Use as a research starting point for turning a reference clip into an editable scene. In Figure 9, a one-line edit widens a carton in the reconstructed Three.js scene while the robot keeps its path (2026 · Paper, author code and weights, and an author edit example; not run locally · [paper](https://arxiv.org/abs/2611.40817) · [project](https://skywalker-yqz.github.io/CodingDINO/) · [weights](https://huggingface.co/Skywalker0410/CodingDINO)).
 - [ManimTrainer / ManimAgent](https://arxiv.org/abs/2604.18364) - Training and inference study combining SFT, GRPO and render-in-the-loop feedback. Read the training experiments when deciding whether to add render feedback to a Manim training pipeline (2026 · Research paper).
 - [OmniLottie](https://arxiv.org/abs/2603.02138) - Structured Lottie tokens for multimodal vector-animation generation; MMLottie-2M. Start with the dataset and author examples when building training pairs for editable vector animation (2026 · Paper and project page · [project](https://openvglab.github.io/OmniLottie/)).
 - [LottieGPT](https://arxiv.org/abs/2604.11792) - Autoregressive generation of editable vector animation through a Lottie tokenizer. Study its tokenizer if you need a model to emit vector-animation data that a designer can edit afterward (2026 · Paper and project page · [project](https://lottiegpt.github.io/)).

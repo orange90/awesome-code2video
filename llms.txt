@@ -17,6 +17,7 @@ Text/vision and provider video tokens are distinct billing units. Check upstream
 
 Models learn to turn prompts and references into animation code or editable graphics.
 
+- [CodingDINO](https://github.com/Skywalker-yqz/CodingDINO): Vision-to-code model with render feedback that reconstructs reference images and videos as editable programs. Use as a research starting point for turning a reference clip into an editable scene. In Figure 9, a one-line edit widens a carton in the reconstructed Three.js scene while the robot keeps its path.
 - [ManimTrainer / ManimAgent](https://arxiv.org/abs/2604.18364): Training and inference study combining SFT, GRPO and render-in-the-loop feedback. Read the training experiments when deciding whether to add render feedback to a Manim training pipeline.
 - [OmniLottie](https://arxiv.org/abs/2603.02138): Structured Lottie tokens for multimodal vector-animation generation; MMLottie-2M. Start with the dataset and author examples when building training pairs for editable vector animation.
 - [LottieGPT](https://arxiv.org/abs/2604.11792): Autoregressive generation of editable vector animation through a Lottie tokenizer. Study its tokenizer if you need a model to emit vector-animation data that a designer can edit afterward.

@@ -395,6 +395,29 @@
       }
     },
     {
+      "id": "codingdino",
+      "name": "CodingDINO",
+      "category": "models",
+      "layer": "models",
+      "year": 2026,
+      "summary_en": "Vision-to-code model with render feedback that reconstructs reference images and videos as editable programs.",
+      "summary_zh": "借助渲染反馈，将参考图像和视频重建为可编辑程序的视觉转代码模型。",
+      "links": {
+        "code": "https://github.com/Skywalker-yqz/CodingDINO",
+        "paper": "https://arxiv.org/abs/2611.40817",
+        "project": "https://skywalker-yqz.github.io/CodingDINO/",
+        "weights": "https://huggingface.co/Skywalker0410/CodingDINO"
+      },
+      "availability": "Author code and weights are available; documented inference uses vLLM and format-specific renderers.",
+      "scope_note": "Reconstructs a new program from a visual reference; does not recover the original source.",
+      "selection": {
+        "evidence_en": "Paper, author code and weights, and an author edit example; not run locally",
+        "evidence_zh": "论文、作者发布的代码与权重、作者编辑示例；未本地实跑",
+        "use_note_en": "Use as a research starting point for turning a reference clip into an editable scene. In Figure 9, a one-line edit widens a carton in the reconstructed Three.js scene while the robot keeps its path.",
+        "use_note_zh": "已有参考视频、希望得到可编辑场景时，可从这里了解研究路线。论文图 9 在重建的 Three.js 场景里只改一行就加宽了纸箱，机器人仍沿原路径运动。"
+      }
+    },
+    {
       "id": "manimtrainer",
       "name": "ManimTrainer / ManimAgent",
       "category": "models",

@@ -93,7 +93,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 
 <!-- CATALOG:START -->
 
-主清单收录 47 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
+主清单收录 48 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
 
 本目录按项目的主要用途分为六层，每项只收录一次。例如 [HyperFrames](#创作框架层) 用于编排场景，也提供 [Studio 智能体](https://hyperframes.studio/) 和[可复用组件](https://hyperframes.heygen.com/catalog)。
 
@@ -103,6 +103,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 
 模型从需求和参考素材生成动画代码或可编辑图形，这里也收录相关训练方法。
 
+- [CodingDINO](https://github.com/Skywalker-yqz/CodingDINO) - 借助渲染反馈，将参考图像和视频重建为可编辑程序的视觉转代码模型。已有参考视频、希望得到可编辑场景时，可从这里了解研究路线。论文图 9 在重建的 Three.js 场景里只改一行就加宽了纸箱，机器人仍沿原路径运动。（2026 · 论文、作者发布的代码与权重、作者编辑示例；未本地实跑 · [论文](https://arxiv.org/abs/2611.40817) · [项目页](https://skywalker-yqz.github.io/CodingDINO/) · [权重](https://huggingface.co/Skywalker0410/CodingDINO)）
 - [ManimTrainer / ManimAgent](https://arxiv.org/abs/2604.18364) - 研究监督微调、强化学习与渲染反馈如何协同改善 Manim 动画生成。训练生成 Manim 代码的模型时，可用论文中的实验比较引入渲染反馈后的变化。（2026 · 原始论文）
 - [OmniLottie](https://arxiv.org/abs/2603.02138) - 将 Lottie 转为结构化序列，学习多模态矢量动画生成；提供 MMLottie-2M。准备可编辑矢量动画的训练数据时，可以从 MMLottie-2M 和作者示例了解输入与目标动画如何配对。（2026 · 论文与项目页 · [项目页](https://openvglab.github.io/OmniLottie/)）
 - [LottieGPT](https://arxiv.org/abs/2604.11792) - 通过 Lottie tokenizer 自回归生成可编辑的矢量动画。目标是让模型交付设计师还能继续修改的矢量动画时，可以研究它如何把 Lottie 表示成可生成的序列。（2026 · 论文与项目页 · [项目页](https://lottiegpt.github.io/)）
