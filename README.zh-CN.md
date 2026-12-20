@@ -47,7 +47,7 @@ https://github.com/user-attachments/assets/4df70c98-5d8f-4b8c-bc47-714628d19e83
 | 4 | claude-fable-5.2 | Anthropic | 1384 ± 18 |
 | 5 | gemini-4-argon | Google | 1290 ± 16 |
 
-AA 和 Compass 最近同步于 **2026-12-19 13:16:16（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
+AA 和 Compass 最近同步于 **2026-12-20 13:05:50（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
 
 **Code2Video-AA**
 
