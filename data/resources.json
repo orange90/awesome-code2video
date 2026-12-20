@@ -880,6 +880,29 @@
       }
     },
     {
+      "id": "vimax-code-to-video",
+      "name": "ViMax Code to Video",
+      "category": "agents",
+      "layer": "agents",
+      "year": 2026,
+      "summary_en": "A Web UI mode that lets the Pi agent plan a storyboard, write code to render individual shots locally, and assemble the final video while keeping the source.",
+      "summary_zh": "ViMax 的网页模式，由 Pi 编排分镜、编写代码在本地逐镜渲染、合成视频并保留源码。",
+      "links": {
+        "code": "https://github.com/HKUDS/ViMax",
+        "release": "https://github.com/HKUDS/ViMax/releases/tag/v1.4.1",
+        "docs": "https://github.com/HKUDS/ViMax/blob/v1.4.1/web/README.md#code-to-video"
+      },
+      "availability": "Tagged source. Local rendering requires Linux and Bubblewrap; the configured chat and optional image providers may charge.",
+      "scope_note": "Code to Video mode only, distinct from ViMax’s video-model workflow.",
+      "profile": "docs/project-guide.zh-CN.md#vimax-code-to-video",
+      "selection": {
+        "evidence_en": "Tagged release and author workflow example; not run locally",
+        "evidence_zh": "固定版本发布记录与作者文档示例；未本地实跑",
+        "use_note_en": "Use it when you have stills and want a storyboard-driven edit that keeps the shot code. The docs walk through turning two uploaded stills into a six-second dissolve and camera push without calling a video generator.",
+        "use_note_zh": "已有静帧、希望按分镜做成片并保留镜头源码时可看。文档示例用两张上传的静帧做六秒叠化和慢推镜头，不调用视频生成模型。"
+      }
+    },
+    {
       "id": "orkas-video-studio",
       "name": "OrkasVideoStudio",
       "category": "agents",

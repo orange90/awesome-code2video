@@ -142,6 +142,14 @@ Diffusion Studio Core 使用 TypeScript、Canvas 和 WebCodecs 在浏览器里�
 
 源码为 MIT。需要 Node.js 22 或更新版本以及 FFmpeg 和 ffprobe。剪辑和字幕制作无需媒体供应商密钥。可选的图片、视频或语音生成使用自行配置的供应商账户，可能另行计费。
 
+## ViMax Code to Video
+
+[固定版本文档](https://github.com/HKUDS/ViMax/blob/v1.4.1/web/README.md#code-to-video) · [v1.4.1 发布说明](https://github.com/HKUDS/ViMax/releases/tag/v1.4.1)
+
+如果手上已有两张静帧，可以参考文档里的六秒叠化与慢推镜头。Pi 先做或修改分镜，再写代码逐镜渲染并合成，视频和源码都可在项目的 Files 面板找到。这里收录的是 v1.4.0 上线、v1.4.1 增加画幅锁定的 Code to Video 模式，不是 ViMax 的视频模型工作流。
+
+代码渲染运行在 Linux 上的 Bubblewrap 沙箱，不需要视频生成模型的 API 密钥；对话和可选的图片生成仍可能计费。以上依据固定版本文档和示例指令，未本地实跑。
+
 ## Manim Video Agent
 
 [原始仓库](https://github.com/aviasthana1/manim-video-agent)
