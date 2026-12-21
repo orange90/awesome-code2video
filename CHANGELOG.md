@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-21
+
+- Added OpenMotion’s Motion.md reference workflow and linked a tagged editable HTML example.
+
 ## 2026-12-20
 
 - Added ViMax’s local Code to Video mode, distinguished from its video-model workflow.
