@@ -947,6 +947,29 @@
       }
     },
     {
+      "id": "maestro-mcp",
+      "name": "Maestro MCP",
+      "category": "agents",
+      "layer": "agents",
+      "year": null,
+      "summary_en": "Hosted video production from a brief and reference assets, with task lookup and revisions through MCP.",
+      "summary_zh": "通过 MCP 将制作简报与参考素材提交给托管服务，取回视频草稿并按原任务发起修订。",
+      "links": {
+        "code": "https://github.com/AceDataCloud/MaestroMCP",
+        "release": "https://github.com/AceDataCloud/MaestroMCP/releases/tag/v2026.12.15.0",
+        "docs": "https://docs.acedata.cloud/en/guides/maestro/maestro_videos"
+      },
+      "availability": "MIT connector. Rendering runs on a hosted metered API with account credentials.",
+      "profile": "docs/project-guide.zh-CN.md#maestro-mcp",
+      "scope_note": "Adjacent agentic production. The service returns rendered media and task metadata.",
+      "selection": {
+        "evidence_en": "Tagged connector reference and documented request flow; no local render",
+        "evidence_zh": "固定版本的连接器与官方请求示例；未本地渲染",
+        "use_note_en": "Use a hosted pass when a brief needs a narrated and captioned draft. Store the task ID and review wording and product shots before requesting a revision.",
+        "use_note_zh": "如果输入是简报，交付物需要带旁白和字幕，可先准备一条托管草稿。保留任务 ID，检查措辞和产品镜头，再决定是否发起修订。"
+      }
+    },
+    {
       "id": "manim-video-agent",
       "name": "Manim Video Agent",
       "category": "agents",

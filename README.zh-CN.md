@@ -93,7 +93,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 
 <!-- CATALOG:START -->
 
-主清单收录 52 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
+主清单收录 53 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
 
 本目录按项目的主要用途分为六层，每项只收录一次。例如 [HyperFrames](#创作框架层) 用于编排场景，也提供 [Studio 智能体](https://hyperframes.studio/) 和[可复用组件](https://hyperframes.heygen.com/catalog)。
 
@@ -125,6 +125,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 - [ViMax Code to Video](https://github.com/HKUDS/ViMax) - ViMax 的网页模式，由 Pi 编排分镜、编写代码在本地逐镜渲染、合成视频并保留源码。已有静帧、希望按分镜做成片并保留镜头源码时可看。文档示例用两张上传的静帧做六秒叠化和慢推镜头，不调用视频生成模型。（2026 · 固定版本发布记录与作者文档示例；未本地实跑 · [发布说明](https://github.com/HKUDS/ViMax/releases/tag/v1.4.1) · [文档](https://github.com/HKUDS/ViMax/blob/v1.4.1/web/README.md#code-to-video) · [详解](docs/project-guide.zh-CN.md#vimax-code-to-video)）
 - [OpenMotion](https://github.com/nexu-io/openmotion) - 用 Motion.md 描述镜头和时序、保留可编辑 HTML 工程并导出 MP4 的 Agent 视频工作台。想从可编辑源文件开始，可先看产品宣传片 HTML 示例。若只有参考视频，可用 Motion.md 标出要保留的节奏和要替换的素材。（2026 · 固定版本文档与可编辑 HTML 示例；未本地实跑 · [发布说明](https://github.com/nexu-io/openmotion/releases/tag/v0.2.1) · [example](https://github.com/nexu-io/openmotion/blob/v0.2.1/template-library/product-promo/index.html) · [详解](docs/project-guide.zh-CN.md#openmotion)）
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - 让编程 Agent 通过 CLI 或 MCP 在本地剪辑素材、编排场景、添加字幕并渲染 MP4 的视频工具。已经有录屏或实拍素材时，可让现有编程 Agent 剪出片段并添加字幕，检查成片后交付本地 MP4。剪辑和字幕无需媒体供应商密钥。（固定版本的官方 README 与 MIT 许可证；未本地实跑 · [文档](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/3bedf938fa23e3cbaa62791accc55853d61dbf7e/README.md) · [许可](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/3bedf938fa23e3cbaa62791accc55853d61dbf7e/LICENSE) · [详解](docs/project-guide.zh-CN.md#orkasvideostudio)）
+- [Maestro MCP](https://github.com/AceDataCloud/MaestroMCP) - 通过 MCP 将制作简报与参考素材提交给托管服务，取回视频草稿并按原任务发起修订。如果输入是简报，交付物需要带旁白和字幕，可先准备一条托管草稿。保留任务 ID，检查措辞和产品镜头，再决定是否发起修订。（固定版本的连接器与官方请求示例；未本地渲染 · [发布说明](https://github.com/AceDataCloud/MaestroMCP/releases/tag/v2026.12.15.0) · [文档](https://docs.acedata.cloud/en/guides/maestro/maestro_videos) · [详解](docs/project-guide.zh-CN.md#maestro-mcp)）
 - [Manim Video Agent](https://github.com/aviasthana1/manim-video-agent) - 从 Markdown brief 出发，规划、检查、渲染并配音 Manim 场景，支持按场景重试。带配音的课程需要分场景返工时，可先核对讲稿与公式，再单独重试有问题的一幕。（项目仓库 · [详解](docs/project-guide.zh-CN.md#manim-video-agent)）
 - [Paper2Video / PaperTalker](https://arxiv.org/abs/2510.05096) - 论文演讲视频工作流与评测，组织幻灯片、字幕、指针、语音及可选人物讲解。按管线要求准备论文源文件，核对讲解、图表与页序。（2025 · 论文与作者样片 · [源码](https://github.com/showlab/Paper2Video) · [项目页](https://showlab.github.io/Paper2Video/) · [详解](docs/project-guide.zh-CN.md#paper2video-papertalker)）
 - [ALGOGEN](https://arxiv.org/abs/2605.12159) - 先用 Python 记录算法执行轨迹，再按指定布局渲染动画。讲排序或遍历时，可先逐步核对元素状态，再调整画面布局。（2026 · 原始论文）
