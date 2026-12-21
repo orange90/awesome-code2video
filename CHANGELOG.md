@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-21
+
+- Added OpenMotion’s Motion.md reference workflow and linked a tagged editable HTML example.
+
+## 2026-12-20
+
+- Added ViMax’s local Code to Video mode, distinguished from its video-model workflow.
+
 ## 2026-12-19
 
 - Added NVIDIA Research’s nano-code2video skill and linked the author’s paired examples with separate code, session-token and cost measures.
