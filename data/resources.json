@@ -925,6 +925,29 @@
       }
     },
     {
+      "id": "product-demo-director",
+      "name": "Product Demo Director",
+      "category": "agents",
+      "layer": "agents",
+      "year": 2026,
+      "summary_en": "A coding-agent workflow that turns product footage and evidence into an editable Remotion launch video, with a build plan and final-file QA.",
+      "summary_zh": "让编程 Agent 用产品录屏与证据制作可编辑的 Remotion 发布视频，保留构建计划并校验交付成片。",
+      "links": {
+        "code": "https://github.com/crimeacs/product-demo-director",
+        "release": "https://github.com/crimeacs/product-demo-director/releases/tag/v1.0.0",
+        "example": "https://github.com/crimeacs/product-demo-director/blob/v1.0.0/examples/save-the-cat/README.md"
+      },
+      "availability": "MIT source. The tagged announcement example uses ElevenLabs for narration timing and music; account and usage charges may apply.",
+      "profile": "docs/project-guide.zh-CN.md#product-demo-director",
+      "scope_note": "The published workbench sequence is a disclosed replay, not raw footage of the agent UI.",
+      "selection": {
+        "evidence_en": "v1.0.0 release and author-published announcement with source example; not run locally",
+        "evidence_zh": "v1.0.0 发布记录、作者发布的样片与源工程示例；未本地实跑",
+        "use_note_en": "For a release clip with verifiable product claims, pair the script with real footage and keep the build plan and QA report alongside the MP4.",
+        "use_note_zh": "做需要核对功能说法的发布短片时，用真实录屏对应脚本里的卖点，并把构建计划和校验报告与 MP4 一起保留。"
+      }
+    },
+    {
       "id": "orkas-video-studio",
       "name": "OrkasVideoStudio",
       "category": "agents",

@@ -150,6 +150,12 @@ Diffusion Studio Core 使用 TypeScript、Canvas 和 WebCodecs 在浏览器里�
 
 代码渲染运行在 Linux 上的 Bubblewrap 沙箱，不需要视频生成模型的 API 密钥；对话和可选的图片生成仍可能计费。以上依据固定版本文档和示例指令，未本地实跑。
 
+## Product Demo Director
+
+[固定版本 v1.0.0 与作者样片](https://github.com/crimeacs/product-demo-director/releases/tag/v1.0.0) · [一分钟发布片源工程](https://github.com/crimeacs/product-demo-director/blob/v1.0.0/examples/save-the-cat/README.md)
+
+例：发布一个新功能时，先用实际录屏对照脚本中的功能说法，再用 Remotion 生成短片。交付时把构建计划和成片校验记录与 MP4 一起保留，可回查素材、帧数、解码与响度检查。作者样片里的工作台是标注过的重演，并非 Agent 界面的原始录屏。固定版本用 ElevenLabs 对齐旁白并生成配乐，可能产生费用。这里核对了发布说明与上游示例，未本地实跑。
+
 ## OpenMotion
 
 [固定版本文档](https://github.com/nexu-io/openmotion/tree/v0.2.1) · [可编辑的产品宣传片 HTML 示例](https://github.com/nexu-io/openmotion/blob/v0.2.1/template-library/product-promo/index.html)

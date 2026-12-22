@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-22
+
+- Added Product Demo Director’s evidence-linked Remotion launch workflow and tagged source example.
+
 ## 2026-12-21
 
 - Added OpenMotion’s Motion.md reference workflow and linked a tagged editable HTML example.
