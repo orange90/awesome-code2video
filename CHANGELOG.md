@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23
+
+- Added reelme's repository-to-release brief and targeted revision workflow.
+
 ## 2026-12-22
 
 - Added Product Demo Director’s evidence-linked Remotion launch workflow and tagged source example.

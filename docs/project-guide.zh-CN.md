@@ -150,6 +150,12 @@ Diffusion Studio Core 使用 TypeScript、Canvas 和 WebCodecs 在浏览器里�
 
 代码渲染运行在 Linux 上的 Bubblewrap 沙箱，不需要视频生成模型的 API 密钥；对话和可选的图片生成仍可能计费。以上依据固定版本文档和示例指令，未本地实跑。
 
+## reelme
+
+[多平台渲染发布记录 v0.2.2](https://github.com/RubenGlez/reelme/releases/tag/v0.2.2) · [后续固定提交使用说明](https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/README.md) · [Bun 发布片简报](https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/gallery/bun/reelme.json)
+
+例：维护开发者工具的版本宣传片。作者 Bun 示例把终端、代码和功能场景写在 JSON 简报中，选择 README、YouTube、X 三种发布格式。固定提交的更新模式要求对照新 changelog 和仓库，提出针对既有简报的修改，再由本地 Remotion 渲染 MP4/GIF。示例中的性能数字和终端文本是简报中的内容，不是独立实测结果，正式发片前应以自己的数据和实际输出替换或核对。这里核对了发布记录、文档及作者简报，未安装或渲染。
+
 ## Product Demo Director
 
 [固定版本 v1.0.0 与作者样片](https://github.com/crimeacs/product-demo-director/releases/tag/v1.0.0) · [一分钟发布片源工程](https://github.com/crimeacs/product-demo-director/blob/v1.0.0/examples/save-the-cat/README.md)

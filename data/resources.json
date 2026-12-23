@@ -948,6 +948,30 @@
       }
     },
     {
+      "id": "reelme",
+      "name": "reelme",
+      "category": "agents",
+      "layer": "agents",
+      "year": 2026,
+      "summary_en": "A coding-agent skill that turns a repository or changelog into editable JSON video briefs for local Remotion rendering across social formats.",
+      "summary_zh": "让编程 Agent 根据代码仓库或变更记录编写可编辑 JSON 视频简报，用本地 Remotion 渲染多种社交平台格式。",
+      "links": {
+        "code": "https://github.com/RubenGlez/reelme",
+        "release": "https://github.com/RubenGlez/reelme/releases/tag/v0.2.2",
+        "docs": "https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/README.md",
+        "example": "https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/gallery/bun/reelme.json"
+      },
+      "availability": "MIT source; Node.js and pnpm are required for the documented local workflow.",
+      "profile": "docs/project-guide.zh-CN.md#reelme",
+      "scope_note": "The maintained brief is not a capture of real product behavior; independently verify any performance claims and terminal output before publishing.",
+      "selection": {
+        "evidence_en": "Tagged platform-rendering release, pinned skill docs and author Bun example brief; not run locally",
+        "evidence_zh": "固定版本的多平台渲染发布记录、固定提交技能文档及作者 Bun 示例简报；未本地实跑",
+        "use_note_en": "For recurring developer release announcements, keep the JSON brief in the repo and update changed scenes after each changelog instead of recreating the whole video.",
+        "use_note_zh": "需要反复为开发者工具发布版本短片时，可在仓库保存 JSON 简报，每次根据变更记录只更新受影响场景，不必重新编排整条片子。"
+      }
+    },
+    {
       "id": "orkas-video-studio",
       "name": "OrkasVideoStudio",
       "category": "agents",
