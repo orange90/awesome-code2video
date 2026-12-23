@@ -142,6 +142,14 @@ Diffusion Studio Core 使用 TypeScript、Canvas 和 WebCodecs 在浏览器里�
 
 源码为 MIT。需要 Node.js 22 或更新版本以及 FFmpeg 和 ffprobe。剪辑和字幕制作无需媒体供应商密钥。可选的图片、视频或语音生成使用自行配置的供应商账户，可能另行计费。
 
+## Maestro MCP
+
+[固定版本的连接器](https://github.com/AceDataCloud/MaestroMCP/tree/v2026.12.15.0) · [制作请求参数](https://docs.acedata.cloud/zh-Hans/guides/maestro/maestro_videos) · [任务查回](https://docs.acedata.cloud/zh-Hans/guides/maestro/maestro_tasks)
+
+例：为一项 SaaS 功能准备 30 秒的旁白视频。先准备有权使用的界面截图和正确的功能名称，提交一份只指定一种语言的简报。保留返回的 `task_id`，用它查回成片；复核旁白、字幕与截图是否一致。若要改旁白，可把原任务作为修订的参考，随后跟进修订请求返回的任务 ID。
+
+连接器源码采用 MIT 许可证。制作发生在需要凭证的托管 API，按用量计费，接口返回成片和任务记录。如果需要逐帧修改本地源工程，可从本目录的 HTML 或代码模板起步。此例来自公开接口文档与固定版本说明。
+
 ## ViMax Code to Video
 
 [固定版本文档](https://github.com/HKUDS/ViMax/blob/v1.4.1/web/README.md#code-to-video) · [v1.4.1 发布说明](https://github.com/HKUDS/ViMax/releases/tag/v1.4.1)
