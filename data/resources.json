@@ -925,6 +925,78 @@
       }
     },
     {
+      "id": "product-demo-director",
+      "name": "Product Demo Director",
+      "category": "agents",
+      "layer": "agents",
+      "year": 2026,
+      "summary_en": "A coding-agent workflow that turns product footage and evidence into an editable Remotion launch video, with a build plan and final-file QA.",
+      "summary_zh": "让编程 Agent 用产品录屏与证据制作可编辑的 Remotion 发布视频，保留构建计划并校验交付成片。",
+      "links": {
+        "code": "https://github.com/crimeacs/product-demo-director",
+        "release": "https://github.com/crimeacs/product-demo-director/releases/tag/v1.0.0",
+        "example": "https://github.com/crimeacs/product-demo-director/blob/v1.0.0/examples/save-the-cat/README.md"
+      },
+      "availability": "MIT source. The tagged announcement example uses ElevenLabs for narration timing and music; account and usage charges may apply.",
+      "profile": "docs/project-guide.zh-CN.md#product-demo-director",
+      "scope_note": "The published workbench sequence is a disclosed replay, not raw footage of the agent UI.",
+      "selection": {
+        "evidence_en": "v1.0.0 release and author-published announcement with source example; not run locally",
+        "evidence_zh": "v1.0.0 发布记录、作者发布的样片与源工程示例；未本地实跑",
+        "use_note_en": "For a release clip with verifiable product claims, pair the script with real footage and keep the build plan and QA report alongside the MP4.",
+        "use_note_zh": "做需要核对功能说法的发布短片时，用真实录屏对应脚本里的卖点，并把构建计划和校验报告与 MP4 一起保留。"
+      }
+    },
+    {
+      "id": "reelme",
+      "name": "reelme",
+      "category": "agents",
+      "layer": "agents",
+      "year": 2026,
+      "summary_en": "A coding-agent skill that turns a repository or changelog into editable JSON video briefs for local Remotion rendering across social formats.",
+      "summary_zh": "让编程 Agent 根据代码仓库或变更记录编写可编辑 JSON 视频简报，用本地 Remotion 渲染多种社交平台格式。",
+      "links": {
+        "code": "https://github.com/RubenGlez/reelme",
+        "release": "https://github.com/RubenGlez/reelme/releases/tag/v0.2.2",
+        "docs": "https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/README.md",
+        "example": "https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/gallery/bun/reelme.json",
+        "render": "https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/cli/src/render.mjs"
+      },
+      "availability": "MIT source; Node.js and pnpm are required for the documented local workflow.",
+      "profile": "docs/project-guide.zh-CN.md#reelme",
+      "scope_note": "The maintained brief is not a capture of real product behavior; independently verify any performance claims and terminal output before publishing.",
+      "selection": {
+        "evidence_en": "Tagged platform-rendering release, pinned skill docs and author Bun example brief; not run locally",
+        "evidence_zh": "固定版本的多平台渲染发布记录、固定提交技能文档及作者 Bun 示例简报；未本地实跑",
+        "use_note_en": "For recurring developer release announcements, update only affected scenes in the JSON brief; export still renders each selected full composition.",
+        "use_note_zh": "反复制作版本短片时，可只改 JSON 简报里的受影响场景；导出仍会重新渲染所选完整视频。"
+      }
+    },
+    {
+      "id": "showtime",
+      "name": "Showtime",
+      "category": "agents",
+      "layer": "agents",
+      "year": 2026,
+      "summary_en": "A local coding-agent video studio that renders HTML, CSS and canvas and can splice a selected time span into a compatible prior full export.",
+      "summary_zh": "面向编程 Agent 的本地视频工作台，以 HTML、CSS 和 Canvas 渲染，并可将指定时间段重新捕获后拼接进兼容的上一版完整视频。",
+      "links": {
+        "code": "https://github.com/FavioVazquez/showtime",
+        "release": "https://github.com/FavioVazquez/showtime/releases/tag/v0.4.6",
+        "docs": "https://github.com/FavioVazquez/showtime/blob/v0.4.6/skills/showtime/references/render.md",
+        "example": "https://github.com/FavioVazquez/showtime-examples/blob/e2c066a02bd30bb3f0ba70a6b0b324968a2ab277/examples/15-oss-release-black/README.md"
+      },
+      "availability": "MIT source; local renderer, no additional cloud API key required by Showtime itself.",
+      "profile": "docs/project-guide.zh-CN.md#showtime",
+      "scope_note": "Span splicing requires a compatible prior render; keyframe padding, encoding differences and audio changes may require extra work. Without a compatible base the output is only a span clip.",
+      "selection": {
+        "evidence_en": "Tagged span-render documentation and author release-video revision example; not run locally",
+        "evidence_zh": "固定版本的分段渲染文档与作者发布片修订案例；未本地实跑",
+        "use_note_en": "When only a few seconds of a previously rendered video need a fix, choose an explicit time range and compare the new full export with the original at the seam.",
+        "use_note_zh": "已有完整成片且只需修几秒时，可指定时间范围重新捕获，并检查新完整成片与原片在拼接边界是否一致。"
+      }
+    },
+    {
       "id": "orkas-video-studio",
       "name": "OrkasVideoStudio",
       "category": "agents",

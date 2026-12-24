@@ -150,6 +150,24 @@ Diffusion Studio Core 使用 TypeScript、Canvas 和 WebCodecs 在浏览器里�
 
 代码渲染运行在 Linux 上的 Bubblewrap 沙箱，不需要视频生成模型的 API 密钥；对话和可选的图片生成仍可能计费。以上依据固定版本文档和示例指令，未本地实跑。
 
+## reelme
+
+[多平台渲染发布记录 v0.2.2](https://github.com/RubenGlez/reelme/releases/tag/v0.2.2) · [后续固定提交使用说明](https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/README.md) · [Bun 发布片简报](https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/gallery/bun/reelme.json)
+
+例：维护开发者工具的版本宣传片。作者 Bun 示例把终端、代码和功能场景写在 JSON 简报中，选择 README、YouTube、X 三种发布格式。固定提交的更新模式要求对照新 changelog 和仓库，提出针对既有简报的修改，再由本地 Remotion 渲染 MP4/GIF。只改简报不等于局部重渲染；[固定提交的导出逻辑](https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/cli/src/render.mjs)仍逐个渲染所选完整成片及适用的预告片。示例中的性能数字和终端文本是简报中的内容，不是独立实测结果，正式发片前应以自己的数据和实际输出替换或核对。这里核对了发布记录、文档及作者简报，未安装或渲染。
+
+## Showtime
+
+[v0.4.6 发布记录](https://github.com/FavioVazquez/showtime/releases/tag/v0.4.6) · [分段渲染文档](https://github.com/FavioVazquez/showtime/blob/v0.4.6/skills/showtime/references/render.md) · [作者 Black 发布片修订案例](https://github.com/FavioVazquez/showtime-examples/blob/e2c066a02bd30bb3f0ba70a6b0b324968a2ab277/examples/15-oss-release-black/README.md)
+
+例：一条完整视频导出后发现第 12–18 秒的字幕有误。按文档可指定这段时间，向附近关键帧扩展后重新捕获并拼回同一项目、帧率、时长和尺寸相匹配的上一版成片；v0.4.6 也支持在已有匹配尺寸的变体上拼接。编码参数或 FFmpeg 版本不同可能仍需整片重新编码，音频变化可能需要重新混音；没有兼容的完整成片时，只会得到一个片段，不是可交付的完整视频。作者 Black 案例通过检查时间戳修正了终端结果先于回车出现的问题，但使用的是完整导出，不能当作局部拼接实测。固定版本文档与作者案例已核对，未本地实跑。
+
+## Product Demo Director
+
+[固定版本 v1.0.0 与作者样片](https://github.com/crimeacs/product-demo-director/releases/tag/v1.0.0) · [一分钟发布片源工程](https://github.com/crimeacs/product-demo-director/blob/v1.0.0/examples/save-the-cat/README.md)
+
+例：发布一个新功能时，先用实际录屏对照脚本中的功能说法，再用 Remotion 生成短片。交付时把构建计划和成片校验记录与 MP4 一起保留，可回查素材、帧数、解码与响度检查。作者样片里的工作台是标注过的重演，并非 Agent 界面的原始录屏。固定版本用 ElevenLabs 对齐旁白并生成配乐，可能产生费用。这里核对了发布说明与上游示例，未本地实跑。
+
 ## OpenMotion
 
 [固定版本文档](https://github.com/nexu-io/openmotion/tree/v0.2.1) · [可编辑的产品宣传片 HTML 示例](https://github.com/nexu-io/openmotion/blob/v0.2.1/template-library/product-promo/index.html)

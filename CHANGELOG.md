@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-24
+
+- Added Showtime's compatible prior-render span splicing and clarified reelme's brief edits versus full composition export.
+
+## 2026-12-23
+
+- Added reelme's repository-to-release brief and targeted revision workflow.
+
+## 2026-12-22
+
+- Added Product Demo Director’s evidence-linked Remotion launch workflow and tagged source example.
+
 ## 2026-12-21
 
 - Added OpenMotion’s Motion.md reference workflow and linked a tagged editable HTML example.
