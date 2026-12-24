@@ -47,7 +47,7 @@ https://github.com/user-attachments/assets/4df70c98-5d8f-4b8c-bc47-714628d19e83
 | 4 | claude-fable-5.2 | Anthropic | 1384 ± 18 |
 | 5 | gemini-4-argon | Google | 1290 ± 16 |
 
-AA 和 Compass 最近同步于 **2026-12-22 14:46:23（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
+AA 和 Compass 最近同步于 **2026-12-23 14:04:40（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
 
 **Code2Video-AA**
 
@@ -93,7 +93,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 
 <!-- CATALOG:START -->
 
-主清单收录 54 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
+主清单收录 55 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
 
 本目录按项目的主要用途分为六层，每项只收录一次。例如 [HyperFrames](#创作框架层) 用于编排场景，也提供 [Studio 智能体](https://hyperframes.studio/) 和[可复用组件](https://hyperframes.heygen.com/catalog)。
 
@@ -125,7 +125,8 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 - [ViMax Code to Video](https://github.com/HKUDS/ViMax) - ViMax 的网页模式，由 Pi 编排分镜、编写代码在本地逐镜渲染、合成视频并保留源码。已有静帧、希望按分镜做成片并保留镜头源码时可看。文档示例用两张上传的静帧做六秒叠化和慢推镜头，不调用视频生成模型。（2026 · 固定版本发布记录与作者文档示例；未本地实跑 · [发布说明](https://github.com/HKUDS/ViMax/releases/tag/v1.4.1) · [文档](https://github.com/HKUDS/ViMax/blob/v1.4.1/web/README.md#code-to-video) · [详解](docs/project-guide.zh-CN.md#vimax-code-to-video)）
 - [OpenMotion](https://github.com/nexu-io/openmotion) - 用 Motion.md 描述镜头和时序、保留可编辑 HTML 工程并导出 MP4 的 Agent 视频工作台。想从可编辑源文件开始，可先看产品宣传片 HTML 示例。若只有参考视频，可用 Motion.md 标出要保留的节奏和要替换的素材。（2026 · 固定版本文档与可编辑 HTML 示例；未本地实跑 · [发布说明](https://github.com/nexu-io/openmotion/releases/tag/v0.2.1) · [example](https://github.com/nexu-io/openmotion/blob/v0.2.1/template-library/product-promo/index.html) · [详解](docs/project-guide.zh-CN.md#openmotion)）
 - [Product Demo Director](https://github.com/crimeacs/product-demo-director) - 让编程 Agent 用产品录屏与证据制作可编辑的 Remotion 发布视频，保留构建计划并校验交付成片。做需要核对功能说法的发布短片时，用真实录屏对应脚本里的卖点，并把构建计划和校验报告与 MP4 一起保留。（2026 · v1.0.0 发布记录、作者发布的样片与源工程示例；未本地实跑 · [发布说明](https://github.com/crimeacs/product-demo-director/releases/tag/v1.0.0) · [example](https://github.com/crimeacs/product-demo-director/blob/v1.0.0/examples/save-the-cat/README.md) · [详解](docs/project-guide.zh-CN.md#product-demo-director)）
-- [reelme](https://github.com/RubenGlez/reelme) - 让编程 Agent 根据代码仓库或变更记录编写可编辑 JSON 视频简报，用本地 Remotion 渲染多种社交平台格式。需要反复为开发者工具发布版本短片时，可在仓库保存 JSON 简报，每次根据变更记录只更新受影响场景，不必重新编排整条片子。（2026 · 固定版本的多平台渲染发布记录、固定提交技能文档及作者 Bun 示例简报；未本地实跑 · [发布说明](https://github.com/RubenGlez/reelme/releases/tag/v0.2.2) · [文档](https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/README.md) · [example](https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/gallery/bun/reelme.json) · [详解](docs/project-guide.zh-CN.md#reelme)）
+- [reelme](https://github.com/RubenGlez/reelme) - 让编程 Agent 根据代码仓库或变更记录编写可编辑 JSON 视频简报，用本地 Remotion 渲染多种社交平台格式。反复制作版本短片时，可只改 JSON 简报里的受影响场景；导出仍会重新渲染所选完整视频。（2026 · 固定版本的多平台渲染发布记录、固定提交技能文档及作者 Bun 示例简报；未本地实跑 · [发布说明](https://github.com/RubenGlez/reelme/releases/tag/v0.2.2) · [文档](https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/README.md) · [example](https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/gallery/bun/reelme.json) · [render](https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/cli/src/render.mjs) · [详解](docs/project-guide.zh-CN.md#reelme)）
+- [Showtime](https://github.com/FavioVazquez/showtime) - 面向编程 Agent 的本地视频工作台，以 HTML、CSS 和 Canvas 渲染，并可将指定时间段重新捕获后拼接进兼容的上一版完整视频。已有完整成片且只需修几秒时，可指定时间范围重新捕获，并检查新完整成片与原片在拼接边界是否一致。（2026 · 固定版本的分段渲染文档与作者发布片修订案例；未本地实跑 · [发布说明](https://github.com/FavioVazquez/showtime/releases/tag/v0.4.6) · [文档](https://github.com/FavioVazquez/showtime/blob/v0.4.6/skills/showtime/references/render.md) · [example](https://github.com/FavioVazquez/showtime-examples/blob/e2c066a02bd30bb3f0ba70a6b0b324968a2ab277/examples/15-oss-release-black/README.md) · [详解](docs/project-guide.zh-CN.md#showtime)）
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - 让编程 Agent 通过 CLI 或 MCP 在本地剪辑素材、编排场景、添加字幕并渲染 MP4 的视频工具。已经有录屏或实拍素材时，可让现有编程 Agent 剪出片段并添加字幕，检查成片后交付本地 MP4。剪辑和字幕无需媒体供应商密钥。（固定版本的官方 README 与 MIT 许可证；未本地实跑 · [文档](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/3bedf938fa23e3cbaa62791accc55853d61dbf7e/README.md) · [许可](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/3bedf938fa23e3cbaa62791accc55853d61dbf7e/LICENSE) · [详解](docs/project-guide.zh-CN.md#orkasvideostudio)）
 - [Manim Video Agent](https://github.com/aviasthana1/manim-video-agent) - 从 Markdown brief 出发，规划、检查、渲染并配音 Manim 场景，支持按场景重试。带配音的课程需要分场景返工时，可先核对讲稿与公式，再单独重试有问题的一幕。（项目仓库 · [详解](docs/project-guide.zh-CN.md#manim-video-agent)）
 - [Paper2Video / PaperTalker](https://arxiv.org/abs/2510.05096) - 论文演讲视频工作流与评测，组织幻灯片、字幕、指针、语音及可选人物讲解。按管线要求准备论文源文件，核对讲解、图表与页序。（2025 · 论文与作者样片 · [源码](https://github.com/showlab/Paper2Video) · [项目页](https://showlab.github.io/Paper2Video/) · [详解](docs/project-guide.zh-CN.md#paper2video-papertalker)）

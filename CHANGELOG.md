@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-24
+
+- Added Showtime's compatible prior-render span splicing and clarified reelme's brief edits versus full composition export.
+
 ## 2026-12-23
 
 - Added reelme's repository-to-release brief and targeted revision workflow.

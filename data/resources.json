@@ -959,7 +959,8 @@
         "code": "https://github.com/RubenGlez/reelme",
         "release": "https://github.com/RubenGlez/reelme/releases/tag/v0.2.2",
         "docs": "https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/README.md",
-        "example": "https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/gallery/bun/reelme.json"
+        "example": "https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/gallery/bun/reelme.json",
+        "render": "https://github.com/RubenGlez/reelme/blob/778b4c6252b17307d2b7b2822ea55fdc358ea430/cli/src/render.mjs"
       },
       "availability": "MIT source; Node.js and pnpm are required for the documented local workflow.",
       "profile": "docs/project-guide.zh-CN.md#reelme",
@@ -967,8 +968,32 @@
       "selection": {
         "evidence_en": "Tagged platform-rendering release, pinned skill docs and author Bun example brief; not run locally",
         "evidence_zh": "固定版本的多平台渲染发布记录、固定提交技能文档及作者 Bun 示例简报；未本地实跑",
-        "use_note_en": "For recurring developer release announcements, keep the JSON brief in the repo and update changed scenes after each changelog instead of recreating the whole video.",
-        "use_note_zh": "需要反复为开发者工具发布版本短片时，可在仓库保存 JSON 简报，每次根据变更记录只更新受影响场景，不必重新编排整条片子。"
+        "use_note_en": "For recurring developer release announcements, update only affected scenes in the JSON brief; export still renders each selected full composition.",
+        "use_note_zh": "反复制作版本短片时，可只改 JSON 简报里的受影响场景；导出仍会重新渲染所选完整视频。"
+      }
+    },
+    {
+      "id": "showtime",
+      "name": "Showtime",
+      "category": "agents",
+      "layer": "agents",
+      "year": 2026,
+      "summary_en": "A local coding-agent video studio that renders HTML, CSS and canvas and can splice a selected time span into a compatible prior full export.",
+      "summary_zh": "面向编程 Agent 的本地视频工作台，以 HTML、CSS 和 Canvas 渲染，并可将指定时间段重新捕获后拼接进兼容的上一版完整视频。",
+      "links": {
+        "code": "https://github.com/FavioVazquez/showtime",
+        "release": "https://github.com/FavioVazquez/showtime/releases/tag/v0.4.6",
+        "docs": "https://github.com/FavioVazquez/showtime/blob/v0.4.6/skills/showtime/references/render.md",
+        "example": "https://github.com/FavioVazquez/showtime-examples/blob/e2c066a02bd30bb3f0ba70a6b0b324968a2ab277/examples/15-oss-release-black/README.md"
+      },
+      "availability": "MIT source; local renderer, no additional cloud API key required by Showtime itself.",
+      "profile": "docs/project-guide.zh-CN.md#showtime",
+      "scope_note": "Span splicing requires a compatible prior render; keyframe padding, encoding differences and audio changes may require extra work. Without a compatible base the output is only a span clip.",
+      "selection": {
+        "evidence_en": "Tagged span-render documentation and author release-video revision example; not run locally",
+        "evidence_zh": "固定版本的分段渲染文档与作者发布片修订案例；未本地实跑",
+        "use_note_en": "When only a few seconds of a previously rendered video need a fix, choose an explicit time range and compare the new full export with the original at the seam.",
+        "use_note_zh": "已有完整成片且只需修几秒时，可指定时间范围重新捕获，并检查新完整成片与原片在拼接边界是否一致。"
       }
     },
     {
