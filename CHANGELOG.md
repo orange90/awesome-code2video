@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-25
+
+- Added reelsmith's relative narration/clip anchors and editable timeline with author project evidence.
+
 ## 2026-12-24
 
 - Added Showtime's compatible prior-render span splicing and clarified reelme's brief edits versus full composition export.

@@ -997,6 +997,31 @@
       }
     },
     {
+      "id": "reelsmith",
+      "name": "reelsmith",
+      "category": "agents",
+      "layer": "agents",
+      "year": 2026,
+      "summary_en": "A Remotion-based editing harness for coding agents with editable JSON timelines, relative cue anchors, undoable edits and rendered-frame delivery checks.",
+      "summary_zh": "面向编程 Agent 的 Remotion 剪辑 Harness，提供可编辑 JSON 时间线、相对时间锚点、可撤销编辑和渲染帧交付检查。",
+      "links": {
+        "code": "https://github.com/wangkant/reelsmith",
+        "docs": "https://github.com/wangkant/reelsmith/blob/92f2abbf0384a9df2094f50571b58da89bd62f04/docs/editor-spec.md",
+        "example": "https://github.com/wangkant/reelsmith/blob/92f2abbf0384a9df2094f50571b58da89bd62f04/examples/sea/project.json",
+        "timing": "https://github.com/wangkant/reelsmith/blob/92f2abbf0384a9df2094f50571b58da89bd62f04/examples/sea/voice/voice.json",
+        "license": "https://github.com/wangkant/reelsmith/blob/92f2abbf0384a9df2094f50571b58da89bd62f04/LICENSE"
+      },
+      "availability": "Apache-2.0 at the reviewed v0.2.3 source snapshot; earlier revisions used other licenses. Remotion has separate terms, and optional model/media services may charge.",
+      "profile": "docs/project-guide.zh-CN.md#reelsmith",
+      "scope_note": "Relative anchors resolve dependent timing; they do not guarantee a successful re-edit or partial render. The author example also references generated footage and narration.",
+      "selection": {
+        "evidence_en": "Pinned Dec 22 source snapshot (manifest v0.2.3), author timeline and narration timing files; not run locally",
+        "evidence_zh": "12 月 22 日固定源码（清单版本 v0.2.3）、作者时间线及旁白时间文件；未本地实跑",
+        "use_note_en": "If rerecording narration should move dependent graphics, anchor the clips to narration or other clips, then inspect the resulting timing and delivery checks.",
+        "use_note_zh": "重录旁白后若希望相关画面跟随时序变化，可将镜头锚定到旁白句或其他片段，再核查时间线和交付检查。"
+      }
+    },
+    {
       "id": "orkas-video-studio",
       "name": "OrkasVideoStudio",
       "category": "agents",
