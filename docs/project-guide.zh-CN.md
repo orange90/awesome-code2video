@@ -162,6 +162,22 @@ Diffusion Studio Core 使用 TypeScript、Canvas 和 WebCodecs 在浏览器里�
 
 例：一条完整视频导出后发现第 12–18 秒的字幕有误。按文档可指定这段时间，向附近关键帧扩展后重新捕获并拼回同一项目、帧率、时长和尺寸相匹配的上一版成片；v0.4.6 也支持在已有匹配尺寸的变体上拼接。编码参数或 FFmpeg 版本不同可能仍需整片重新编码，音频变化可能需要重新混音；没有兼容的完整成片时，只会得到一个片段，不是可交付的完整视频。作者 Black 案例通过检查时间戳修正了终端结果先于回车出现的问题，但使用的是完整导出，不能当作局部拼接实测。固定版本文档与作者案例已核对，未本地实跑。
 
+## reelsmith
+
+[固定提交的时间线与检查规范](https://github.com/wangkant/reelsmith/blob/92f2abbf0384a9df2094f50571b58da89bd62f04/docs/editor-spec.md) · [作者海水解释短片工程](https://github.com/wangkant/reelsmith/blob/92f2abbf0384a9df2094f50571b58da89bd62f04/examples/sea/project.json) · [旁白时间文件](https://github.com/wangkant/reelsmith/blob/92f2abbf0384a9df2094f50571b58da89bd62f04/examples/sea/voice/voice.json)
+
+例：重录一段解释旁白后，希望关联的数字卡片和镜头跟着时间变化。作者的海水短片中，数字卡片 `n1` 的起点写为 `line:4+5.5`；旁白文件第 4 句从 17.026 秒开始，按文档公式相当于 22.526 秒（帧取整前）。这一锚点表达与旁白的相对关系，而非写死绝对秒数。也可以锚定其他片段的终点；工具文档描述原子编辑、撤销、预览帧布局检查及交付门槛。重录后仍需复核时序、读字和完整成片；相对锚点不代表只重新渲染受影响片段，或自动解决所有重叠。
+
+2026-12-22 固定源码提交的包清单标为 v0.2.3，代码许可证为 Apache-2.0；这里不将源码版本当作已发布的独立发行包。旧版本曾使用其他许可，Remotion 也有自己的许可条件。该上游样例包含生成素材与旁白，并非完全由代码绘制；生成素材、声音及模型调用可能另行计费。仅核对文档和结构化时间线，未获取样片媒体、安装或本地渲染。
+
+## RoosterEdit
+
+[v0.2.0 发布记录](https://github.com/WesleyQDev/RoosterEdit/releases/tag/v0.2.0) · [后续固定提交剪辑计划模板](https://github.com/WesleyQDev/RoosterEdit/blob/fdebac6c3c81e52216cab34dc284cbda5e98e635/templates/plan.example.json) · [剪辑软件交接文档](https://github.com/WesleyQDev/RoosterEdit/blob/fdebac6c3c81e52216cab34dc284cbda5e98e635/references/nle-handoff.md) · [导出实现](https://github.com/WesleyQDev/RoosterEdit/blob/fdebac6c3c81e52216cab34dc284cbda5e98e635/scripts/rooster.mjs#L9565-L9646)
+
+例：剪辑师要接手一段采访的 Agent 粗剪。模板在 `edit/plan.json` 的结构中分别记录要删除的停顿（12.4–18.2 秒）、重录片段（41.0–46.5 秒）和原因，还记录图形与字幕等元素。先人工审查剪切计划，再生成工程或导出剪切列表。代码支持 CMX 3600 EDL 和基础 FCPXML 1.10；两者都只交接源素材剪切范围，后者把保留区间放在单一视频轨上，不包含叠层、配乐、字幕或复杂特效。应一起交付原素材和计划，导入时核对路径、帧率和切点，剩余元素需要另行制作。模板是结构示例，不是已验证的采访成片或剪辑软件导入结果。
+
+可选 FilmCraft 组装路径可将元素另外渲染为带透明通道的片段，并保留基础音视频轨，但不同于上述剪切列表，且没有自动把人工改动全部写回原计划。这里的后续源码提交日期为 2026-11-20，包清单标为 v0.3.0（GitHub 已核实的独立发布为 v0.2.0）；该提交已移除 Remotion，采用 HyperFrames 和 FFmpeg。MIT 源码；Node.js 22+、FFmpeg、浏览器及可选工具另有运行条件，外部模型服务可能收费。只核对作者文档、模板和导出实现，未安装、运行或测试 NLE 导入。
+
 ## Product Demo Director
 
 [固定版本 v1.0.0 与作者样片](https://github.com/crimeacs/product-demo-director/releases/tag/v1.0.0) · [一分钟发布片源工程](https://github.com/crimeacs/product-demo-director/blob/v1.0.0/examples/save-the-cat/README.md)
