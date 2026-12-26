@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-26
+
+- Added RoosterEdit's reviewable cut plan and cuts-only EDL/FCPXML handoff, with the later HyperFrames-only source revision distinguished from the tagged release.
+
 ## 2026-12-25
 
 - Added reelsmith's relative narration/clip anchors and editable timeline with author project evidence.
