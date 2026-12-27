@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27
+
+- Added LaunchClip with scene-linked review notes, editable source and a separate author-reported silent example; clarified RoosterEdit fractional-fps FCPXML timing and source relinking.
+
 ## 2026-12-26
 
 - Added RoosterEdit's reviewable cut plan and cuts-only EDL/FCPXML handoff, with the later HyperFrames-only source revision distinguished from the tagged release.

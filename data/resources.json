@@ -1038,12 +1038,38 @@
       },
       "availability": "MIT source; reviewed Nov 20 commit declares v0.3.0, later than the verified v0.2.0 GitHub release. Node.js 22+, FFmpeg and a browser; optional tools and external model services may cost.",
       "profile": "docs/project-guide.zh-CN.md#roosteredit",
-      "scope_note": "The EDL and minimal FCPXML contain the source cuts, not overlays, music, captions or effects. The optional FilmCraft build is a separate assembly path; NLE import was not tested.",
+      "scope_note": "The EDL and minimal FCPXML contain the source cuts, not overlays, music, captions or effects. The optional FilmCraft build is a separate assembly path; NLE import was not tested. The reviewed FCPXML writer rounds fractional fps denominators; verify fractional-rate timing and relink the original media when moving projects.",
       "selection": {
         "evidence_en": "Tagged release, pinned later plan template, handoff docs and export implementation; not run locally",
         "evidence_zh": "固定版本发布记录、后续固定提交的计划模板、交接文档与导出源码；未本地实跑",
         "use_note_en": "If an editor will finish an agent's rough cut by hand, review the cut plan first, then hand off the cuts and original footage with the plan for remaining visual/audio work.",
         "use_note_zh": "如果剪辑师要接手 Agent 的粗剪，先审查剪切计划，再交付剪切列表、原素材和补做画面与声音所需的计划。"
+      }
+    },
+    {
+      "id": "launchclip",
+      "name": "LaunchClip",
+      "category": "agents",
+      "layer": "agents",
+      "year": 2026,
+      "summary_en": "A coding-agent video production harness with editable storyboards, Remotion and HyperFrames paths, local preview and scene-linked review notes.",
+      "summary_zh": "面向编程 Agent 的视频制作 Harness，具备可编辑分镜、Remotion 与 HyperFrames 路线、本地预览及场景级审阅反馈。",
+      "links": {
+        "code": "https://github.com/ClutchCut/launchclip",
+        "release": "https://github.com/ClutchCut/launchclip/releases/tag/v0.4.2",
+        "docs": "https://github.com/ClutchCut/launchclip/blob/48593a708862d5e343777f2866cc0d6a62f4fe6a/docs/guide/studio.md",
+        "example": "https://github.com/ClutchCut/launchclip/blob/48593a708862d5e343777f2866cc0d6a62f4fe6a/examples/hyperframes-local/README.md",
+        "notes": "https://github.com/ClutchCut/launchclip/blob/48593a708862d5e343777f2866cc0d6a62f4fe6a/docs/REVIEW_NOTES.md",
+        "demo": "https://github.com/ClutchCut/launchclip/blob/48593a708862d5e343777f2866cc0d6a62f4fe6a/examples/sso-app/demo/DEMO-PLAN.json"
+      },
+      "availability": "MIT source; v0.4.2 GitHub release on Dec 3; later reviewed Dec 24 source also declares v0.4.2. Node.js 22+, FFmpeg and browser; Remotion has separate license terms. Existing subscription-agent access or metered API paths are separate.",
+      "profile": "docs/project-guide.zh-CN.md#launchclip",
+      "scope_note": "The silent standalone HTML sample uses its own older HyperFrames lockfile. It is not proof of the complete storyboard, revision/splice or product-recording workflow.",
+      "selection": {
+        "evidence_en": "Tagged release, pinned later workflow and review-note contract, editable HTML example with author-reported render; not run locally",
+        "evidence_zh": "固定发行版、后续固定源码工作流及审阅反馈协议、作者报告渲染的可编辑 HTML 示例；未本地实跑",
+        "use_note_en": "For a developer product explainer, keep the storyboard and review notes together; review and approve a draft, then verify both the edited scene and the stitched output.",
+        "use_note_zh": "制作开发者产品解释片时，保留分镜和审阅反馈，审查草稿后再制作，并核对修改场景和拼接后的成片。"
       }
     },
     {
