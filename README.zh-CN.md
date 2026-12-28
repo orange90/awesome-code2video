@@ -47,7 +47,7 @@ https://github.com/user-attachments/assets/4df70c98-5d8f-4b8c-bc47-714628d19e83
 | 4 | claude-fable-5.2 | Anthropic | 1384 ± 18 |
 | 5 | gemini-4-argon | Google | 1290 ± 16 |
 
-AA 和 Compass 最近同步于 **2026-12-26 13:56:57（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
+AA 和 Compass 最近同步于 **2026-12-27 13:49:54（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
 
 **Code2Video-AA**
 
@@ -93,7 +93,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 
 <!-- CATALOG:START -->
 
-主清单收录 58 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
+主清单收录 59 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
 
 本目录按项目的主要用途分为六层，每项只收录一次。例如 [HyperFrames](#创作框架层) 用于编排场景，也提供 [Studio 智能体](https://hyperframes.studio/) 和[可复用组件](https://hyperframes.heygen.com/catalog)。
 
@@ -166,6 +166,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 - [OpenFilm](https://github.com/openfilm/openfilm) - 面向编程 Agent 的 HTML 视频格式和工具链，支持可手动编辑的时间线、可复用的网页镜头与命令行预览。Agent 写好网页镜头后，可以在 film.html 里覆盖标题而不改写镜头，再用命令行生成缩略图总览来检查。（2026 · 官方格式规范、CLI 文档与 v0.5.5 发布记录，未在本项目实跑 · [spec](https://openfilm.dev/spec/) · [guide](https://openfilm.dev/docs/cli/) · [发布说明](https://github.com/openfilm/openfilm/releases/tag/v0.5.5) · [详解](docs/project-guide.zh-CN.md#openfilm)）
 - [Revideo](https://github.com/midrender/revideo) - 使用 TypeScript 编写场景，提供无界面渲染 API 和 React 预览播放器；仓库已迁移至 midrender。应用需要在 React 里预览，又要在后台渲染同一段 TypeScript 场景时，可以共用一套场景代码。（官方文档 · [文档](https://docs.re.video/) · [详解](docs/project-guide.zh-CN.md#revideo)）
 - [Editly](https://github.com/mifi/editly) - 使用 Node.js 与 FFmpeg 按声明式配置剪辑素材，提供 JSON5、命令行和 JavaScript API。已有一组片段，主要工作是排顺序、设转场时，可以从示例剪辑清单改一份配置。（仓库示例 · [示例](https://github.com/mifi/editly/tree/master/examples) · [详解](docs/project-guide.zh-CN.md#editly)）
+- [Dojo Video Engine / Agent](https://github.com/PansaLegrand/dojo-video-engine) - 浏览器原生 TypeScript/JSON Scene 编排、逐帧检查与 MP4 导出，配套本地时间线编辑器和有边界的剪辑 Agent。做浏览器视频编辑器或可复现的代码剪辑时，保留 Scene，用带版本检查的命令修改，再分别核对渲染帧与未修改的场景字段。（2026 · 固定引擎发行版、作者编排源码、合成样例校验文档及作者发布的可编辑工程；未本地实跑 · [发布说明](https://github.com/PansaLegrand/dojo-video-engine/releases/tag/v1.2.3) · [example](https://github.com/PansaLegrand/dojo-video-engine/blob/c8ba5556617fcdc19a95d5f4cbe455a24c393c6c/examples/terminal-editing/README.md) · [edit](https://github.com/PansaLegrand/dojo-video-engine/blob/c8ba5556617fcdc19a95d5f4cbe455a24c393c6c/examples/terminal-editing/author.mjs) · [agent](https://github.com/PansaLegrand/dojo-video-agent) · [finance_example](https://github.com/PansaLegrand/dojo-video-agent/blob/2686e6bf255d1d9ca2067ba1689a4c21c83a8389/examples/amd-earnings/README.md) · [engine_manifest](https://github.com/PansaLegrand/dojo-video-agent/blob/2686e6bf255d1d9ca2067ba1689a4c21c83a8389/config/engine-release.json) · [详解](docs/project-guide.zh-CN.md#dojo-video-engine--agent)）
 - [canvas-sketch](https://github.com/mattdesl/canvas-sketch) - 在浏览器运行 JavaScript 生成动画，可导出编号帧序列或视频。还要做后期合成时导出逐帧图片，只需成片时可通过 FFmpeg 直接写出 MP4。（官方导出示例 · [导出](https://github.com/mattdesl/canvas-sketch/blob/master/docs/exporting-artwork.md)）
 - [p5.js](https://p5js.org/) - 用 JavaScript 编写图形与动画的创意编程库。可从配套教材《The Nature of Code》挑一个力或粒子系统的示例，改一个参数，用 saveGif() 导出短动图。（官方文档与作者教材 · [配套教材](https://natureofcode.com/) · [导出](https://p5js.org/reference/p5/saveGif/)）
 

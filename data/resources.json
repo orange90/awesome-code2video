@@ -806,6 +806,33 @@
       }
     },
     {
+      "id": "dojo-video-engine",
+      "name": "Dojo Video Engine / Agent",
+      "category": "frameworks",
+      "layer": "frameworks",
+      "year": 2026,
+      "summary_en": "Browser-native TypeScript/JSON Scene authoring, frame inspection and MP4 export, with a companion local timeline editor and bounded editing agent.",
+      "summary_zh": "浏览器原生 TypeScript/JSON Scene 编排、逐帧检查与 MP4 导出，配套本地时间线编辑器和有边界的剪辑 Agent。",
+      "links": {
+        "code": "https://github.com/PansaLegrand/dojo-video-engine",
+        "release": "https://github.com/PansaLegrand/dojo-video-engine/releases/tag/v1.2.3",
+        "example": "https://github.com/PansaLegrand/dojo-video-engine/blob/c8ba5556617fcdc19a95d5f4cbe455a24c393c6c/examples/terminal-editing/README.md",
+        "edit": "https://github.com/PansaLegrand/dojo-video-engine/blob/c8ba5556617fcdc19a95d5f4cbe455a24c393c6c/examples/terminal-editing/author.mjs",
+        "agent": "https://github.com/PansaLegrand/dojo-video-agent",
+        "finance_example": "https://github.com/PansaLegrand/dojo-video-agent/blob/2686e6bf255d1d9ca2067ba1689a4c21c83a8389/examples/amd-earnings/README.md",
+        "engine_manifest": "https://github.com/PansaLegrand/dojo-video-agent/blob/2686e6bf255d1d9ca2067ba1689a4c21c83a8389/config/engine-release.json"
+      },
+      "availability": "MIT source for both repositories. Engine v1.2.3 released Nov 9; the Dec 13 editor source vendors an unpublished 1.3.2-rc.1 engine candidate. Node 20.19+, compatible Chromium/WebCodecs; optional chat/voice services need provider keys and may charge.",
+      "profile": "docs/project-guide.zh-CN.md#dojo-video-engine--agent",
+      "scope_note": "The engine is not a complete editor or a model loop; the companion app supplies those. The terminal fixture has fixed synthetic-media checks, not a general quality grader. The earnings demo used scripted tool calls and an existing voice recording, not an autonomous live-model run.",
+      "selection": {
+        "evidence_en": "Tagged engine release, pinned authoring code, documented synthetic fixture checks and an author-published editable project; not run locally",
+        "evidence_zh": "固定引擎发行版、作者编排源码、合成样例校验文档及作者发布的可编辑工程；未本地实跑",
+        "use_note_en": "For a browser editor or repeatable code-based video edit, keep the saved Scene, apply revision-checked commands, and verify rendered frames and unaffected scene fields separately.",
+        "use_note_zh": "做浏览器视频编辑器或可复现的代码剪辑时，保留 Scene，用带版本检查的命令修改，再分别核对渲染帧与未修改的场景字段。"
+      }
+    },
+    {
       "id": "video-shotcraft",
       "name": "Video Shotcraft",
       "category": "templates",

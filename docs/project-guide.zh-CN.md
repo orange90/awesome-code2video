@@ -126,6 +126,18 @@ Diffusion Studio Core 使用 TypeScript、Canvas 和 WebCodecs 在浏览器里�
 
 代码许可证是 MPL-2.0；当前 README 另外说明了渲染水印和付费去水印密钥。评估成本时，应把源码许可、输出要求和实际采用的渲染方案分别核对。浏览器功能支持及部署所需的跨源隔离设置，也要按官方文档确认。
 
+## Dojo Video Engine / Agent
+
+[引擎 v1.2.3 发布记录](https://github.com/PansaLegrand/dojo-video-engine/releases/tag/v1.2.3) · [独立终端示例](https://github.com/PansaLegrand/dojo-video-engine/blob/c8ba5556617fcdc19a95d5f4cbe455a24c393c6c/examples/terminal-editing/README.md) · [编排与修订源码](https://github.com/PansaLegrand/dojo-video-engine/blob/c8ba5556617fcdc19a95d5f4cbe455a24c393c6c/examples/terminal-editing/author.mjs) · [配套本地剪辑 Agent](https://github.com/PansaLegrand/dojo-video-agent) · [财报可编辑工程说明](https://github.com/PansaLegrand/dojo-video-agent/blob/2686e6bf255d1d9ca2067ba1689a4c21c83a8389/examples/amd-earnings/README.md) · [编辑器实际引擎版本](https://github.com/PansaLegrand/dojo-video-agent/blob/2686e6bf255d1d9ca2067ba1689a4c21c83a8389/config/engine-release.json)
+
+引擎把素材、图层、关键帧和时序表达为可保存的 TypeScript/JSON Scene，支持帧检查与兼容浏览器里的 MP4 导出；它不自带完整编辑器界面或模型循环。Dojo Video Agent 是配套的本地时间线编辑器，提供手工编辑、聊天工具与历史；托管版 DojoClip 的账号和在线服务不属于这套本地源码。
+
+作者终端样例固定使用已发布的 v1.2.3：两个合成片段分别从原素材 1 秒和 0.5 秒开始取 2 秒，拼成 30 fps、120 帧。标题覆盖前 60 帧。作者源码用 `expectedRevision: 0` 改标题，拒绝重复使用旧版本的写入，并断言其他规范化 Scene 字段不变。文档还描述逐帧解码检查与独立重开工程；这些校验只针对合成样本，不等同通用画质评价。终端渲染仍需 Chromium，不是纯 Node 渲染，也不代表提供官方 Codex 插件。
+
+另一作者案例是 AMD Q3 2026 的 63 秒财报解释片，六组可编辑图形、26 条已排时字幕和一条旁白。文档示范把 10 秒处的季度营收标题改掉再从同一工程导出；原片采用脚本化 Agent 工具调用和已有 ElevenLabs 录音，不是自主模型一次生成成功的证明。此处仅链接上游工程说明，不下载或复制媒体。
+
+引擎 v1.2.3 发布于 11 月 9 日；12 月 13 日所审编辑器源码实际随仓库携带尚未发布的 1.3.2-rc.1 引擎候选包，不能当作正式发行。两仓库为 MIT 源码；本地编辑和兼容浏览器导出无需模型密钥，聊天及可选语音服务可能收费。Node 20.19+，终端示例还需 FFmpeg 和 Playwright Chromium。以上为版本、文档及源码核对，未安装或本地实跑。
+
 ## OpenVideoHarness
 
 [项目仓库](https://github.com/ZLHad/OpenVideoHarness) · [v0.12.0 发布记录](https://github.com/ZLHad/OpenVideoHarness/releases/tag/v0.12.0) · [作者 Studio 演示](https://zlhad.top/OpenVideoHarness/docs/site/?lang=en#studio) · [固定版本的版本对比文档](https://github.com/ZLHad/OpenVideoHarness/blob/d606fec469c57acf3c058e2757bef1b91ff95102/docs/project-format.md)

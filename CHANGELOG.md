@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-28
+
+- Added Dojo Video Engine / Agent, distinguishing the published engine, bundled editor candidate and author-supplied editable examples.
+
 ## 2026-12-27
 
 - Added LaunchClip with scene-linked review notes, editable source and a separate author-reported silent example; clarified RoosterEdit fractional-fps FCPXML timing and source relinking.

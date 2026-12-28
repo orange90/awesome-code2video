@@ -47,7 +47,7 @@ https://github.com/user-attachments/assets/fbe7169b-f013-4b4a-aae4-4482d721097c
 | 4 | claude-fable-5.2 | Anthropic | 1384 ± 18 |
 | 5 | gemini-4-argon | Google | 1290 ± 16 |
 
-AA and Compass last synced **2026-12-26 13:56:57 (Beijing time, UTC+8)**. [Full rankings and metric definitions](docs/leaderboards.md)
+AA and Compass last synced **2026-12-27 13:49:54 (Beijing time, UTC+8)**. [Full rankings and metric definitions](docs/leaderboards.md)
 
 **Code2Video-AA**
 
@@ -91,7 +91,7 @@ The core production loop is: brief → storyboard → program → render → vis
 
 <!-- CATALOG:START -->
 
-The main list covers 58 tools and research projects. Catalog review dated 2026-12-05. [Later additions](CHANGELOG.md).
+The main list covers 59 tools and research projects. Catalog review dated 2026-12-05. [Later additions](CHANGELOG.md).
 
 Each project appears once, grouped by its primary role across six layers. For example, [HyperFrames](#authoring-frameworks) supports scene authoring and also offers a [Studio agent](https://hyperframes.studio/) and [reusable components](https://hyperframes.heygen.com/catalog).
 
@@ -164,6 +164,7 @@ Frameworks let authors express scenes, motion and timing in code.
 - [OpenFilm](https://github.com/openfilm/openfilm) - An HTML film format and toolchain for coding agents, with a hand-editable timeline, reusable web-page shots and CLI previews. When an agent drafts a web-page shot, override the title in film.html without rewriting the shot, then use the CLI contact sheet to review the edit (2026 · Official format spec, CLI docs and v0.5.5 release notes; not locally rendered · [spec](https://openfilm.dev/spec/) · [guide](https://openfilm.dev/docs/cli/) · [release](https://github.com/openfilm/openfilm/releases/tag/v0.5.5) · [Guide (中文)](docs/project-guide.zh-CN.md#openfilm)).
 - [Revideo](https://github.com/midrender/revideo) - TypeScript scenes, headless rendering and a React preview player; canonical repository moved to midrender. Choose it when an app needs both an interactive React preview and unattended rendering of the same TypeScript scene (Official documentation · [docs](https://docs.re.video/) · [Guide (中文)](docs/project-guide.zh-CN.md#revideo)).
 - [Editly](https://github.com/mifi/editly) - Node.js/FFmpeg declarative video editing from clips, images, text and audio; JSON5, CLI and JavaScript API. Use the example cut lists when your edit is a sequence of supplied clips and transitions that can be described in a configuration file (Repository examples · [examples](https://github.com/mifi/editly/tree/master/examples) · [Guide (中文)](docs/project-guide.zh-CN.md#editly)).
+- [Dojo Video Engine / Agent](https://github.com/PansaLegrand/dojo-video-engine) - Browser-native TypeScript/JSON Scene authoring, frame inspection and MP4 export, with a companion local timeline editor and bounded editing agent. For a browser editor or repeatable code-based video edit, keep the saved Scene, apply revision-checked commands, and verify rendered frames and unaffected scene fields separately (2026 · Tagged engine release, pinned authoring code, documented synthetic fixture checks and an author-published editable project; not run locally · [release](https://github.com/PansaLegrand/dojo-video-engine/releases/tag/v1.2.3) · [example](https://github.com/PansaLegrand/dojo-video-engine/blob/c8ba5556617fcdc19a95d5f4cbe455a24c393c6c/examples/terminal-editing/README.md) · [edit](https://github.com/PansaLegrand/dojo-video-engine/blob/c8ba5556617fcdc19a95d5f4cbe455a24c393c6c/examples/terminal-editing/author.mjs) · [agent](https://github.com/PansaLegrand/dojo-video-agent) · [finance_example](https://github.com/PansaLegrand/dojo-video-agent/blob/2686e6bf255d1d9ca2067ba1689a4c21c83a8389/examples/amd-earnings/README.md) · [engine_manifest](https://github.com/PansaLegrand/dojo-video-agent/blob/2686e6bf255d1d9ca2067ba1689a4c21c83a8389/config/engine-release.json) · [Guide (中文)](docs/project-guide.zh-CN.md#dojo-video-engine--agent)).
 - [canvas-sketch](https://github.com/mattdesl/canvas-sketch) - Renders JavaScript sketches in the browser and exports numbered frames or video. Keep individual frames for compositing, or stream them to FFmpeg to write an MP4 directly (Official export examples · [export](https://github.com/mattdesl/canvas-sketch/blob/master/docs/exporting-artwork.md)).
 - [p5.js](https://p5js.org/) - JavaScript library for drawing and animating sketches. Try a force or particle sketch from The Nature of Code, change one parameter, then export a short loop with saveGif() (Library reference and author textbook · [book](https://natureofcode.com/) · [export](https://p5js.org/reference/p5/saveGif/)).
 
