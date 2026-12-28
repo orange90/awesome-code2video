@@ -47,7 +47,7 @@ https://github.com/user-attachments/assets/fbe7169b-f013-4b4a-aae4-4482d721097c
 | 4 | claude-fable-5.2 | Anthropic | 1384 ± 18 |
 | 5 | gemini-4-argon | Google | 1290 ± 16 |
 
-AA and Compass last synced **2026-12-27 13:49:54 (Beijing time, UTC+8)**. [Full rankings and metric definitions](docs/leaderboards.md)
+AA and Compass last synced **2026-12-28 14:41:52 (Beijing time, UTC+8)**. [Full rankings and metric definitions](docs/leaderboards.md)
 
 **Code2Video-AA**
 
