@@ -806,6 +806,33 @@
       }
     },
     {
+      "id": "dojo-video-engine",
+      "name": "Dojo Video Engine / Agent",
+      "category": "frameworks",
+      "layer": "frameworks",
+      "year": 2026,
+      "summary_en": "Browser-native TypeScript/JSON Scene authoring, frame inspection and MP4 export, with a companion local timeline editor and bounded editing agent.",
+      "summary_zh": "浏览器原生 TypeScript/JSON Scene 编排、逐帧检查与 MP4 导出，配套本地时间线编辑器和有边界的剪辑 Agent。",
+      "links": {
+        "code": "https://github.com/PansaLegrand/dojo-video-engine",
+        "release": "https://github.com/PansaLegrand/dojo-video-engine/releases/tag/v1.2.3",
+        "example": "https://github.com/PansaLegrand/dojo-video-engine/blob/c8ba5556617fcdc19a95d5f4cbe455a24c393c6c/examples/terminal-editing/README.md",
+        "edit": "https://github.com/PansaLegrand/dojo-video-engine/blob/c8ba5556617fcdc19a95d5f4cbe455a24c393c6c/examples/terminal-editing/author.mjs",
+        "agent": "https://github.com/PansaLegrand/dojo-video-agent",
+        "finance_example": "https://github.com/PansaLegrand/dojo-video-agent/blob/2686e6bf255d1d9ca2067ba1689a4c21c83a8389/examples/amd-earnings/README.md",
+        "engine_manifest": "https://github.com/PansaLegrand/dojo-video-agent/blob/2686e6bf255d1d9ca2067ba1689a4c21c83a8389/config/engine-release.json"
+      },
+      "availability": "MIT source for both repositories. Engine v1.2.3 released Nov 9; the Dec 13 editor source vendors an unpublished 1.3.2-rc.1 engine candidate. Node 20.19+, compatible Chromium/WebCodecs; optional chat/voice services need provider keys and may charge.",
+      "profile": "docs/project-guide.zh-CN.md#dojo-video-engine--agent",
+      "scope_note": "The engine is not a complete editor or a model loop; the companion app supplies those. The terminal fixture has fixed synthetic-media checks, not a general quality grader. The earnings demo used scripted tool calls and an existing voice recording, not an autonomous live-model run.",
+      "selection": {
+        "evidence_en": "Tagged engine release, pinned authoring code, documented synthetic fixture checks and an author-published editable project; not run locally",
+        "evidence_zh": "固定引擎发行版、作者编排源码、合成样例校验文档及作者发布的可编辑工程；未本地实跑",
+        "use_note_en": "For a browser editor or repeatable code-based video edit, keep the saved Scene, apply revision-checked commands, and verify rendered frames and unaffected scene fields separately.",
+        "use_note_zh": "做浏览器视频编辑器或可复现的代码剪辑时，保留 Scene，用带版本检查的命令修改，再分别核对渲染帧与未修改的场景字段。"
+      }
+    },
+    {
       "id": "video-shotcraft",
       "name": "Video Shotcraft",
       "category": "templates",
@@ -994,6 +1021,82 @@
         "evidence_zh": "固定版本的分段渲染文档与作者发布片修订案例；未本地实跑",
         "use_note_en": "When only a few seconds of a previously rendered video need a fix, choose an explicit time range and compare the new full export with the original at the seam.",
         "use_note_zh": "已有完整成片且只需修几秒时，可指定时间范围重新捕获，并检查新完整成片与原片在拼接边界是否一致。"
+      }
+    },
+    {
+      "id": "reelsmith",
+      "name": "reelsmith",
+      "category": "agents",
+      "layer": "agents",
+      "year": 2026,
+      "summary_en": "A Remotion-based editing harness for coding agents with editable JSON timelines, relative cue anchors, undoable edits and rendered-frame delivery checks.",
+      "summary_zh": "面向编程 Agent 的 Remotion 剪辑 Harness，提供可编辑 JSON 时间线、相对时间锚点、可撤销编辑和渲染帧交付检查。",
+      "links": {
+        "code": "https://github.com/wangkant/reelsmith",
+        "docs": "https://github.com/wangkant/reelsmith/blob/92f2abbf0384a9df2094f50571b58da89bd62f04/docs/editor-spec.md",
+        "example": "https://github.com/wangkant/reelsmith/blob/92f2abbf0384a9df2094f50571b58da89bd62f04/examples/sea/project.json",
+        "timing": "https://github.com/wangkant/reelsmith/blob/92f2abbf0384a9df2094f50571b58da89bd62f04/examples/sea/voice/voice.json",
+        "license": "https://github.com/wangkant/reelsmith/blob/92f2abbf0384a9df2094f50571b58da89bd62f04/LICENSE"
+      },
+      "availability": "Apache-2.0 at the reviewed v0.2.3 source snapshot; earlier revisions used other licenses. Remotion has separate terms, and optional model/media services may charge.",
+      "profile": "docs/project-guide.zh-CN.md#reelsmith",
+      "scope_note": "Relative anchors resolve dependent timing; they do not guarantee a successful re-edit or partial render. The author example also references generated footage and narration.",
+      "selection": {
+        "evidence_en": "Pinned Dec 22 source snapshot (manifest v0.2.3), author timeline and narration timing files; not run locally",
+        "evidence_zh": "12 月 22 日固定源码（清单版本 v0.2.3）、作者时间线及旁白时间文件；未本地实跑",
+        "use_note_en": "If rerecording narration should move dependent graphics, anchor the clips to narration or other clips, then inspect the resulting timing and delivery checks.",
+        "use_note_zh": "重录旁白后若希望相关画面跟随时序变化，可将镜头锚定到旁白句或其他片段，再核查时间线和交付检查。"
+      }
+    },
+    {
+      "id": "roosteredit",
+      "name": "RoosterEdit",
+      "category": "agents",
+      "layer": "agents",
+      "year": 2026,
+      "summary_en": "A plan-first coding-agent editor that builds editable HyperFrames projects from existing footage and exports basic EDL/FCPXML cut lists for NLE handoff.",
+      "summary_zh": "面向编程 Agent 的计划先行剪辑工具，用现有素材构建可编辑 HyperFrames 工程，并导出基础 EDL/FCPXML 剪切列表供传统剪辑软件接续。",
+      "links": {
+        "code": "https://github.com/WesleyQDev/RoosterEdit",
+        "release": "https://github.com/WesleyQDev/RoosterEdit/releases/tag/v0.2.0",
+        "docs": "https://github.com/WesleyQDev/RoosterEdit/blob/fdebac6c3c81e52216cab34dc284cbda5e98e635/references/nle-handoff.md",
+        "example": "https://github.com/WesleyQDev/RoosterEdit/blob/fdebac6c3c81e52216cab34dc284cbda5e98e635/templates/plan.example.json",
+        "export": "https://github.com/WesleyQDev/RoosterEdit/blob/fdebac6c3c81e52216cab34dc284cbda5e98e635/scripts/rooster.mjs#L9565-L9646"
+      },
+      "availability": "MIT source; reviewed Nov 20 commit declares v0.3.0, later than the verified v0.2.0 GitHub release. Node.js 22+, FFmpeg and a browser; optional tools and external model services may cost.",
+      "profile": "docs/project-guide.zh-CN.md#roosteredit",
+      "scope_note": "The EDL and minimal FCPXML contain the source cuts, not overlays, music, captions or effects. The optional FilmCraft build is a separate assembly path; NLE import was not tested. The reviewed FCPXML writer rounds fractional fps denominators; verify fractional-rate timing and relink the original media when moving projects.",
+      "selection": {
+        "evidence_en": "Tagged release, pinned later plan template, handoff docs and export implementation; not run locally",
+        "evidence_zh": "固定版本发布记录、后续固定提交的计划模板、交接文档与导出源码；未本地实跑",
+        "use_note_en": "If an editor will finish an agent's rough cut by hand, review the cut plan first, then hand off the cuts and original footage with the plan for remaining visual/audio work.",
+        "use_note_zh": "如果剪辑师要接手 Agent 的粗剪，先审查剪切计划，再交付剪切列表、原素材和补做画面与声音所需的计划。"
+      }
+    },
+    {
+      "id": "launchclip",
+      "name": "LaunchClip",
+      "category": "agents",
+      "layer": "agents",
+      "year": 2026,
+      "summary_en": "A coding-agent video production harness with editable storyboards, Remotion and HyperFrames paths, local preview and scene-linked review notes.",
+      "summary_zh": "面向编程 Agent 的视频制作 Harness，具备可编辑分镜、Remotion 与 HyperFrames 路线、本地预览及场景级审阅反馈。",
+      "links": {
+        "code": "https://github.com/ClutchCut/launchclip",
+        "release": "https://github.com/ClutchCut/launchclip/releases/tag/v0.4.2",
+        "docs": "https://github.com/ClutchCut/launchclip/blob/48593a708862d5e343777f2866cc0d6a62f4fe6a/docs/guide/studio.md",
+        "example": "https://github.com/ClutchCut/launchclip/blob/48593a708862d5e343777f2866cc0d6a62f4fe6a/examples/hyperframes-local/README.md",
+        "notes": "https://github.com/ClutchCut/launchclip/blob/48593a708862d5e343777f2866cc0d6a62f4fe6a/docs/REVIEW_NOTES.md",
+        "demo": "https://github.com/ClutchCut/launchclip/blob/48593a708862d5e343777f2866cc0d6a62f4fe6a/examples/sso-app/demo/DEMO-PLAN.json"
+      },
+      "availability": "MIT source; v0.4.2 GitHub release on Dec 3; later reviewed Dec 24 source also declares v0.4.2. Node.js 22+, FFmpeg and browser; Remotion has separate license terms. Existing subscription-agent access or metered API paths are separate.",
+      "profile": "docs/project-guide.zh-CN.md#launchclip",
+      "scope_note": "The silent standalone HTML sample uses its own older HyperFrames lockfile. It is not proof of the complete storyboard, revision/splice or product-recording workflow.",
+      "selection": {
+        "evidence_en": "Tagged release, pinned later workflow and review-note contract, editable HTML example with author-reported render; not run locally",
+        "evidence_zh": "固定发行版、后续固定源码工作流及审阅反馈协议、作者报告渲染的可编辑 HTML 示例；未本地实跑",
+        "use_note_en": "For a developer product explainer, keep the storyboard and review notes together; review and approve a draft, then verify both the edited scene and the stitched output.",
+        "use_note_zh": "制作开发者产品解释片时，保留分镜和审阅反馈，审查草稿后再制作，并核对修改场景和拼接后的成片。"
       }
     },
     {

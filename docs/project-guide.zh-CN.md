@@ -126,6 +126,18 @@ Diffusion Studio Core 使用 TypeScript、Canvas 和 WebCodecs 在浏览器里�
 
 代码许可证是 MPL-2.0；当前 README 另外说明了渲染水印和付费去水印密钥。评估成本时，应把源码许可、输出要求和实际采用的渲染方案分别核对。浏览器功能支持及部署所需的跨源隔离设置，也要按官方文档确认。
 
+## Dojo Video Engine / Agent
+
+[引擎 v1.2.3 发布记录](https://github.com/PansaLegrand/dojo-video-engine/releases/tag/v1.2.3) · [独立终端示例](https://github.com/PansaLegrand/dojo-video-engine/blob/c8ba5556617fcdc19a95d5f4cbe455a24c393c6c/examples/terminal-editing/README.md) · [编排与修订源码](https://github.com/PansaLegrand/dojo-video-engine/blob/c8ba5556617fcdc19a95d5f4cbe455a24c393c6c/examples/terminal-editing/author.mjs) · [配套本地剪辑 Agent](https://github.com/PansaLegrand/dojo-video-agent) · [财报可编辑工程说明](https://github.com/PansaLegrand/dojo-video-agent/blob/2686e6bf255d1d9ca2067ba1689a4c21c83a8389/examples/amd-earnings/README.md) · [编辑器实际引擎版本](https://github.com/PansaLegrand/dojo-video-agent/blob/2686e6bf255d1d9ca2067ba1689a4c21c83a8389/config/engine-release.json)
+
+引擎把素材、图层、关键帧和时序表达为可保存的 TypeScript/JSON Scene，支持帧检查与兼容浏览器里的 MP4 导出；它不自带完整编辑器界面或模型循环。Dojo Video Agent 是配套的本地时间线编辑器，提供手工编辑、聊天工具与历史；托管版 DojoClip 的账号和在线服务不属于这套本地源码。
+
+作者终端样例固定使用已发布的 v1.2.3：两个合成片段分别从原素材 1 秒和 0.5 秒开始取 2 秒，拼成 30 fps、120 帧。标题覆盖前 60 帧。作者源码用 `expectedRevision: 0` 改标题，拒绝重复使用旧版本的写入，并断言其他规范化 Scene 字段不变。文档还描述逐帧解码检查与独立重开工程；这些校验只针对合成样本，不等同通用画质评价。终端渲染仍需 Chromium，不是纯 Node 渲染，也不代表提供官方 Codex 插件。
+
+另一作者案例是 AMD Q3 2026 的 63 秒财报解释片，六组可编辑图形、26 条已排时字幕和一条旁白。文档示范把 10 秒处的季度营收标题改掉再从同一工程导出；原片采用脚本化 Agent 工具调用和已有 ElevenLabs 录音，不是自主模型一次生成成功的证明。此处仅链接上游工程说明，不下载或复制媒体。
+
+引擎 v1.2.3 发布于 11 月 9 日；12 月 13 日所审编辑器源码实际随仓库携带尚未发布的 1.3.2-rc.1 引擎候选包，不能当作正式发行。两仓库为 MIT 源码；本地编辑和兼容浏览器导出无需模型密钥，聊天及可选语音服务可能收费。Node 20.19+，终端示例还需 FFmpeg 和 Playwright Chromium。以上为版本、文档及源码核对，未安装或本地实跑。
+
 ## OpenVideoHarness
 
 [项目仓库](https://github.com/ZLHad/OpenVideoHarness) · [v0.12.0 发布记录](https://github.com/ZLHad/OpenVideoHarness/releases/tag/v0.12.0) · [作者 Studio 演示](https://zlhad.top/OpenVideoHarness/docs/site/?lang=en#studio) · [固定版本的版本对比文档](https://github.com/ZLHad/OpenVideoHarness/blob/d606fec469c57acf3c058e2757bef1b91ff95102/docs/project-format.md)
@@ -161,6 +173,30 @@ Diffusion Studio Core 使用 TypeScript、Canvas 和 WebCodecs 在浏览器里�
 [v0.4.6 发布记录](https://github.com/FavioVazquez/showtime/releases/tag/v0.4.6) · [分段渲染文档](https://github.com/FavioVazquez/showtime/blob/v0.4.6/skills/showtime/references/render.md) · [作者 Black 发布片修订案例](https://github.com/FavioVazquez/showtime-examples/blob/e2c066a02bd30bb3f0ba70a6b0b324968a2ab277/examples/15-oss-release-black/README.md)
 
 例：一条完整视频导出后发现第 12–18 秒的字幕有误。按文档可指定这段时间，向附近关键帧扩展后重新捕获并拼回同一项目、帧率、时长和尺寸相匹配的上一版成片；v0.4.6 也支持在已有匹配尺寸的变体上拼接。编码参数或 FFmpeg 版本不同可能仍需整片重新编码，音频变化可能需要重新混音；没有兼容的完整成片时，只会得到一个片段，不是可交付的完整视频。作者 Black 案例通过检查时间戳修正了终端结果先于回车出现的问题，但使用的是完整导出，不能当作局部拼接实测。固定版本文档与作者案例已核对，未本地实跑。
+
+## reelsmith
+
+[固定提交的时间线与检查规范](https://github.com/wangkant/reelsmith/blob/92f2abbf0384a9df2094f50571b58da89bd62f04/docs/editor-spec.md) · [作者海水解释短片工程](https://github.com/wangkant/reelsmith/blob/92f2abbf0384a9df2094f50571b58da89bd62f04/examples/sea/project.json) · [旁白时间文件](https://github.com/wangkant/reelsmith/blob/92f2abbf0384a9df2094f50571b58da89bd62f04/examples/sea/voice/voice.json)
+
+例：重录一段解释旁白后，希望关联的数字卡片和镜头跟着时间变化。作者的海水短片中，数字卡片 `n1` 的起点写为 `line:4+5.5`；旁白文件第 4 句从 17.026 秒开始，按文档公式相当于 22.526 秒（帧取整前）。这一锚点表达与旁白的相对关系，而非写死绝对秒数。也可以锚定其他片段的终点；工具文档描述原子编辑、撤销、预览帧布局检查及交付门槛。重录后仍需复核时序、读字和完整成片；相对锚点不代表只重新渲染受影响片段，或自动解决所有重叠。
+
+2026-12-22 固定源码提交的包清单标为 v0.2.3，代码许可证为 Apache-2.0；这里不将源码版本当作已发布的独立发行包。旧版本曾使用其他许可，Remotion 也有自己的许可条件。该上游样例包含生成素材与旁白，并非完全由代码绘制；生成素材、声音及模型调用可能另行计费。仅核对文档和结构化时间线，未获取样片媒体、安装或本地渲染。
+
+## RoosterEdit
+
+[v0.2.0 发布记录](https://github.com/WesleyQDev/RoosterEdit/releases/tag/v0.2.0) · [后续固定提交剪辑计划模板](https://github.com/WesleyQDev/RoosterEdit/blob/fdebac6c3c81e52216cab34dc284cbda5e98e635/templates/plan.example.json) · [剪辑软件交接文档](https://github.com/WesleyQDev/RoosterEdit/blob/fdebac6c3c81e52216cab34dc284cbda5e98e635/references/nle-handoff.md) · [导出实现](https://github.com/WesleyQDev/RoosterEdit/blob/fdebac6c3c81e52216cab34dc284cbda5e98e635/scripts/rooster.mjs#L9565-L9646)
+
+例：剪辑师要接手一段采访的 Agent 粗剪。模板在 `edit/plan.json` 的结构中分别记录要删除的停顿（12.4–18.2 秒）、重录片段（41.0–46.5 秒）和原因，还记录图形与字幕等元素。先人工审查剪切计划，再生成工程或导出剪切列表。代码支持 CMX 3600 EDL 和基础 FCPXML 1.10；两者都只交接源素材剪切范围，后者把保留区间放在单一视频轨上，不包含叠层、配乐、字幕或复杂特效。应一起交付原素材和计划，导入时核对路径、帧率和切点，剩余元素需要另行制作。该固定提交的 FCPXML 使用原素材绝对路径，且时间分母取整：29.97 fps（30000/1001）下 1800 帧应为 60.060 秒，写成 1800/30s 则为 60.000 秒。搬迁后需要重新关联素材，分数帧率要单独核查时间偏差；这是源码计算，并非已实测的导入行为。模板是结构示例，不是已验证的采访成片或剪辑软件导入结果。
+
+可选 FilmCraft 组装路径可将元素另外渲染为带透明通道的片段，并保留基础音视频轨，但不同于上述剪切列表，且没有自动把人工改动全部写回原计划。这里的后续源码提交日期为 2026-11-20，包清单标为 v0.3.0（GitHub 已核实的独立发布为 v0.2.0）；该提交已移除 Remotion，采用 HyperFrames 和 FFmpeg。MIT 源码；Node.js 22+、FFmpeg、浏览器及可选工具另有运行条件，外部模型服务可能收费。只核对作者文档、模板和导出实现，未安装、运行或测试 NLE 导入。
+
+## LaunchClip
+
+[v0.4.2 发布记录](https://github.com/ClutchCut/launchclip/releases/tag/v0.4.2) · [固定源码的 Studio 审阅流程](https://github.com/ClutchCut/launchclip/blob/48593a708862d5e343777f2866cc0d6a62f4fe6a/docs/guide/studio.md) · [反馈文件约定](https://github.com/ClutchCut/launchclip/blob/48593a708862d5e343777f2866cc0d6a62f4fe6a/docs/REVIEW_NOTES.md) · [独立 HTML 示例](https://github.com/ClutchCut/launchclip/blob/48593a708862d5e343777f2866cc0d6a62f4fe6a/examples/hyperframes-local/README.md) · [模拟产品录屏计划](https://github.com/ClutchCut/launchclip/blob/48593a708862d5e343777f2866cc0d6a62f4fe6a/examples/sso-app/demo/DEMO-PLAN.json)
+
+例：先做一条产品介绍视频，把分镜保存在 `storyboard.json`。审阅时针对图表所在的 s3 场景，在 11.2–16.2 秒留下备注；作者协议将场景 ID、时间区间、草稿路径、处理状态与回复存入 `REVIEW-NOTES.json`。工作流文档描述 Agent 读取反馈、改分镜、按场景重渲染并拼回草稿。交付前应核对修改的时间区间、未修改场景与完整输出，不能仅凭备注状态确认局部渲染正确。另有基于浏览器操作的产品录屏路线；作者模拟订单应用的计划包含标记发货及筛选订单两个流程，使用本地模拟数据。
+
+独立 HTML/GSAP 示例源码中，三张卡片分别在 0.3、2.3、4.3 秒开始出现，进度条持续 8 秒；作者报告在 Mac 上得到一段 1280×720、30 fps、240 帧的无声成片。该示例单独固定了较早的 HyperFrames 0.7.111，不等于后续完整工作流的渲染验证。v0.4.2 发布于 12 月 3 日，本次具体工作流依据 12 月 24 日的后续源码（包清单仍为 v0.4.2，HyperFrames 0.8.231、Remotion 4.0.543）。MIT 源码；Node.js 22+、FFmpeg 与浏览器，Remotion 许可另计；现有 Agent 订阅路线与按量 API 路线成本不同。仅核对作者文档和源码，未本地安装、调用服务、录屏或渲染。
 
 ## Product Demo Director
 
