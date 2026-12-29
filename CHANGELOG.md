@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-29
+
+- Added cutscene, distinguishing per-frame provenance records and sampled readback from exhaustive pixel-level verification.
+
 ## 2026-12-28
 
 - Added Dojo Video Engine / Agent, distinguishing the published engine, bundled editor candidate and author-supplied editable examples.

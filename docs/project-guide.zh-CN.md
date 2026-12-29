@@ -14,6 +14,7 @@
 | 用 HTML 做短片并检查字幕版式 | givemotion | 可编辑的 HTML 工程、字体与素材；先用作者演示了解效果 |
 | 修改 Agent 生成的网页镜头并保留源镜头 | OpenFilm | 可编辑的 film.html 时间线、网页镜头和命令行缩略图总览 |
 | 已有素材自动剪辑 | Editly | 视频、图片、音频与剪辑配置 |
+| 已有素材的可追溯 Agent 剪辑 | cutscene | 原片、EDL、逐帧来源记录与成片检查 |
 | 浏览器里的时间轴编辑器 | Diffusion Studio Core | 时间轴、交互界面、浏览器媒体能力与部署设置 |
 | 用编程 Agent 剪辑已有录屏并添加字幕 | OrkasVideoStudio | 本地素材、剪辑说明、Node.js 与 FFmpeg |
 | 带配音的数学或算法解释 | Manim Video Agent、Show Lab Code2Video | 内容、知识核验、布局检查、模型与声音服务配置 |
@@ -189,6 +190,16 @@ Diffusion Studio Core 使用 TypeScript、Canvas 和 WebCodecs 在浏览器里�
 例：剪辑师要接手一段采访的 Agent 粗剪。模板在 `edit/plan.json` 的结构中分别记录要删除的停顿（12.4–18.2 秒）、重录片段（41.0–46.5 秒）和原因，还记录图形与字幕等元素。先人工审查剪切计划，再生成工程或导出剪切列表。代码支持 CMX 3600 EDL 和基础 FCPXML 1.10；两者都只交接源素材剪切范围，后者把保留区间放在单一视频轨上，不包含叠层、配乐、字幕或复杂特效。应一起交付原素材和计划，导入时核对路径、帧率和切点，剩余元素需要另行制作。该固定提交的 FCPXML 使用原素材绝对路径，且时间分母取整：29.97 fps（30000/1001）下 1800 帧应为 60.060 秒，写成 1800/30s 则为 60.000 秒。搬迁后需要重新关联素材，分数帧率要单独核查时间偏差；这是源码计算，并非已实测的导入行为。模板是结构示例，不是已验证的采访成片或剪辑软件导入结果。
 
 可选 FilmCraft 组装路径可将元素另外渲染为带透明通道的片段，并保留基础音视频轨，但不同于上述剪切列表，且没有自动把人工改动全部写回原计划。这里的后续源码提交日期为 2026-11-20，包清单标为 v0.3.0（GitHub 已核实的独立发布为 v0.2.0）；该提交已移除 Remotion，采用 HyperFrames 和 FFmpeg。MIT 源码；Node.js 22+、FFmpeg、浏览器及可选工具另有运行条件，外部模型服务可能收费。只核对作者文档、模板和导出实现，未安装、运行或测试 NLE 导入。
+
+## cutscene
+
+[原始仓库与作者演示](https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/README.md) · [可编辑样例](https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/examples/demo/lineup_reel.json) · [来源记录源码](https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/src/cutscene/core/provenance.py) · [交付检查](https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/docs/checks.md) · [作者测量](https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/docs/measurements.md)
+
+与生成新画面的工具不同，cutscene 让编程 Agent 把已有素材的剪切、变速、裁切和字幕写进 `edl/1` JSON，由 FFmpeg 渲染。相比只交付剪切列表，`provenance.csv` 还对每种输出规格的每一帧写入来源 ID、源帧号和变换 ID；转场可记录两个来源，片尾卡等非原片画面也有相应类型。交付时可以保留源素材、剪辑 JSON、校验报告和渲染记录，方便核对异常来自素材、计划还是渲染。
+
+作者的 Lineup reel 示例包含五段视频、一张照片和片尾卡；其中一个 59.94 fps 镜头以 0.5 倍速度播放，输出时间线为 30 fps。作者记录的样例为 288×512、245 帧，18 项硬检查全部通过；另一组真实素材的来源核对报告显示，10 个抽样帧的标记源帧均比相邻候选帧更接近输出，PSNR 至少高 1 dB。这个结果不是对所有输出帧的像素级保证，检查也不评价审美或环境噪声；没有渲染记录的外部成片会跳过相关检查。
+
+12 月 3 日固定提交的清单为 0.1.0.dev0（预 Alpha），不是已确认的正式发行版。MIT 代码，Python 3.10+、FFmpeg 6+、macOS/Linux；原始示例素材采用单独许可，Agent 的模型费用另计。可导出 OTIO、FCP 7 XML 等，但导出流程会报告近似或舍弃的元素，不应当作无损工程往返。仅阅读作者源码与上游报告，未本地渲染或导入剪辑软件。
 
 ## LaunchClip
 

@@ -1074,6 +1074,33 @@
       }
     },
     {
+      "id": "cutscene",
+      "name": "cutscene",
+      "category": "agents",
+      "layer": "agents",
+      "year": 2026,
+      "summary_en": "A non-generative MCP/CLI editor for existing footage: agents author JSON edits, FFmpeg renders them, and frame-level receipts and delivery checks accompany the result.",
+      "summary_zh": "面向编程 Agent 的非生成式 MCP/CLI 剪辑器：用 JSON 编写剪辑计划，由 FFmpeg 渲染已有素材，并输出逐帧来源记录及成片校验。",
+      "links": {
+        "code": "https://github.com/BryceOB13/cutscene",
+        "docs": "https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/README.md",
+        "example": "https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/examples/demo/lineup_reel.json",
+        "quickstart": "https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/docs/quickstart.md",
+        "provenance": "https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/src/cutscene/core/provenance.py",
+        "checks": "https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/docs/checks.md",
+        "measurements": "https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/docs/measurements.md"
+      },
+      "availability": "MIT code; Dec 3 source declares 0.1.0.dev0 (pre-alpha), not a verified release. Python 3.10+, FFmpeg 6+, macOS/Linux; optional local ASR and export dependencies; agent/model fees separate. Sample media has separate terms.",
+      "profile": "docs/project-guide.zh-CN.md#cutscene",
+      "scope_note": "Adjacent real-footage editing, not generative scene synthesis. A row per output frame per rendition includes source/transform references; pixel correspondence is sampled, not an exhaustive per-frame visual guarantee. External files without receipts skip dependent checks. Editor export may approximate/drop features; no NLE import or local rendering tested.",
+      "selection": {
+        "evidence_en": "Pinned source manifest, editable example and author-reported render/readback and sample comparison; not run locally",
+        "evidence_zh": "固定源码与包清单、可编辑样例、作者报告的渲染回读及抽样对照；未本地实跑",
+        "use_note_en": "For an agent's real-footage edit that must be audited, keep the EDL, originals and per-frame receipt, inspect the sampled checks, and review export omissions before handoff.",
+        "use_note_zh": "已有素材由 Agent 剪辑且要求可追溯时，保留 EDL、原素材和逐帧记录，核查抽样结果，并在交接前查看导出损失。"
+      }
+    },
+    {
       "id": "launchclip",
       "name": "LaunchClip",
       "category": "agents",
