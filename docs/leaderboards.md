@@ -1,6 +1,6 @@
 # 代码视频模型能力榜单 · Code-to-video leaderboards
 
-AA 和 Compass 最近同步于 **2026-12-29 15:12:21（北京时间，UTC+8）**。每天北京时间 08:17 计划核对这两份官方榜单。[最近同步记录](https://github.com/orange90/awesome-code2video/actions/workflows/update-leaderboards.yml) · [评测方法、历史费用与 token 快照](benchmarks.zh-CN.md)
+AA 和 Compass 最近同步于 **2026-12-30 14:34:11（北京时间，UTC+8）**。每天北京时间 08:17 计划核对这两份官方榜单。[最近同步记录](https://github.com/orange90/awesome-code2video/actions/workflows/update-leaderboards.yml) · [评测方法、历史费用与 token 快照](benchmarks.zh-CN.md)
 
 ## Rapidata LLM to Animation
 
@@ -26,34 +26,34 @@ This dated snapshot measures viewing preference. Scores cannot be compared acros
 
 | 排名 | 模型与推理设置 | 提供方 | Elo ↑ |
 |---:|---|---|---:|
-| 1 | Claude Opus 5.5 (Max, Default Fallback) | Anthropic | 1536 ± 26 |
-| 2 | Claude Sonnet 5.5 (Max, Default Fallback) | Anthropic | 1443 ± 24 |
-| 3 | GPT-6 Astra (Max) | OpenAI | 1427 ± 24 |
-| 4 | GPT-6.1 Sol (Max) | OpenAI | 1369 ± 23 |
-| 5 | Claude Fable 5.1 (Max, Default Fallback) | Anthropic | 1325 ± 22 |
-| 6 | Gemini 4 Argon (High) | Google | 1259 ± 22 |
-| 7 | Claude Haiku 5.5 (Max) | Anthropic | 1192 ± 21 |
-| 8 | Grok 4.7 (Xhigh) | SpaceXAI | 1127 ± 20 |
+| 1 | Claude Opus 5.5 (Max, Default Fallback) | Anthropic | 1533 ± 25 |
+| 2 | Claude Sonnet 5.5 (Max, Default Fallback) | Anthropic | 1440 ± 23 |
+| 3 | GPT-6 Astra (Max) | OpenAI | 1423 ± 23 |
+| 4 | GPT-6.1 Sol (Max) | OpenAI | 1365 ± 23 |
+| 5 | Claude Fable 5.1 (Max, Default Fallback) | Anthropic | 1324 ± 21 |
+| 6 | Gemini 4 Argon (High) | Google | 1258 ± 21 |
+| 7 | Claude Haiku 5.5 (Max) | Anthropic | 1189 ± 20 |
+| 8 | Grok 4.7 (Xhigh) | SpaceXAI | 1125 ± 19 |
 | 9 | DeepSeek V4.1 Flash (Max) | DeepSeek | 1053 ± 20 |
 | 10 | MiMo-V2.6-Flash | Xiaomi | 1052 ± 20 |
 | 11 | MiMo-V2.6-Pro | Xiaomi | 1052 ± 20 |
 | 12 | Kimi K3 (Max) | Kimi | 1041 ± 20 |
-| 13 | GLM-5.3 (Max) | Z.ai | 1034 ± 20 |
-| 14 | GPT-6 Luna (Max) | OpenAI | 1030 ± 20 |
+| 13 | GPT-6 Luna (Max) | OpenAI | 1032 ± 18 |
+| 14 | GLM-5.3 (Max) | Z.ai | 1031 ± 18 |
 | 15 | Qwen3.8 Max (0902) | Alibaba | 1021 ± 20 |
 | 16 | Inkling 2 Small | Thinking Machines | 1020 ± 15 |
-| 17 | Muse Spark 1.3 (Max) | Meta | 1019 ± 20 |
-| 18 | Step 5 | StepFun | 1017 ± 20 |
+| 17 | Step 5 | StepFun | 1017 ± 20 |
+| 18 | Muse Spark 1.3 (Max) | Meta | 1014 ± 18 |
 | 19 | GPT-5.5 (Xhigh) | OpenAI | 1000 ± 0 |
-| 20 | Muse Wonder (Max) | Meta | 997 ± 20 |
-| 21 | GLM-5.3-Flash (Max) | Z.ai | 975 ± 20 |
+| 20 | Muse Wonder (Max) | Meta | 997 ± 19 |
+| 21 | GLM-5.3-Flash (Max) | Z.ai | 980 ± 18 |
 | 22 | Qwen3.8 27B (Xhigh) | Alibaba | 949 ± 20 |
 | 23 | Mistral Large 4 Preview | Mistral | 931 ± 20 |
 | 24 | Gemini 3.8 Flash (High) | Google | 899 ± 20 |
 | 25 | Inkling 2 Mini | Thinking Machines | 870 ± 16 |
-| 26 | Step 5 Preview | StepFun | 821 ± 21 |
+| 26 | Step 5 Preview | StepFun | 822 ± 20 |
 | 27 | MiniMax-M3 | MiniMax | 724 ± 23 |
-| 28 | Beam 1.0 | Reflection | 675 ± 25 |
+| 28 | Beam 1.0 | Reflection | 681 ± 23 |
 | 29 | Inkling (Xhigh) | Thinking Machines | 467 ± 28 |
 | 30 | Nemotron 3 Ultra 550B A55B (Reasoning) | NVIDIA | 304 ± 33 |
 

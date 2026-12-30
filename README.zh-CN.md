@@ -47,17 +47,17 @@ https://github.com/user-attachments/assets/4df70c98-5d8f-4b8c-bc47-714628d19e83
 | 4 | claude-fable-5.2 | Anthropic | 1384 ± 18 |
 | 5 | gemini-4-argon | Google | 1290 ± 16 |
 
-AA 和 Compass 最近同步于 **2026-12-29 15:12:21（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
+AA 和 Compass 最近同步于 **2026-12-30 14:34:11（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
 
 **Code2Video-AA**
 
 | 排名 | 模型与推理设置 | 提供方 | Elo ↑ |
 |---:|---|---|---:|
-| 1 | Claude Opus 5.5 (Max, Default Fallback) | Anthropic | 1536 ± 26 |
-| 2 | Claude Sonnet 5.5 (Max, Default Fallback) | Anthropic | 1443 ± 24 |
-| 3 | GPT-6 Astra (Max) | OpenAI | 1427 ± 24 |
-| 4 | GPT-6.1 Sol (Max) | OpenAI | 1369 ± 23 |
-| 5 | Claude Fable 5.1 (Max, Default Fallback) | Anthropic | 1325 ± 22 |
+| 1 | Claude Opus 5.5 (Max, Default Fallback) | Anthropic | 1533 ± 25 |
+| 2 | Claude Sonnet 5.5 (Max, Default Fallback) | Anthropic | 1440 ± 23 |
+| 3 | GPT-6 Astra (Max) | OpenAI | 1423 ± 23 |
+| 4 | GPT-6.1 Sol (Max) | OpenAI | 1365 ± 23 |
+| 5 | Claude Fable 5.1 (Max, Default Fallback) | Anthropic | 1324 ± 21 |
 
 **Code2Video-Compass · Overall**
 
