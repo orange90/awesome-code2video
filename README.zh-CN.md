@@ -47,7 +47,7 @@ https://github.com/user-attachments/assets/4df70c98-5d8f-4b8c-bc47-714628d19e83
 | 4 | claude-fable-5.2 | Anthropic | 1384 ± 18 |
 | 5 | gemini-4-argon | Google | 1290 ± 16 |
 
-AA 和 Compass 最近同步于 **2026-12-28 14:41:52（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
+AA 和 Compass 最近同步于 **2026-12-29 15:12:21（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
 
 **Code2Video-AA**
 
@@ -93,7 +93,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 
 <!-- CATALOG:START -->
 
-主清单收录 60 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
+主清单收录 61 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
 
 本目录按项目的主要用途分为六层，每项只收录一次。例如 [HyperFrames](#创作框架层) 用于编排场景，也提供 [Studio 智能体](https://hyperframes.studio/) 和[可复用组件](https://hyperframes.heygen.com/catalog)。
 
@@ -194,6 +194,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 - [HeyGen Code2Video Benchmark](https://www.heygen.com/research/introducing-code2video-benchmark) - 在 HyperFrames 上执行创意 brief，使用五个维度评价动效设计。给 HyperFrames 短片设计评审表时，可以借用原始创意任务和五个评分维度。（2026 · 作者评测报告）
 - [Code2Video-AA](https://artificialanalysis.ai/articles/code2video-aa) - Artificial Analysis 对创意 brief 评测的独立实施，报告 token 和调用成本。适合看品牌短片，引用时保留推理设置和价格快照日期。（2026 · 官方榜单与评测方法 · [榜单](https://artificialanalysis.ai/evaluations/code2video-aa)）
 - [AVCodeEdit](https://arxiv.org/abs/2611.41298) - 检查音视频编辑正确性，以及未要求修改内容的保留情况。验收局部改稿时，可用它分别检查指定内容是否改对，以及相邻镜头和声音是否保留。（2026 · 论文与项目页 · [项目页](https://avcodeedit.github.io/)）
+- [FrontierVideo](https://www.alphaxiv.org/abs/2611.frontier-video) - 面向编程 Agent 的专业视频制作评测，要求交付成片与可编辑工程；区分重建任务的程序级检查与脚本遵循度评判。想验收 Agent 是否交付成片与可编辑源码，可先用开发集逐项检查对象、布局、时序与运动。帧级诊断与奖励分开；脚本评分只衡量要求遵循度，不能代表整体画质。公开开发集不等于留出测试集。（2026 · 技术报告、作者仓库固定提交与发布范围文档；仅上游示例 · [源码](https://github.com/FrontierVideo/FrontierVideo) · [项目页](https://frontiervideo.github.io/) · [文档](https://github.com/FrontierVideo/FrontierVideo/blob/d31963c9906e4f11600f31892bec8b6691c3a033/docs/RELEASE_SCOPE.md)）
 - [DATAREEL](https://arxiv.org/abs/2604.25220) - 由数据表、表达意图、时长与风格参考生成可执行数据动画及同步字幕的评测。适合评估动态图表叙事，留意数值与字幕同步。（2026 · 论文与公开评测 · [源码](https://github.com/vis-nlp/DataReel) · [项目页](https://data-reel.github.io/) · [Data Director](https://arxiv.org/abs/2408.03876) · [详解](docs/project-guide.zh-CN.md#datareel)）
 - [Animation2Code](https://arxiv.org/abs/2606.28593) - 从参考视频重建可执行网页动画，分开评估外观与时间动态是否一致。适合看参考动画还原，比较模型时对齐输入帧率。（2026 · 论文与作者案例 · [源码](https://github.com/anya-ji/animation2code) · [项目页](https://anya-ji.github.io/animation2code-website/)）
 - [VibeVideoBench](https://arxiv.org/abs/2610.35864) - 在不提供生图、生视频模型的环境中，评估 Agent 按要求交付完整音视频的能力。比较对象含模型与 Agent 工具环境，API 费用不含渲染和人工审片。（2026 · 论文与费用表）

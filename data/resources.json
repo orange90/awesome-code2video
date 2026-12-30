@@ -692,6 +692,30 @@
       }
     },
     {
+      "id": "frontiervideo",
+      "name": "FrontierVideo",
+      "category": "benchmarks",
+      "layer": "evaluation",
+      "year": 2026,
+      "summary_en": "Professional video-production benchmark for coding agents delivering a rendered film and editable source; separates program-level reconstruction checks from script-adherence judging.",
+      "summary_zh": "面向编程 Agent 的专业视频制作评测，要求交付成片与可编辑工程；区分重建任务的程序级检查与脚本遵循度评判。",
+      "links": {
+        "paper": "https://www.alphaxiv.org/abs/2611.frontier-video",
+        "code": "https://github.com/FrontierVideo/FrontierVideo",
+        "project": "https://frontiervideo.github.io/",
+        "docs": "https://github.com/FrontierVideo/FrontierVideo/blob/d31963c9906e4f11600f31892bec8b6691c3a033/docs/RELEASE_SCOPE.md"
+      },
+      "first_publication": "2026-11-27",
+      "availability": "Team-written code Apache-2.0; 20 public development tasks with verifiers (16 reconstruction tasks include reference solutions); other study tasks held out. Some third-party media are restricted to noncommercial research/benchmarking; creation scoring requires an external judge.",
+      "version_note": "Reviewed repository commit d31963c (2026-12-28): 100 study tasks across five forms, only 20 released for development; model and harness are a pair. No local evaluation run.",
+      "selection": {
+        "evidence_en": "Technical report, pinned author repository and release-scope documentation; upstream examples only",
+        "evidence_zh": "技术报告、作者仓库固定提交与发布范围文档；仅上游示例",
+        "use_note_en": "Use the development tasks to inspect whether an agent delivers source and film, then check the required objects, layout, timing and motion. Frame diagnostics are separate from reward; script scoring measures brief adherence, not overall visual quality. Do not treat public tasks as held-out tests.",
+        "use_note_zh": "想验收 Agent 是否交付成片与可编辑源码，可先用开发集逐项检查对象、布局、时序与运动。帧级诊断与奖励分开；脚本评分只衡量要求遵循度，不能代表整体画质。公开开发集不等于留出测试集。"
+      }
+    },
+    {
       "id": "seedance-2",
       "name": "Seedance 2.0",
       "category": "comparisons",

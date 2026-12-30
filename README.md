@@ -47,7 +47,7 @@ https://github.com/user-attachments/assets/fbe7169b-f013-4b4a-aae4-4482d721097c
 | 4 | claude-fable-5.2 | Anthropic | 1384 ± 18 |
 | 5 | gemini-4-argon | Google | 1290 ± 16 |
 
-AA and Compass last synced **2026-12-28 14:41:52 (Beijing time, UTC+8)**. [Full rankings and metric definitions](docs/leaderboards.md)
+AA and Compass last synced **2026-12-29 15:12:21 (Beijing time, UTC+8)**. [Full rankings and metric definitions](docs/leaderboards.md)
 
 **Code2Video-AA**
 
@@ -91,7 +91,7 @@ The core production loop is: brief → storyboard → program → render → vis
 
 <!-- CATALOG:START -->
 
-The main list covers 60 tools and research projects. Catalog review dated 2026-12-05. [Later additions](CHANGELOG.md).
+The main list covers 61 tools and research projects. Catalog review dated 2026-12-05. [Later additions](CHANGELOG.md).
 
 Each project appears once, grouped by its primary role across six layers. For example, [HyperFrames](#authoring-frameworks) supports scene authoring and also offers a [Studio agent](https://hyperframes.studio/) and [reusable components](https://hyperframes.heygen.com/catalog).
 
@@ -192,6 +192,7 @@ Benchmarks check delivery, fidelity to the brief and visual quality. Results gui
 - [HeyGen Code2Video Benchmark](https://www.heygen.com/research/introducing-code2video-benchmark) - Creative briefs rendered with HyperFrames; five-axis motion-design evaluation. Use the creative briefs and judging axes to design a motion-design review for a HyperFrames project (2026 · Author evaluation report).
 - [Code2Video-AA](https://artificialanalysis.ai/articles/code2video-aa) - Artificial Analysis implementation of the creative-brief evaluation with token and cost reporting. Use for short brand briefs. Keep the model setting and cost snapshot date (2026 · Published leaderboard and methodology · [leaderboard](https://artificialanalysis.ai/evaluations/code2video-aa)).
 - [AVCodeEdit](https://arxiv.org/abs/2611.41298) - Audio-video editing benchmark covering requested edits and preservation of untouched content. Use it for revision tests where the requested change must land and the surrounding audio and shots must stay intact (2026 · Paper and project page · [project](https://avcodeedit.github.io/)).
+- [FrontierVideo](https://www.alphaxiv.org/abs/2611.frontier-video) - Professional video-production benchmark for coding agents delivering a rendered film and editable source; separates program-level reconstruction checks from script-adherence judging. Use the development tasks to inspect whether an agent delivers source and film, then check the required objects, layout, timing and motion. Frame diagnostics are separate from reward; script scoring measures brief adherence, not overall visual quality. Do not treat public tasks as held-out tests (2026 · Technical report, pinned author repository and release-scope documentation; upstream examples only · [code](https://github.com/FrontierVideo/FrontierVideo) · [project](https://frontiervideo.github.io/) · [docs](https://github.com/FrontierVideo/FrontierVideo/blob/d31963c9906e4f11600f31892bec8b6691c3a033/docs/RELEASE_SCOPE.md)).
 - [DATAREEL](https://arxiv.org/abs/2604.25220) - Data table, intent, duration and style reference to executable animated data stories with synchronized subtitles. Use this to evaluate chart stories. Check data accuracy and subtitle timing (2026 · Paper and released benchmark · [code](https://github.com/vis-nlp/DataReel) · [project](https://data-reel.github.io/) · [Data Director](https://arxiv.org/abs/2408.03876) · [Guide (中文)](docs/project-guide.zh-CN.md#datareel)).
 - [Animation2Code](https://arxiv.org/abs/2606.28593) - Reconstructs executable web animations from reference video; separates visual appearance from temporal fidelity. Compare reference reconstruction at the same input frame rate (2026 · Paper and author examples · [code](https://github.com/anya-ji/animation2code) · [project](https://anya-ji.github.io/animation2code-website/)).
 - [VibeVideoBench](https://arxiv.org/abs/2610.35864) - End-to-end agent video-delivery benchmark with audio requirements and no image/video generation models available. Compare model plus agent harness. API costs omit rendering and human review (2026 · Paper and cost tables).

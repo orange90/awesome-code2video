@@ -289,6 +289,9 @@ DATAREEL 研究从数据表、表达意图、目标时长和风格参考出发�
 | 参考动画的运动是否还原 | [Animation2Code](https://arxiv.org/abs/2606.28593) | 分开检查外观和时间动态 |
 | 在限制时间内能否交付含声音成片 | [VibeVideoBench](https://arxiv.org/abs/2610.35864) | 任务要求、音视频质量和交付可靠性 |
 | 修改是否正确，其他内容是否保留 | AVCodeEdit | 局部与全局编辑、音画对应及保留情况 |
+| 专业交付是否同时具备成片与可编辑工程 | [FrontierVideo](https://github.com/FrontierVideo/FrontierVideo) | 参考重建的对象级检查与创作任务的脚本遵循度 |
+
+FrontierVideo 的研究共 100 道任务，五类各 20 道；截至 2026 年 12 月 28 日的[固定版本](https://github.com/FrontierVideo/FrontierVideo/tree/d31963c9906e4f11600f31892bec8b6691c3a033)，公开开发集只有 20 道（含验证器，16 道参考重建任务还给出参考工程），其余留出。比如 Motion Fusion 可按对象检查位置、时序和运动，再额外查看帧级诊断；Script Realization 则由视频模型按 brief 评分，需要外部评判服务。公开答案不可当作独立测试，榜单比较的是模型与 Harness 的组合。第三方素材有独立授权限制。这里仅审阅作者文档，没有运行评测或搬运媒体。
 
 这些任务的输入、工具环境和判分方式各不相同，应沿各自的任务定义阅读结果。[完整评测目录](../README.zh-CN.md#测评与反馈层)
 

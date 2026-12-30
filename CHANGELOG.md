@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-30
+
+- Added FrontierVideo as an evaluation resource, distinguishing the 100-task study, 20-task public development set and separate evidence types without importing scores or media.
+
 ## 2026-12-29
 
 - Added cutscene, distinguishing per-frame provenance records and sampled readback from exhaustive pixel-level verification.
