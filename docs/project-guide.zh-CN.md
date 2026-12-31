@@ -275,7 +275,7 @@ DATAREEL 研究从数据表、表达意图、目标时长和风格参考出发�
 
 ## nanolize / nano-code2video
 
-[nano-code2video 技能](https://github.com/NVlabs/nanolize/tree/main/nano-skill/nano-code2video)面向已经用编程 Agent 写程序化视频的人。它用共享函数、镜头表和统一渲染入口减少重复，覆盖 Three.js、GLSL、Blender 等。可以先拿同一份 brief 对照有无技能的两次结果。
+[nano-code2video 技能](https://github.com/NVlabs/nanolize/tree/main/nano-code2video/skill)面向已经用编程 Agent 写程序化视频的人。它用共享函数、镜头表和统一渲染入口减少重复，覆盖 Three.js、GLSL、Blender 等。可以先拿同一份 brief 对照有无技能的两次结果。
 
 [作者演示](https://nanolize.github.io/nanolize-code2video-page/)与[示例源码](https://github.com/nanolize/code2video-nano)涵盖 21 个项目、23 组对照。按演示页逐组百分比取算术平均，17 组 GPT-6.3 Astra（xhigh）对照中，代码 token 平均少约 43%，会话 token 少约 77%，费用少约 58%。部分费用是估算；代码 token 是衡量源码体积的口径，有别于会话 token。作者披露有开发集样例，不能据此断言成片等质或每次都省一半。未独立复现，未纳入榜单。
 
@@ -290,8 +290,11 @@ DATAREEL 研究从数据表、表达意图、目标时长和风格参考出发�
 | 在限制时间内能否交付含声音成片 | [VibeVideoBench](https://arxiv.org/abs/2610.35864) | 任务要求、音视频质量和交付可靠性 |
 | 修改是否正确，其他内容是否保留 | AVCodeEdit | 局部与全局编辑、音画对应及保留情况 |
 | 专业交付是否同时具备成片与可编辑工程 | [FrontierVideo](https://github.com/FrontierVideo/FrontierVideo) | 参考重建的对象级检查与创作任务的脚本遵循度 |
+| 从视频重建源码后能否按要求局部编辑 | [ReelCodeBench](https://mrakas.github.io/reelcode/) | 编辑完成度、未指定内容的保留率、视觉质量 |
 
 FrontierVideo 的研究共 100 道任务，五类各 20 道；截至 2026 年 12 月 28 日的[固定版本](https://github.com/FrontierVideo/FrontierVideo/tree/d31963c9906e4f11600f31892bec8b6691c3a033)，公开开发集只有 20 道（含验证器，16 道参考重建任务还给出参考工程），其余留出。比如 Motion Fusion 可按对象检查位置、时序和运动，再额外查看帧级诊断；Script Realization 则由视频模型按 brief 评分，需要外部评判服务。公开答案不可当作独立测试，榜单比较的是模型与 Harness 的组合。第三方素材有独立授权限制。这里仅审阅作者文档，没有运行评测或搬运媒体。
+
+ReelCodeBench 的 [论文](https://arxiv.org/abs/2611.36565) 和 [数据卡](https://huggingface.co/datasets/marcuskwan/ReelCodeBench) 给出 420 段参考视频及各自的编辑任务，共 844 个改动要求。例如可指定某个时间区间停住运动中的对象，同时保持此前运动与其他画面元素；评估分开看这些改动和应保留项。模型先从像素重建新的 HTML 程序，再编辑自己的程序，重建错误可能延续到后续编辑。两种视觉语言模型对渲染画面评分，不能当成逐像素的无损验证。截至 [2026 年 12 月 3 日固定提交](https://github.com/Mrakas/reelcode/tree/610c11023f31e56b7ab64cc40cfb26cff1378b28)，数据与重建的 SSIM、DINOv2、CLIP 抽样指标脚本已公开，完整渲染器、求解器与判分脚本仍待发布；数据按片段授权，未核实统一代码许可证。这里只审阅资料，不复现成绩或下载素材。
 
 这些任务的输入、工具环境和判分方式各不相同，应沿各自的任务定义阅读结果。[完整评测目录](../README.zh-CN.md#测评与反馈层)
 

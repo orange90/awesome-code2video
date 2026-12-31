@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-31
+
+- Added ReelCodeBench as a two-stage reconstruction and self-editing evaluation resource, distinguishing the available objective reconstruction metrics from the unreleased full evaluation pipeline.
+- Corrected the nanolize skill link to the current repository path.
+
 ## 2026-12-30
 
 - Added FrontierVideo as an evaluation resource, distinguishing the 100-task study, 20-task public development set and separate evidence types without importing scores or media.

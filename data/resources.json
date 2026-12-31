@@ -224,7 +224,7 @@
       "summary_en": "A coding-agent skill from NVIDIA Research for writing compact procedural video source, using shared helpers, declarative shot tables, and a single render path.",
       "summary_zh": "NVIDIA Research 的编程 Agent 技能，通过复用函数、用表格描述镜头和统一渲染入口来精简程序化视频源码。",
       "links": {
-        "code": "https://github.com/NVlabs/nanolize/tree/main/nano-skill/nano-code2video",
+        "code": "https://github.com/NVlabs/nanolize/tree/main/nano-code2video/skill",
         "project": "https://github.com/NVlabs/nanolize",
         "demo": "https://nanolize.github.io/nanolize-code2video-page/",
         "examples": "https://github.com/nanolize/code2video-nano"
@@ -713,6 +713,31 @@
         "evidence_zh": "技术报告、作者仓库固定提交与发布范围文档；仅上游示例",
         "use_note_en": "Use the development tasks to inspect whether an agent delivers source and film, then check the required objects, layout, timing and motion. Frame diagnostics are separate from reward; script scoring measures brief adherence, not overall visual quality. Do not treat public tasks as held-out tests.",
         "use_note_zh": "想验收 Agent 是否交付成片与可编辑源码，可先用开发集逐项检查对象、布局、时序与运动。帧级诊断与奖励分开；脚本评分只衡量要求遵循度，不能代表整体画质。公开开发集不等于留出测试集。"
+      }
+    },
+    {
+      "id": "reelcodebench",
+      "name": "ReelCodeBench",
+      "category": "benchmarks",
+      "layer": "evaluation",
+      "year": 2026,
+      "summary_en": "Two-stage motion-graphics benchmark: rebuild a reference video as executable code, then edit the model’s own reconstruction and score requested changes, preserved content and quality separately.",
+      "summary_zh": "两阶段动态图形评测：从参考视频重建可执行代码，再修改模型自己的重建结果，分别评估改动完成度、保留内容与质量。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.36565",
+        "code": "https://github.com/Mrakas/reelcode",
+        "project": "https://mrakas.github.io/reelcode/",
+        "dataset": "https://huggingface.co/datasets/marcuskwan/ReelCodeBench",
+        "docs": "https://github.com/Mrakas/reelcode/blob/610c11023f31e56b7ab64cc40cfb26cff1378b28/eval/objective/README.md"
+      },
+      "first_publication": "2026-11-26",
+      "availability": "Public dataset with per-clip licenses and objective reconstruction metrics code. No blanket code license verified; renderer, solver, VLM judges and full scoring are marked pending in the pinned README. Review source-specific media permissions.",
+      "version_note": "Reviewed arXiv v1 and repository commit 610c110 (2026-12-03): 420 reference clips, 420 edit tasks, 844 change requirements. Full edit evaluation depends on external VLM judges; no local run.",
+      "selection": {
+        "evidence_en": "Paper, author dataset card, pinned README and objective-metrics documentation; not run locally",
+        "evidence_zh": "论文、作者数据卡、固定版本 README 与客观指标文档；未本地实跑",
+        "use_note_en": "Use it to study an edit after video-to-code reconstruction, not editing a known-good original project. Check time-window completion against must-stay items; the published objective metrics sample reconstruction frames and do not verify exact edit preservation.",
+        "use_note_zh": "适合研究参考视频重建后再编辑的能力，并非交接已有原始工程。分开查看时间区间内的改动与应保留项；已公开的客观指标抽样比较重建画面，不能证明精确编辑无损。"
       }
     },
     {

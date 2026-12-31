@@ -47,17 +47,17 @@ https://github.com/user-attachments/assets/fbe7169b-f013-4b4a-aae4-4482d721097c
 | 4 | claude-fable-5.2 | Anthropic | 1384 ± 18 |
 | 5 | gemini-4-argon | Google | 1290 ± 16 |
 
-AA and Compass last synced **2026-12-29 15:12:21 (Beijing time, UTC+8)**. [Full rankings and metric definitions](docs/leaderboards.md)
+AA and Compass last synced **2026-12-30 14:34:11 (Beijing time, UTC+8)**. [Full rankings and metric definitions](docs/leaderboards.md)
 
 **Code2Video-AA**
 
 | Rank | Model and settings | Provider | Elo ↑ |
 |---:|---|---|---:|
-| 1 | Claude Opus 5.5 (Max, Default Fallback) | Anthropic | 1536 ± 26 |
-| 2 | Claude Sonnet 5.5 (Max, Default Fallback) | Anthropic | 1443 ± 24 |
-| 3 | GPT-6 Astra (Max) | OpenAI | 1427 ± 24 |
-| 4 | GPT-6.1 Sol (Max) | OpenAI | 1369 ± 23 |
-| 5 | Claude Fable 5.1 (Max, Default Fallback) | Anthropic | 1325 ± 22 |
+| 1 | Claude Opus 5.5 (Max, Default Fallback) | Anthropic | 1533 ± 25 |
+| 2 | Claude Sonnet 5.5 (Max, Default Fallback) | Anthropic | 1440 ± 23 |
+| 3 | GPT-6 Astra (Max) | OpenAI | 1423 ± 23 |
+| 4 | GPT-6.1 Sol (Max) | OpenAI | 1365 ± 23 |
+| 5 | Claude Fable 5.1 (Max, Default Fallback) | Anthropic | 1324 ± 21 |
 
 **Code2Video-Compass · Overall**
 
@@ -91,7 +91,7 @@ The core production loop is: brief → storyboard → program → render → vis
 
 <!-- CATALOG:START -->
 
-The main list covers 61 tools and research projects. Catalog review dated 2026-12-05. [Later additions](CHANGELOG.md).
+The main list covers 62 tools and research projects. Catalog review dated 2026-12-05. [Later additions](CHANGELOG.md).
 
 Each project appears once, grouped by its primary role across six layers. For example, [HyperFrames](#authoring-frameworks) supports scene authoring and also offers a [Studio agent](https://hyperframes.studio/) and [reusable components](https://hyperframes.heygen.com/catalog).
 
@@ -142,7 +142,7 @@ Agents plan shots, run tools and revise scenes using previews and error reports.
 Skills guide production decisions. Templates and components provide editable shots to reuse.
 
 - [Remotion Agent Skills](https://github.com/remotion-dev/skills) - Official guidance for coding agents working in Remotion projects. Give these instructions to a coding agent that edits an existing Remotion composition. Pick the rules that match the task, such as captions or sequencing (2026 · Official documentation · [docs](https://www.remotion.dev/docs/agents/skills)).
-- [nanolize / nano-code2video](https://github.com/NVlabs/nanolize/tree/main/nano-skill/nano-code2video) - A coding-agent skill from NVIDIA Research for writing compact procedural video source, using shared helpers, declarative shot tables, and a single render path. Use it when a coding agent's renders already meet the brief but the source or session is getting too large. Compare the same brief with and without the skill, and check video quality separately from session tokens, code size and cost (2026 · Official skill, author comparisons and released example code; not run locally · [project](https://github.com/NVlabs/nanolize) · [demo](https://nanolize.github.io/nanolize-code2video-page/) · [examples](https://github.com/nanolize/code2video-nano) · [Guide (中文)](docs/project-guide.zh-CN.md#nanolize--nano-code2video)).
+- [nanolize / nano-code2video](https://github.com/NVlabs/nanolize/tree/main/nano-code2video/skill) - A coding-agent skill from NVIDIA Research for writing compact procedural video source, using shared helpers, declarative shot tables, and a single render path. Use it when a coding agent's renders already meet the brief but the source or session is getting too large. Compare the same brief with and without the skill, and check video quality separately from session tokens, code size and cost (2026 · Official skill, author comparisons and released example code; not run locally · [project](https://github.com/NVlabs/nanolize) · [demo](https://nanolize.github.io/nanolize-code2video-page/) · [examples](https://github.com/nanolize/code2video-nano) · [Guide (中文)](docs/project-guide.zh-CN.md#nanolize--nano-code2video)).
 - [cinetic](https://github.com/Leonxlnx/cinetic) - An agent skill and Remotion component kit for launch and update films, with frame and transition review tools. For a launch clip, build a short UI walkthrough with the kit and inspect the frames around one transition before rendering the final cut (2026 · Author README, launch sample and v2.0.0 release notes; not rendered locally · [examples](https://github.com/Leonxlnx/cinetic#readme) · [release](https://github.com/Leonxlnx/cinetic/releases/tag/v2.0.0) · [Guide (中文)](docs/project-guide.zh-CN.md#cinetic)).
 - [Huashu Motion](https://github.com/alchaincyf/huashu-motion) - A coding-agent skill and browser editor for product launch films built as editable HTML, with on-frame review comments. Use it when reviewing an agent-made launch clip: point to an element on a paused frame and send a timestamped note so the agent knows where to revise the HTML (2026 · Tagged skill, author documentation and sample; not run locally · [demo](https://github.com/alchaincyf/huashu-motion/blob/v0.6.1/README.md#指着画面改) · [release](https://github.com/alchaincyf/huashu-motion/releases/tag/v0.6.1) · [license](https://github.com/alchaincyf/huashu-motion/blob/v0.6.1/LICENSE) · [Guide (中文)](docs/project-guide.zh-CN.md#huashu-motion)).
 - [Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion) - A Chinese-first agent skill for code-driven art animation and narrated explainers, with editable scene specifications and timed cues. For a narrated chart, start from the editable JSON and change a value or a cue without rewriting the whole scene (2026 · Author documentation and pinned example source; not rendered locally · [example](https://github.com/alchaincyf/huashu-art-motion/blob/ca7faa69ef7fd4e811a097ed4363d04810767157/scripts/engine/examples/t3_finance_chart.json) · [release](https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.3.2) · [Guide (中文)](docs/project-guide.zh-CN.md#huashu-art-motion)).
@@ -193,6 +193,7 @@ Benchmarks check delivery, fidelity to the brief and visual quality. Results gui
 - [Code2Video-AA](https://artificialanalysis.ai/articles/code2video-aa) - Artificial Analysis implementation of the creative-brief evaluation with token and cost reporting. Use for short brand briefs. Keep the model setting and cost snapshot date (2026 · Published leaderboard and methodology · [leaderboard](https://artificialanalysis.ai/evaluations/code2video-aa)).
 - [AVCodeEdit](https://arxiv.org/abs/2611.41298) - Audio-video editing benchmark covering requested edits and preservation of untouched content. Use it for revision tests where the requested change must land and the surrounding audio and shots must stay intact (2026 · Paper and project page · [project](https://avcodeedit.github.io/)).
 - [FrontierVideo](https://www.alphaxiv.org/abs/2611.frontier-video) - Professional video-production benchmark for coding agents delivering a rendered film and editable source; separates program-level reconstruction checks from script-adherence judging. Use the development tasks to inspect whether an agent delivers source and film, then check the required objects, layout, timing and motion. Frame diagnostics are separate from reward; script scoring measures brief adherence, not overall visual quality. Do not treat public tasks as held-out tests (2026 · Technical report, pinned author repository and release-scope documentation; upstream examples only · [code](https://github.com/FrontierVideo/FrontierVideo) · [project](https://frontiervideo.github.io/) · [docs](https://github.com/FrontierVideo/FrontierVideo/blob/d31963c9906e4f11600f31892bec8b6691c3a033/docs/RELEASE_SCOPE.md)).
+- [ReelCodeBench](https://arxiv.org/abs/2611.36565) - Two-stage motion-graphics benchmark: rebuild a reference video as executable code, then edit the model’s own reconstruction and score requested changes, preserved content and quality separately. Use it to study an edit after video-to-code reconstruction, not editing a known-good original project. Check time-window completion against must-stay items; the published objective metrics sample reconstruction frames and do not verify exact edit preservation (2026 · Paper, author dataset card, pinned README and objective-metrics documentation; not run locally · [code](https://github.com/Mrakas/reelcode) · [project](https://mrakas.github.io/reelcode/) · [dataset](https://huggingface.co/datasets/marcuskwan/ReelCodeBench) · [docs](https://github.com/Mrakas/reelcode/blob/610c11023f31e56b7ab64cc40cfb26cff1378b28/eval/objective/README.md)).
 - [DATAREEL](https://arxiv.org/abs/2604.25220) - Data table, intent, duration and style reference to executable animated data stories with synchronized subtitles. Use this to evaluate chart stories. Check data accuracy and subtitle timing (2026 · Paper and released benchmark · [code](https://github.com/vis-nlp/DataReel) · [project](https://data-reel.github.io/) · [Data Director](https://arxiv.org/abs/2408.03876) · [Guide (中文)](docs/project-guide.zh-CN.md#datareel)).
 - [Animation2Code](https://arxiv.org/abs/2606.28593) - Reconstructs executable web animations from reference video; separates visual appearance from temporal fidelity. Compare reference reconstruction at the same input frame rate (2026 · Paper and author examples · [code](https://github.com/anya-ji/animation2code) · [project](https://anya-ji.github.io/animation2code-website/)).
 - [VibeVideoBench](https://arxiv.org/abs/2610.35864) - End-to-end agent video-delivery benchmark with audio requirements and no image/video generation models available. Compare model plus agent harness. API costs omit rendering and human review (2026 · Paper and cost tables).

@@ -47,17 +47,17 @@ https://github.com/user-attachments/assets/4df70c98-5d8f-4b8c-bc47-714628d19e83
 | 4 | claude-fable-5.2 | Anthropic | 1384 ± 18 |
 | 5 | gemini-4-argon | Google | 1290 ± 16 |
 
-AA 和 Compass 最近同步于 **2026-12-29 15:12:21（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
+AA 和 Compass 最近同步于 **2026-12-30 14:34:11（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
 
 **Code2Video-AA**
 
 | 排名 | 模型与推理设置 | 提供方 | Elo ↑ |
 |---:|---|---|---:|
-| 1 | Claude Opus 5.5 (Max, Default Fallback) | Anthropic | 1536 ± 26 |
-| 2 | Claude Sonnet 5.5 (Max, Default Fallback) | Anthropic | 1443 ± 24 |
-| 3 | GPT-6 Astra (Max) | OpenAI | 1427 ± 24 |
-| 4 | GPT-6.1 Sol (Max) | OpenAI | 1369 ± 23 |
-| 5 | Claude Fable 5.1 (Max, Default Fallback) | Anthropic | 1325 ± 22 |
+| 1 | Claude Opus 5.5 (Max, Default Fallback) | Anthropic | 1533 ± 25 |
+| 2 | Claude Sonnet 5.5 (Max, Default Fallback) | Anthropic | 1440 ± 23 |
+| 3 | GPT-6 Astra (Max) | OpenAI | 1423 ± 23 |
+| 4 | GPT-6.1 Sol (Max) | OpenAI | 1365 ± 23 |
+| 5 | Claude Fable 5.1 (Max, Default Fallback) | Anthropic | 1324 ± 21 |
 
 **Code2Video-Compass · Overall**
 
@@ -93,7 +93,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 
 <!-- CATALOG:START -->
 
-主清单收录 61 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
+主清单收录 62 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
 
 本目录按项目的主要用途分为六层，每项只收录一次。例如 [HyperFrames](#创作框架层) 用于编排场景，也提供 [Studio 智能体](https://hyperframes.studio/) 和[可复用组件](https://hyperframes.heygen.com/catalog)。
 
@@ -144,7 +144,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 技能指南（Skills）说明如何制作，模板和组件提供可以直接修改的镜头。
 
 - [Remotion Agent Skills](https://github.com/remotion-dev/skills) - 指导编程 Agent 制作 Remotion 视频的官方技能。让编程 Agent 修改现有 Remotion 工程时，可以按任务选用字幕或镜头编排规则。（2026 · 官方文档 · [文档](https://www.remotion.dev/docs/agents/skills)）
-- [nanolize / nano-code2video](https://github.com/NVlabs/nanolize/tree/main/nano-skill/nano-code2video) - NVIDIA Research 的编程 Agent 技能，通过复用函数、用表格描述镜头和统一渲染入口来精简程序化视频源码。程序化视频已经能满足需求，但源代码或会话太长时可试。用同一份 brief 对照有无技能的结果，分开检查成片质量、会话 token、代码体积和费用。（2026 · 官方技能、作者对照样例与公开示例源码；未本地实跑 · [项目页](https://github.com/NVlabs/nanolize) · [demo](https://nanolize.github.io/nanolize-code2video-page/) · [示例](https://github.com/nanolize/code2video-nano) · [详解](docs/project-guide.zh-CN.md#nanolize--nano-code2video)）
+- [nanolize / nano-code2video](https://github.com/NVlabs/nanolize/tree/main/nano-code2video/skill) - NVIDIA Research 的编程 Agent 技能，通过复用函数、用表格描述镜头和统一渲染入口来精简程序化视频源码。程序化视频已经能满足需求，但源代码或会话太长时可试。用同一份 brief 对照有无技能的结果，分开检查成片质量、会话 token、代码体积和费用。（2026 · 官方技能、作者对照样例与公开示例源码；未本地实跑 · [项目页](https://github.com/NVlabs/nanolize) · [demo](https://nanolize.github.io/nanolize-code2video-page/) · [示例](https://github.com/nanolize/code2video-nano) · [详解](docs/project-guide.zh-CN.md#nanolize--nano-code2video)）
 - [cinetic](https://github.com/Leonxlnx/cinetic) - 面向产品发布片与功能更新视频的 Remotion Agent 技能和组件库，提供抽帧与转场检查工具。做产品发布短片时，可以用组件库编排一段界面演示，再逐帧检查一个转场，确认焦点没有跳丢。（2026 · 作者 README、发布样片及 v2.0.0 发布记录；未本地渲染 · [示例](https://github.com/Leonxlnx/cinetic#readme) · [发布说明](https://github.com/Leonxlnx/cinetic/releases/tag/v2.0.0) · [详解](docs/project-guide.zh-CN.md#cinetic)）
 - [Huashu Motion](https://github.com/alchaincyf/huashu-motion) - 面向产品发布片的编程 Agent 技能和浏览器编辑器，影片以可编辑 HTML 保存，支持在画面上批注。审阅 Agent 制作的发布片时，可暂停到有问题的一帧，点中具体元素留下带时间点的批注，让 Agent 知道该改哪段 HTML。（2026 · 固定版本的技能源码、作者文档及样片；未本地实跑 · [demo](https://github.com/alchaincyf/huashu-motion/blob/v0.6.1/README.md#指着画面改) · [发布说明](https://github.com/alchaincyf/huashu-motion/releases/tag/v0.6.1) · [许可](https://github.com/alchaincyf/huashu-motion/blob/v0.6.1/LICENSE) · [详解](docs/project-guide.zh-CN.md#huashu-motion)）
 - [Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion) - 面向中文创作的代码动画 Agent 技能，用可编辑的场景配置和时间点制作艺术动画与旁白解说。做旁白图表时，可从可编辑 JSON 入手，单独改一个数据值或一个动效时间点，不用重写整幕。（2026 · 作者文档及固定版本的示例源码；未本地渲染 · [example](https://github.com/alchaincyf/huashu-art-motion/blob/ca7faa69ef7fd4e811a097ed4363d04810767157/scripts/engine/examples/t3_finance_chart.json) · [发布说明](https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.3.2) · [详解](docs/project-guide.zh-CN.md#huashu-art-motion)）
@@ -195,6 +195,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 - [Code2Video-AA](https://artificialanalysis.ai/articles/code2video-aa) - Artificial Analysis 对创意 brief 评测的独立实施，报告 token 和调用成本。适合看品牌短片，引用时保留推理设置和价格快照日期。（2026 · 官方榜单与评测方法 · [榜单](https://artificialanalysis.ai/evaluations/code2video-aa)）
 - [AVCodeEdit](https://arxiv.org/abs/2611.41298) - 检查音视频编辑正确性，以及未要求修改内容的保留情况。验收局部改稿时，可用它分别检查指定内容是否改对，以及相邻镜头和声音是否保留。（2026 · 论文与项目页 · [项目页](https://avcodeedit.github.io/)）
 - [FrontierVideo](https://www.alphaxiv.org/abs/2611.frontier-video) - 面向编程 Agent 的专业视频制作评测，要求交付成片与可编辑工程；区分重建任务的程序级检查与脚本遵循度评判。想验收 Agent 是否交付成片与可编辑源码，可先用开发集逐项检查对象、布局、时序与运动。帧级诊断与奖励分开；脚本评分只衡量要求遵循度，不能代表整体画质。公开开发集不等于留出测试集。（2026 · 技术报告、作者仓库固定提交与发布范围文档；仅上游示例 · [源码](https://github.com/FrontierVideo/FrontierVideo) · [项目页](https://frontiervideo.github.io/) · [文档](https://github.com/FrontierVideo/FrontierVideo/blob/d31963c9906e4f11600f31892bec8b6691c3a033/docs/RELEASE_SCOPE.md)）
+- [ReelCodeBench](https://arxiv.org/abs/2611.36565) - 两阶段动态图形评测：从参考视频重建可执行代码，再修改模型自己的重建结果，分别评估改动完成度、保留内容与质量。适合研究参考视频重建后再编辑的能力，并非交接已有原始工程。分开查看时间区间内的改动与应保留项；已公开的客观指标抽样比较重建画面，不能证明精确编辑无损。（2026 · 论文、作者数据卡、固定版本 README 与客观指标文档；未本地实跑 · [源码](https://github.com/Mrakas/reelcode) · [项目页](https://mrakas.github.io/reelcode/) · [数据集](https://huggingface.co/datasets/marcuskwan/ReelCodeBench) · [文档](https://github.com/Mrakas/reelcode/blob/610c11023f31e56b7ab64cc40cfb26cff1378b28/eval/objective/README.md)）
 - [DATAREEL](https://arxiv.org/abs/2604.25220) - 由数据表、表达意图、时长与风格参考生成可执行数据动画及同步字幕的评测。适合评估动态图表叙事，留意数值与字幕同步。（2026 · 论文与公开评测 · [源码](https://github.com/vis-nlp/DataReel) · [项目页](https://data-reel.github.io/) · [Data Director](https://arxiv.org/abs/2408.03876) · [详解](docs/project-guide.zh-CN.md#datareel)）
 - [Animation2Code](https://arxiv.org/abs/2606.28593) - 从参考视频重建可执行网页动画，分开评估外观与时间动态是否一致。适合看参考动画还原，比较模型时对齐输入帧率。（2026 · 论文与作者案例 · [源码](https://github.com/anya-ji/animation2code) · [项目页](https://anya-ji.github.io/animation2code-website/)）
 - [VibeVideoBench](https://arxiv.org/abs/2610.35864) - 在不提供生图、生视频模型的环境中，评估 Agent 按要求交付完整音视频的能力。比较对象含模型与 Agent 工具环境，API 费用不含渲染和人工审片。（2026 · 论文与费用表）
