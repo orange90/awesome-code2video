@@ -1,6 +1,6 @@
 # 代码视频模型能力榜单 · Code-to-video leaderboards
 
-AA 和 Compass 最近同步于 **2026-12-31 14:26:37（北京时间，UTC+8）**。每天北京时间 08:17 计划核对这两份官方榜单。[最近同步记录](https://github.com/orange90/awesome-code2video/actions/workflows/update-leaderboards.yml) · [评测方法、历史费用与 token 快照](benchmarks.zh-CN.md)
+AA 和 Compass 最近同步于 **2027-01-01 14:58:28（北京时间，UTC+8）**。每天北京时间 08:17 计划核对这两份官方榜单。[最近同步记录](https://github.com/orange90/awesome-code2video/actions/workflows/update-leaderboards.yml) · [评测方法、历史费用与 token 快照](benchmarks.zh-CN.md)
 
 ## Rapidata LLM to Animation
 
@@ -33,7 +33,7 @@ This dated snapshot measures viewing preference. Scores cannot be compared acros
 | 5 | Claude Fable 5.1 (Max, Default Fallback) | Anthropic | 1324 ± 21 |
 | 6 | Gemini 4 Argon (High) | Google | 1258 ± 21 |
 | 7 | Claude Haiku 5.5 (Max) | Anthropic | 1189 ± 20 |
-| 8 | Grok 4.7 (Xhigh) | SpaceXAI | 1125 ± 19 |
+| 8 | Grok 4.7 (Xhigh) | SpaceX | 1125 ± 19 |
 | 9 | DeepSeek V4.1 Flash (Max) | DeepSeek | 1053 ± 20 |
 | 10 | MiMo-V2.6-Flash | Xiaomi | 1052 ± 20 |
 | 11 | MiMo-V2.6-Pro | Xiaomi | 1052 ± 20 |
