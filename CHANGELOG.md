@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-01
+
+- Added OpenMontage as a hybrid coding-agent production system, distinguishing editable chart scene props and artifact contract validation from full pipeline execution.
+
 ## 2026-12-31
 
 - Added ReelCodeBench as a two-stage reconstruction and self-editing evaluation resource, distinguishing the available objective reconstruction metrics from the unreleased full evaluation pipeline.

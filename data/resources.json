@@ -1150,6 +1150,32 @@
       }
     },
     {
+      "id": "openmontage",
+      "name": "OpenMontage",
+      "category": "agents",
+      "layer": "agents",
+      "year": 2026,
+      "summary_en": "A coding-agent production system with staged JSON artifacts, editable Remotion scene parameters, and optional generated-footage routes.",
+      "summary_zh": "面向编程 Agent 的分阶段视频制作系统，保存 JSON 过程产物，可编辑 Remotion 场景参数，也支持可选的生成式素材路线。",
+      "links": {
+        "code": "https://github.com/OpenMontageInc/OpenMontage",
+        "docs": "https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/AGENT_GUIDE.md",
+        "example": "https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/remotion-composer/public/demo-props/world-in-numbers.json",
+        "scenes": "https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/remotion-composer/SCENE_TYPES.md",
+        "contract": "https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/tests/contracts/test_edit_decisions_explainer_contract.py",
+        "license": "https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/LICENSE"
+      },
+      "availability": "AGPL-3.0 repository code; Dec 24 source snapshot, setup.py declares 0.1.0 (not a verified tagged release). Python 3.10+, FFmpeg and a supported Node.js version; coding-agent access and third-party media services have separate terms and may incur costs.",
+      "profile": "docs/project-guide.zh-CN.md#openmontage",
+      "scope_note": "The linked 22-second chart example is editable demo props with empty footage sources and audio; it is not proof of the complete production pipeline, a free end-to-end run or lossless local revision.",
+      "selection": {
+        "evidence_en": "Pinned source, author demo props and schema contract tests; not installed or rendered locally",
+        "evidence_zh": "固定源码、作者可编辑示例参数及结构契约测试；未本地安装或渲染",
+        "use_note_en": "For a data explainer, revise the chart values and scene timing in the structured cut plan, validate the artifact, then review the rendered charts.",
+        "use_note_zh": "制作数据解释片时，可修改结构化剪辑计划中的图表数值与时间范围，校验产物结构，再检查渲染后的图表。"
+      }
+    },
+    {
       "id": "launchclip",
       "name": "LaunchClip",
       "category": "agents",

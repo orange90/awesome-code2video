@@ -20,6 +20,7 @@
 | 带配音的数学或算法解释 | Manim Video Agent、Show Lab Code2Video | 内容、知识核验、布局检查、模型与声音服务配置 |
 | 论文演讲视频 | Paper2Video / PaperTalker | 管线所需论文源文件、讲稿及可选参考媒体 |
 | 数据驱动的图表叙事 | DATAREEL | 数据表、表达意图、时长与风格参考 |
+| 用 Agent 编排结构化数据解释片 | OpenMontage | 保留场景参数、校验编辑产物及检查渲染图表 |
 
 ## Video Shotcraft
 
@@ -200,6 +201,16 @@ Diffusion Studio Core 使用 TypeScript、Canvas 和 WebCodecs 在浏览器里�
 作者的 Lineup reel 示例包含五段视频、一张照片和片尾卡；其中一个 59.94 fps 镜头以 0.5 倍速度播放，输出时间线为 30 fps。作者记录的样例为 288×512、245 帧，18 项硬检查全部通过；另一组真实素材的来源核对报告显示，10 个抽样帧的标记源帧均比相邻候选帧更接近输出，PSNR 至少高 1 dB。这个结果不是对所有输出帧的像素级保证，检查也不评价审美或环境噪声；没有渲染记录的外部成片会跳过相关检查。
 
 12 月 3 日固定提交的清单为 0.1.0.dev0（预 Alpha），不是已确认的正式发行版。MIT 代码，Python 3.10+、FFmpeg 6+、macOS/Linux；原始示例素材采用单独许可，Agent 的模型费用另计。可导出 OTIO、FCP 7 XML 等，但导出流程会报告近似或舍弃的元素，不应当作无损工程往返。仅阅读作者源码与上游报告，未本地渲染或导入剪辑软件。
+
+## OpenMontage
+
+[固定源码与作者演示](https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/README.md) · [Agent 制作协议](https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/AGENT_GUIDE.md) · [可编辑图表示例](https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/remotion-composer/public/demo-props/world-in-numbers.json) · [场景参数说明](https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/remotion-composer/SCENE_TYPES.md) · [结构契约测试](https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/tests/contracts/test_edit_decisions_explainer_contract.py)
+
+OpenMontage 由现有编程 Agent 按制作阶段调用工具，保存研究、脚本、分镜、素材与编辑决定等中间产物。与只交付 MP4 相比，可保留 `edit_decisions` 的剪辑时间、场景类型和图表数据，以及项目内其他产物。Remotion 路线包含文字、数据图表、对比卡、进度条和模拟终端等代码绘制场景；系统也有可选的生成式素材路线。
+
+作者的 World in Numbers 示例参数定义了 0–22 秒内五个场景，其中 7.5–13 秒为柱状图，13–18 秒为饼图；两图分别含四项数据，五个场景的外部片段路径均为空，音频对象也为空。可从这个示例出发修改图表数值及时间范围，再核对图表与旁白或字幕是否一致。12 月 24 日提交修正了 `edit_decisions` 的场景字段验证，加入覆盖实际组件类型、作者示例参数及错误字段拒绝的契约测试。这是编辑结构的证据，不代表视觉效果或整条生成管线已通过独立验证。
+
+本次依据 2026-12-24 固定源码，`setup.py` 标为 0.1.0，未核实独立标记发行版。仓库代码为 [AGPL-3.0](https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/LICENSE)；Python 3.10+、受支持的 Node.js 与 FFmpeg 等运行条件另计，Agent 服务、第三方生成素材和渲染器许可也需分别确认。仅静态核对示例 JSON、组件实现、文档和测试源码；未安装、调用服务、渲染或复制作者媒体。
 
 ## LaunchClip
 
