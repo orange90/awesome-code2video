@@ -47,7 +47,7 @@ https://github.com/user-attachments/assets/4df70c98-5d8f-4b8c-bc47-714628d19e83
 | 4 | claude-fable-5.2 | Anthropic | 1384 ± 18 |
 | 5 | gemini-4-argon | Google | 1290 ± 16 |
 
-AA 和 Compass 最近同步于 **2026-12-31 14:26:37（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
+AA 和 Compass 最近同步于 **2027-01-01 14:58:28（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
 
 **Code2Video-AA**
 
@@ -93,7 +93,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 
 <!-- CATALOG:START -->
 
-主清单收录 63 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
+主清单收录 64 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
 
 本目录按项目的主要用途分为六层，每项只收录一次。例如 [HyperFrames](#创作框架层) 用于编排场景，也提供 [Studio 智能体](https://hyperframes.studio/) 和[可复用组件](https://hyperframes.heygen.com/catalog)。
 
@@ -166,6 +166,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 - [HyperFrames](https://github.com/heygen-com/hyperframes) - 使用 HTML、CSS、媒体及可定位时间的动画生成视频，支持 Agent 与 Studio 工作流。适合用 HTML/CSS 做动效。v0.10.45 已公开用于交接剪辑的时间线 JSON 格式；用命令行导入为可编辑工程的功能仍在开发中。（2026 · 官方文档与 v0.10.45 格式规范；此版本尚无导入命令 · [项目页](https://hyperframes.studio/) · [渲染规则](https://github.com/heygen-com/hyperframes/blob/main/docs/concepts/determinism.mdx) · [timeline_schema](https://github.com/heygen-com/hyperframes/blob/v0.10.45/packages/core/schemas/timeline-import.json) · [发布说明](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.45) · [详解](docs/project-guide.zh-CN.md#hyperframes)）
 - [givemotion](https://github.com/givemotion/givemotion) - 面向编程 Agent 的 HTML/CSS/JavaScript 视频引擎，支持帧预览、自动版式检查和本地 MP4 导出。做解释短片时，可以先抽帧检查字幕是否被裁切，再把可编辑的 HTML 工程导出为 MP4。（2026 · 作者文档及演示，未在本项目实跑 · [示例](https://givemotion.org/#styles) · [详解](docs/project-guide.zh-CN.md#givemotion)）
 - [OpenFilm](https://github.com/openfilm/openfilm) - 面向编程 Agent 的 HTML 视频格式和工具链，支持可手动编辑的时间线、可复用的网页镜头与命令行预览。Agent 写好网页镜头后，可以在 film.html 里覆盖标题而不改写镜头，再用命令行生成缩略图总览来检查。（2026 · 官方格式规范、CLI 文档与 v0.5.5 发布记录，未在本项目实跑 · [spec](https://openfilm.dev/spec/) · [guide](https://openfilm.dev/docs/cli/) · [发布说明](https://github.com/openfilm/openfilm/releases/tag/v0.5.5) · [详解](docs/project-guide.zh-CN.md#openfilm)）
+- [fframes](https://github.com/dmtrKovalenko/fframes) - 以 Rust 帧函数和 SVG 场景树编写视频，支持 CPU/Skia GPU 渲染、原生预览以及 CLI/浏览器共用的类型化参数。适合 Rust 原生动效或参数化批量渲染；用自己的场景评估速度，并计入冷启动与画质核对。（固定 Rust 示例、CLI/WASM 共用参数桥接、公开 API 文档及作者导出测试；未本地编译或渲染 · [文档](https://docs.rs/fframes/1.5.0/fframes/) · [example](https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/examples/hello-world/src/hello_world.rs) · [example_guide](https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/examples/hello-world/README.md) · [editor_bridge](https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/examples/hello-world/editor/editor-bridge/lib.rs) · [skill](https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/skills/fframes-video/SKILL.md) · [benchmark](https://fframes.studio/fframes-vs-remotion/) · [许可](https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/LICENSE.txt) · [详解](docs/project-guide.zh-CN.md#fframes)）
 - [Revideo](https://github.com/midrender/revideo) - 使用 TypeScript 编写场景，提供无界面渲染 API 和 React 预览播放器；仓库已迁移至 midrender。应用需要在 React 里预览，又要在后台渲染同一段 TypeScript 场景时，可以共用一套场景代码。（官方文档 · [文档](https://docs.re.video/) · [详解](docs/project-guide.zh-CN.md#revideo)）
 - [Editly](https://github.com/mifi/editly) - 使用 Node.js 与 FFmpeg 按声明式配置剪辑素材，提供 JSON5、命令行和 JavaScript API。已有一组片段，主要工作是排顺序、设转场时，可以从示例剪辑清单改一份配置。（仓库示例 · [示例](https://github.com/mifi/editly/tree/master/examples) · [详解](docs/project-guide.zh-CN.md#editly)）
 - [Dojo Video Engine / Agent](https://github.com/PansaLegrand/dojo-video-engine) - 浏览器原生 TypeScript/JSON Scene 编排、逐帧检查与 MP4 导出，配套本地时间线编辑器和有边界的剪辑 Agent。做浏览器视频编辑器或可复现的代码剪辑时，保留 Scene，用带版本检查的命令修改，再分别核对渲染帧与未修改的场景字段。（2026 · 固定引擎发行版、作者编排源码、合成样例校验文档及作者发布的可编辑工程；未本地实跑 · [发布说明](https://github.com/PansaLegrand/dojo-video-engine/releases/tag/v1.2.3) · [example](https://github.com/PansaLegrand/dojo-video-engine/blob/c8ba5556617fcdc19a95d5f4cbe455a24c393c6c/examples/terminal-editing/README.md) · [edit](https://github.com/PansaLegrand/dojo-video-engine/blob/c8ba5556617fcdc19a95d5f4cbe455a24c393c6c/examples/terminal-editing/author.mjs) · [agent](https://github.com/PansaLegrand/dojo-video-agent) · [finance_example](https://github.com/PansaLegrand/dojo-video-agent/blob/2686e6bf255d1d9ca2067ba1689a4c21c83a8389/examples/amd-earnings/README.md) · [engine_manifest](https://github.com/PansaLegrand/dojo-video-agent/blob/2686e6bf255d1d9ca2067ba1689a4c21c83a8389/config/engine-release.json) · [详解](docs/project-guide.zh-CN.md#dojo-video-engine--agent)）

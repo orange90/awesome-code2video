@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-02
+
+- Added fframes, a Rust-native rendering framework with a shared CLI/WASM parameter example; distinguished the author’s single-scene export benchmark from independent speed or quality validation.
+
 ## 2027-01-01
 
 - Added OpenMontage as a hybrid coding-agent production system, distinguishing editable chart scene props and artifact contract validation from full pipeline execution.

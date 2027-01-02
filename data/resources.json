@@ -781,6 +781,34 @@
       }
     },
     {
+      "id": "fframes",
+      "name": "fframes",
+      "category": "frameworks",
+      "layer": "frameworks",
+      "year": null,
+      "summary_en": "Rust frame-function video framework with SVG scene trees, CPU/Skia GPU rendering, native preview and shared typed CLI/browser parameters.",
+      "summary_zh": "以 Rust 帧函数和 SVG 场景树编写视频，支持 CPU/Skia GPU 渲染、原生预览以及 CLI/浏览器共用的类型化参数。",
+      "links": {
+        "code": "https://github.com/dmtrKovalenko/fframes",
+        "docs": "https://docs.rs/fframes/1.5.0/fframes/",
+        "example": "https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/examples/hello-world/src/hello_world.rs",
+        "example_guide": "https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/examples/hello-world/README.md",
+        "editor_bridge": "https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/examples/hello-world/editor/editor-bridge/lib.rs",
+        "skill": "https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/skills/fframes-video/SKILL.md",
+        "benchmark": "https://fframes.studio/fframes-vs-remotion/",
+        "license": "https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/LICENSE.txt"
+      },
+      "availability": "MIT repository code. The Jan 2 source snapshot and published Rust API docs identify version 1.5.0. Rust/native rendering and platform encoder dependencies apply; browser integration requires a WASM build and compatible codecs. Agent and media costs are separate.",
+      "profile": "docs/project-guide.zh-CN.md#fframes",
+      "scope_note": "The author's 10-second 4K SVG export comparison is one run per configuration on an M4 Max, excludes setup/compilation/bundling/browser startup, and does not score visual quality; the original build included local changes. No general speed or cross-platform render parity claim.",
+      "selection": {
+        "evidence_en": "Pinned Rust example, shared CLI/WASM parameter bridge, published API docs and author export benchmark; not compiled or rendered locally",
+        "evidence_zh": "固定 Rust 示例、CLI/WASM 共用参数桥接、公开 API 文档及作者导出测试；未本地编译或渲染",
+        "use_note_en": "Choose for Rust-native motion graphics or repeated parameterized renders; benchmark your own scene and include cold setup and output-quality checks.",
+        "use_note_zh": "适合 Rust 原生动效或参数化批量渲染；用自己的场景评估速度，并计入冷启动与画质核对。"
+      }
+    },
+    {
       "id": "revideo",
       "name": "Revideo",
       "category": "frameworks",

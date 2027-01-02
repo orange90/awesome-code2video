@@ -11,6 +11,7 @@
 | 产品功能、SaaS 宣传片 | Video Shotcraft | 真实截图、准确文案、品牌样式、镜头安排 |
 | 对话故事、手机展示、短场景模板 | varg code2video templates | 对话 JSON、页面或素材，以及具体模板要求的输入 |
 | 自己搭建视频生成服务 | Revideo、Remotion、HyperFrames | 场景代码、参数接口、渲染环境与任务队列 |
+| Rust 动效及参数化渲染 | fframes | Rust 场景、参数及本地渲染器；按实际工程测试导出速度 |
 | 用 HTML 做短片并检查字幕版式 | givemotion | 可编辑的 HTML 工程、字体与素材；先用作者演示了解效果 |
 | 修改 Agent 生成的网页镜头并保留源镜头 | OpenFilm | 可编辑的 film.html 时间线、网页镜头和命令行缩略图总览 |
 | 已有素材自动剪辑 | Editly | 视频、图片、音频与剪辑配置 |
@@ -59,6 +60,16 @@ Revideo 通过 TypeScript 场景描述图形、文字、媒体和动作，提供
 图中的魔方示例包含明确的组件与运动过程。实际复用时，可以沿着这种方式把可重复出现的对象做成组件，再通过场景函数组织时间。它提供的是渲染与场景能力，脚本、声音和 Agent 编排可以由外层应用补充。
 
 一些旧目录使用 redotvideo/revideo 地址；当前原始仓库已经迁到 midrender/revideo，本目录使用新地址。主体采用 MIT。README 还披露了匿名渲染计数及关闭设置，部署前可以查看当前遥测实现。模型调用、外部素材和托管计算另行计费。
+
+## fframes
+
+[原始仓库](https://github.com/dmtrKovalenko/fframes) · [1.5.0 API 文档](https://docs.rs/fframes/1.5.0/fframes/) · [固定提交的 Hello World 源码](https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/examples/hello-world/src/hello_world.rs) · [示例运行及参数说明](https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/examples/hello-world/README.md) · [作者的 4K 导出对比](https://fframes.studio/fframes-vs-remotion/)
+
+这是独立的 Rust 代码视频框架：每个视频通过 `Video::render_frame` 返回 SVG 树，CPU 或 Skia GPU 后端绘制，FFmpeg 编码。固定示例是 1920×1080、30 fps、30 秒的无声动画，包含移动方块与帧号文字。标题、字体大小、颜色、方块大小和时间码开关集中于 `HelloWorldArgs`；CLI 和 WASM 桥接共用这组 Rust 参数。修改参数后可在原生播放器或浏览器预览，再由对应渲染器导出。作者还提供编程 Agent 技能。这里核对了示例源码及桥接，未运行预览或编译。
+
+作者的导出测试在同一台 M4 Max 上对 10 秒、4K/30 fps、99,000 个运动圆和 1,000 个变化数字的 SVG 场景各执行一次；Skia GPU 为 4.07 秒，Remotion/FFmpeg 为 118.68 秒。两者都用 VideoToolbox，计时不含编译、准备素材、打包或浏览器启动，未比较画质；原测试构建还有本地改动，不能把固定提交当作精确复现。表现只适用于作者的该场景，不能推断一般视频都快约 29 倍。
+
+仓库代码为 MIT。1.5.0 的 API 文档已公开；核对源码为 2027-01-02 的提交。GPU、编解码器、WASM 与浏览器环境须按实际平台配置，模型、素材另核成本与许可。本仓库未本地编译、渲染或运行作者测试。
 
 ## HyperFrames
 
