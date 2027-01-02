@@ -1,5 +1,26 @@
 # Changelog
 
+## 2027-01-02
+
+- Added fframes, a Rust-native rendering framework with a shared CLI/WASM parameter example; distinguished the author’s single-scene export benchmark from independent speed or quality validation.
+
+## 2027-01-01
+
+- Added OpenMontage as a hybrid coding-agent production system, distinguishing editable chart scene props and artifact contract validation from full pipeline execution.
+
+## 2026-12-31
+
+- Added ReelCodeBench as a two-stage reconstruction and self-editing evaluation resource, distinguishing the available objective reconstruction metrics from the unreleased full evaluation pipeline.
+- Corrected the nanolize skill link to the current repository path.
+
+## 2026-12-30
+
+- Added FrontierVideo as an evaluation resource, distinguishing the 100-task study, 20-task public development set and separate evidence types without importing scores or media.
+
+## 2026-12-29
+
+- Added cutscene, distinguishing per-frame provenance records and sampled readback from exhaustive pixel-level verification.
+
 ## 2026-12-28
 
 - Added Dojo Video Engine / Agent, distinguishing the published engine, bundled editor candidate and author-supplied editable examples.

@@ -224,7 +224,7 @@
       "summary_en": "A coding-agent skill from NVIDIA Research for writing compact procedural video source, using shared helpers, declarative shot tables, and a single render path.",
       "summary_zh": "NVIDIA Research 的编程 Agent 技能，通过复用函数、用表格描述镜头和统一渲染入口来精简程序化视频源码。",
       "links": {
-        "code": "https://github.com/NVlabs/nanolize/tree/main/nano-skill/nano-code2video",
+        "code": "https://github.com/NVlabs/nanolize/tree/main/nano-code2video/skill",
         "project": "https://github.com/NVlabs/nanolize",
         "demo": "https://nanolize.github.io/nanolize-code2video-page/",
         "examples": "https://github.com/nanolize/code2video-nano"
@@ -692,6 +692,55 @@
       }
     },
     {
+      "id": "frontiervideo",
+      "name": "FrontierVideo",
+      "category": "benchmarks",
+      "layer": "evaluation",
+      "year": 2026,
+      "summary_en": "Professional video-production benchmark for coding agents delivering a rendered film and editable source; separates program-level reconstruction checks from script-adherence judging.",
+      "summary_zh": "面向编程 Agent 的专业视频制作评测，要求交付成片与可编辑工程；区分重建任务的程序级检查与脚本遵循度评判。",
+      "links": {
+        "paper": "https://www.alphaxiv.org/abs/2611.frontier-video",
+        "code": "https://github.com/FrontierVideo/FrontierVideo",
+        "project": "https://frontiervideo.github.io/",
+        "docs": "https://github.com/FrontierVideo/FrontierVideo/blob/d31963c9906e4f11600f31892bec8b6691c3a033/docs/RELEASE_SCOPE.md"
+      },
+      "first_publication": "2026-11-27",
+      "availability": "Team-written code Apache-2.0; 20 public development tasks with verifiers (16 reconstruction tasks include reference solutions); other study tasks held out. Some third-party media are restricted to noncommercial research/benchmarking; creation scoring requires an external judge.",
+      "version_note": "Reviewed repository commit d31963c (2026-12-28): 100 study tasks across five forms, only 20 released for development; model and harness are a pair. No local evaluation run.",
+      "selection": {
+        "evidence_en": "Technical report, pinned author repository and release-scope documentation; upstream examples only",
+        "evidence_zh": "技术报告、作者仓库固定提交与发布范围文档；仅上游示例",
+        "use_note_en": "Use the development tasks to inspect whether an agent delivers source and film, then check the required objects, layout, timing and motion. Frame diagnostics are separate from reward; script scoring measures brief adherence, not overall visual quality. Do not treat public tasks as held-out tests.",
+        "use_note_zh": "想验收 Agent 是否交付成片与可编辑源码，可先用开发集逐项检查对象、布局、时序与运动。帧级诊断与奖励分开；脚本评分只衡量要求遵循度，不能代表整体画质。公开开发集不等于留出测试集。"
+      }
+    },
+    {
+      "id": "reelcodebench",
+      "name": "ReelCodeBench",
+      "category": "benchmarks",
+      "layer": "evaluation",
+      "year": 2026,
+      "summary_en": "Two-stage motion-graphics benchmark: rebuild a reference video as executable code, then edit the model’s own reconstruction and score requested changes, preserved content and quality separately.",
+      "summary_zh": "两阶段动态图形评测：从参考视频重建可执行代码，再修改模型自己的重建结果，分别评估改动完成度、保留内容与质量。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.36565",
+        "code": "https://github.com/Mrakas/reelcode",
+        "project": "https://mrakas.github.io/reelcode/",
+        "dataset": "https://huggingface.co/datasets/marcuskwan/ReelCodeBench",
+        "docs": "https://github.com/Mrakas/reelcode/blob/610c11023f31e56b7ab64cc40cfb26cff1378b28/eval/objective/README.md"
+      },
+      "first_publication": "2026-11-26",
+      "availability": "Public dataset with per-clip licenses and objective reconstruction metrics code. No blanket code license verified; renderer, solver, VLM judges and full scoring are marked pending in the pinned README. Review source-specific media permissions.",
+      "version_note": "Reviewed arXiv v1 and repository commit 610c110 (2026-12-03): 420 reference clips, 420 edit tasks, 844 change requirements. Full edit evaluation depends on external VLM judges; no local run.",
+      "selection": {
+        "evidence_en": "Paper, author dataset card, pinned README and objective-metrics documentation; not run locally",
+        "evidence_zh": "论文、作者数据卡、固定版本 README 与客观指标文档；未本地实跑",
+        "use_note_en": "Use it to study an edit after video-to-code reconstruction, not editing a known-good original project. Check time-window completion against must-stay items; the published objective metrics sample reconstruction frames and do not verify exact edit preservation.",
+        "use_note_zh": "适合研究参考视频重建后再编辑的能力，并非交接已有原始工程。分开查看时间区间内的改动与应保留项；已公开的客观指标抽样比较重建画面，不能证明精确编辑无损。"
+      }
+    },
+    {
       "id": "seedance-2",
       "name": "Seedance 2.0",
       "category": "comparisons",
@@ -729,6 +778,34 @@
         "evidence_zh": "模型官网与服务商定价",
         "use_note_en": "Consider it when an insert needs coordinated picture and sound or a reference-guided edit. Budget for the selected resolution and any video input.",
         "use_note_zh": "插入镜头需要声画配合，或要按参考视频改镜头时，可考虑 2.5。预算要同时计入输出分辨率和视频输入。"
+      }
+    },
+    {
+      "id": "fframes",
+      "name": "fframes",
+      "category": "frameworks",
+      "layer": "frameworks",
+      "year": null,
+      "summary_en": "Rust frame-function video framework with SVG scene trees, CPU/Skia GPU rendering, native preview and shared typed CLI/browser parameters.",
+      "summary_zh": "以 Rust 帧函数和 SVG 场景树编写视频，支持 CPU/Skia GPU 渲染、原生预览以及 CLI/浏览器共用的类型化参数。",
+      "links": {
+        "code": "https://github.com/dmtrKovalenko/fframes",
+        "docs": "https://docs.rs/fframes/1.5.0/fframes/",
+        "example": "https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/examples/hello-world/src/hello_world.rs",
+        "example_guide": "https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/examples/hello-world/README.md",
+        "editor_bridge": "https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/examples/hello-world/editor/editor-bridge/lib.rs",
+        "skill": "https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/skills/fframes-video/SKILL.md",
+        "benchmark": "https://fframes.studio/fframes-vs-remotion/",
+        "license": "https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/LICENSE.txt"
+      },
+      "availability": "MIT repository code. The Jan 2 source snapshot and published Rust API docs identify version 1.5.0. Rust/native rendering and platform encoder dependencies apply; browser integration requires a WASM build and compatible codecs. Agent and media costs are separate.",
+      "profile": "docs/project-guide.zh-CN.md#fframes",
+      "scope_note": "The author's 10-second 4K SVG export comparison is one run per configuration on an M4 Max, excludes setup/compilation/bundling/browser startup, and does not score visual quality; the original build included local changes. No general speed or cross-platform render parity claim.",
+      "selection": {
+        "evidence_en": "Pinned Rust example, shared CLI/WASM parameter bridge, published API docs and author export benchmark; not compiled or rendered locally",
+        "evidence_zh": "固定 Rust 示例、CLI/WASM 共用参数桥接、公开 API 文档及作者导出测试；未本地编译或渲染",
+        "use_note_en": "Choose for Rust-native motion graphics or repeated parameterized renders; benchmark your own scene and include cold setup and output-quality checks.",
+        "use_note_zh": "适合 Rust 原生动效或参数化批量渲染；用自己的场景评估速度，并计入冷启动与画质核对。"
       }
     },
     {
@@ -1071,6 +1148,59 @@
         "evidence_zh": "固定版本发布记录、后续固定提交的计划模板、交接文档与导出源码；未本地实跑",
         "use_note_en": "If an editor will finish an agent's rough cut by hand, review the cut plan first, then hand off the cuts and original footage with the plan for remaining visual/audio work.",
         "use_note_zh": "如果剪辑师要接手 Agent 的粗剪，先审查剪切计划，再交付剪切列表、原素材和补做画面与声音所需的计划。"
+      }
+    },
+    {
+      "id": "cutscene",
+      "name": "cutscene",
+      "category": "agents",
+      "layer": "agents",
+      "year": 2026,
+      "summary_en": "A non-generative MCP/CLI editor for existing footage: agents author JSON edits, FFmpeg renders them, and frame-level receipts and delivery checks accompany the result.",
+      "summary_zh": "面向编程 Agent 的非生成式 MCP/CLI 剪辑器：用 JSON 编写剪辑计划，由 FFmpeg 渲染已有素材，并输出逐帧来源记录及成片校验。",
+      "links": {
+        "code": "https://github.com/BryceOB13/cutscene",
+        "docs": "https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/README.md",
+        "example": "https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/examples/demo/lineup_reel.json",
+        "quickstart": "https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/docs/quickstart.md",
+        "provenance": "https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/src/cutscene/core/provenance.py",
+        "checks": "https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/docs/checks.md",
+        "measurements": "https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/docs/measurements.md"
+      },
+      "availability": "MIT code; Dec 3 source declares 0.1.0.dev0 (pre-alpha), not a verified release. Python 3.10+, FFmpeg 6+, macOS/Linux; optional local ASR and export dependencies; agent/model fees separate. Sample media has separate terms.",
+      "profile": "docs/project-guide.zh-CN.md#cutscene",
+      "scope_note": "Adjacent real-footage editing, not generative scene synthesis. A row per output frame per rendition includes source/transform references; pixel correspondence is sampled, not an exhaustive per-frame visual guarantee. External files without receipts skip dependent checks. Editor export may approximate/drop features; no NLE import or local rendering tested.",
+      "selection": {
+        "evidence_en": "Pinned source manifest, editable example and author-reported render/readback and sample comparison; not run locally",
+        "evidence_zh": "固定源码与包清单、可编辑样例、作者报告的渲染回读及抽样对照；未本地实跑",
+        "use_note_en": "For an agent's real-footage edit that must be audited, keep the EDL, originals and per-frame receipt, inspect the sampled checks, and review export omissions before handoff.",
+        "use_note_zh": "已有素材由 Agent 剪辑且要求可追溯时，保留 EDL、原素材和逐帧记录，核查抽样结果，并在交接前查看导出损失。"
+      }
+    },
+    {
+      "id": "openmontage",
+      "name": "OpenMontage",
+      "category": "agents",
+      "layer": "agents",
+      "year": 2026,
+      "summary_en": "A coding-agent production system with staged JSON artifacts, editable Remotion scene parameters, and optional generated-footage routes.",
+      "summary_zh": "面向编程 Agent 的分阶段视频制作系统，保存 JSON 过程产物，可编辑 Remotion 场景参数，也支持可选的生成式素材路线。",
+      "links": {
+        "code": "https://github.com/OpenMontageInc/OpenMontage",
+        "docs": "https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/AGENT_GUIDE.md",
+        "example": "https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/remotion-composer/public/demo-props/world-in-numbers.json",
+        "scenes": "https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/remotion-composer/SCENE_TYPES.md",
+        "contract": "https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/tests/contracts/test_edit_decisions_explainer_contract.py",
+        "license": "https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/LICENSE"
+      },
+      "availability": "AGPL-3.0 repository code; Dec 24 source snapshot, setup.py declares 0.1.0 (not a verified tagged release). Python 3.10+, FFmpeg and a supported Node.js version; coding-agent access and third-party media services have separate terms and may incur costs.",
+      "profile": "docs/project-guide.zh-CN.md#openmontage",
+      "scope_note": "The linked 22-second chart example is editable demo props with empty footage sources and audio; it is not proof of the complete production pipeline, a free end-to-end run or lossless local revision.",
+      "selection": {
+        "evidence_en": "Pinned source, author demo props and schema contract tests; not installed or rendered locally",
+        "evidence_zh": "固定源码、作者可编辑示例参数及结构契约测试；未本地安装或渲染",
+        "use_note_en": "For a data explainer, revise the chart values and scene timing in the structured cut plan, validate the artifact, then review the rendered charts.",
+        "use_note_zh": "制作数据解释片时，可修改结构化剪辑计划中的图表数值与时间范围，校验产物结构，再检查渲染后的图表。"
       }
     },
     {

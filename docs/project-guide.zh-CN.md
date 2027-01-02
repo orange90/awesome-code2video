@@ -11,14 +11,17 @@
 | 产品功能、SaaS 宣传片 | Video Shotcraft | 真实截图、准确文案、品牌样式、镜头安排 |
 | 对话故事、手机展示、短场景模板 | varg code2video templates | 对话 JSON、页面或素材，以及具体模板要求的输入 |
 | 自己搭建视频生成服务 | Revideo、Remotion、HyperFrames | 场景代码、参数接口、渲染环境与任务队列 |
+| Rust 动效及参数化渲染 | fframes | Rust 场景、参数及本地渲染器；按实际工程测试导出速度 |
 | 用 HTML 做短片并检查字幕版式 | givemotion | 可编辑的 HTML 工程、字体与素材；先用作者演示了解效果 |
 | 修改 Agent 生成的网页镜头并保留源镜头 | OpenFilm | 可编辑的 film.html 时间线、网页镜头和命令行缩略图总览 |
 | 已有素材自动剪辑 | Editly | 视频、图片、音频与剪辑配置 |
+| 已有素材的可追溯 Agent 剪辑 | cutscene | 原片、EDL、逐帧来源记录与成片检查 |
 | 浏览器里的时间轴编辑器 | Diffusion Studio Core | 时间轴、交互界面、浏览器媒体能力与部署设置 |
 | 用编程 Agent 剪辑已有录屏并添加字幕 | OrkasVideoStudio | 本地素材、剪辑说明、Node.js 与 FFmpeg |
 | 带配音的数学或算法解释 | Manim Video Agent、Show Lab Code2Video | 内容、知识核验、布局检查、模型与声音服务配置 |
 | 论文演讲视频 | Paper2Video / PaperTalker | 管线所需论文源文件、讲稿及可选参考媒体 |
 | 数据驱动的图表叙事 | DATAREEL | 数据表、表达意图、时长与风格参考 |
+| 用 Agent 编排结构化数据解释片 | OpenMontage | 保留场景参数、校验编辑产物及检查渲染图表 |
 
 ## Video Shotcraft
 
@@ -57,6 +60,16 @@ Revideo 通过 TypeScript 场景描述图形、文字、媒体和动作，提供
 图中的魔方示例包含明确的组件与运动过程。实际复用时，可以沿着这种方式把可重复出现的对象做成组件，再通过场景函数组织时间。它提供的是渲染与场景能力，脚本、声音和 Agent 编排可以由外层应用补充。
 
 一些旧目录使用 redotvideo/revideo 地址；当前原始仓库已经迁到 midrender/revideo，本目录使用新地址。主体采用 MIT。README 还披露了匿名渲染计数及关闭设置，部署前可以查看当前遥测实现。模型调用、外部素材和托管计算另行计费。
+
+## fframes
+
+[原始仓库](https://github.com/dmtrKovalenko/fframes) · [1.5.0 API 文档](https://docs.rs/fframes/1.5.0/fframes/) · [固定提交的 Hello World 源码](https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/examples/hello-world/src/hello_world.rs) · [示例运行及参数说明](https://github.com/dmtrKovalenko/fframes/blob/ba5565b44f36c2a2b48793f0f476ce228e254f3f/examples/hello-world/README.md) · [作者的 4K 导出对比](https://fframes.studio/fframes-vs-remotion/)
+
+这是独立的 Rust 代码视频框架：每个视频通过 `Video::render_frame` 返回 SVG 树，CPU 或 Skia GPU 后端绘制，FFmpeg 编码。固定示例是 1920×1080、30 fps、30 秒的无声动画，包含移动方块与帧号文字。标题、字体大小、颜色、方块大小和时间码开关集中于 `HelloWorldArgs`；CLI 和 WASM 桥接共用这组 Rust 参数。修改参数后可在原生播放器或浏览器预览，再由对应渲染器导出。作者还提供编程 Agent 技能。这里核对了示例源码及桥接，未运行预览或编译。
+
+作者的导出测试在同一台 M4 Max 上对 10 秒、4K/30 fps、99,000 个运动圆和 1,000 个变化数字的 SVG 场景各执行一次；Skia GPU 为 4.07 秒，Remotion/FFmpeg 为 118.68 秒。两者都用 VideoToolbox，计时不含编译、准备素材、打包或浏览器启动，未比较画质；原测试构建还有本地改动，不能把固定提交当作精确复现。表现只适用于作者的该场景，不能推断一般视频都快约 29 倍。
+
+仓库代码为 MIT。1.5.0 的 API 文档已公开；核对源码为 2027-01-02 的提交。GPU、编解码器、WASM 与浏览器环境须按实际平台配置，模型、素材另核成本与许可。本仓库未本地编译、渲染或运行作者测试。
 
 ## HyperFrames
 
@@ -190,6 +203,26 @@ Diffusion Studio Core 使用 TypeScript、Canvas 和 WebCodecs 在浏览器里�
 
 可选 FilmCraft 组装路径可将元素另外渲染为带透明通道的片段，并保留基础音视频轨，但不同于上述剪切列表，且没有自动把人工改动全部写回原计划。这里的后续源码提交日期为 2026-11-20，包清单标为 v0.3.0（GitHub 已核实的独立发布为 v0.2.0）；该提交已移除 Remotion，采用 HyperFrames 和 FFmpeg。MIT 源码；Node.js 22+、FFmpeg、浏览器及可选工具另有运行条件，外部模型服务可能收费。只核对作者文档、模板和导出实现，未安装、运行或测试 NLE 导入。
 
+## cutscene
+
+[原始仓库与作者演示](https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/README.md) · [可编辑样例](https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/examples/demo/lineup_reel.json) · [来源记录源码](https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/src/cutscene/core/provenance.py) · [交付检查](https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/docs/checks.md) · [作者测量](https://github.com/BryceOB13/cutscene/blob/f1b011dd253f25dcd2048ab1198321e6c3de7fa5/docs/measurements.md)
+
+与生成新画面的工具不同，cutscene 让编程 Agent 把已有素材的剪切、变速、裁切和字幕写进 `edl/1` JSON，由 FFmpeg 渲染。相比只交付剪切列表，`provenance.csv` 还对每种输出规格的每一帧写入来源 ID、源帧号和变换 ID；转场可记录两个来源，片尾卡等非原片画面也有相应类型。交付时可以保留源素材、剪辑 JSON、校验报告和渲染记录，方便核对异常来自素材、计划还是渲染。
+
+作者的 Lineup reel 示例包含五段视频、一张照片和片尾卡；其中一个 59.94 fps 镜头以 0.5 倍速度播放，输出时间线为 30 fps。作者记录的样例为 288×512、245 帧，18 项硬检查全部通过；另一组真实素材的来源核对报告显示，10 个抽样帧的标记源帧均比相邻候选帧更接近输出，PSNR 至少高 1 dB。这个结果不是对所有输出帧的像素级保证，检查也不评价审美或环境噪声；没有渲染记录的外部成片会跳过相关检查。
+
+12 月 3 日固定提交的清单为 0.1.0.dev0（预 Alpha），不是已确认的正式发行版。MIT 代码，Python 3.10+、FFmpeg 6+、macOS/Linux；原始示例素材采用单独许可，Agent 的模型费用另计。可导出 OTIO、FCP 7 XML 等，但导出流程会报告近似或舍弃的元素，不应当作无损工程往返。仅阅读作者源码与上游报告，未本地渲染或导入剪辑软件。
+
+## OpenMontage
+
+[固定源码与作者演示](https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/README.md) · [Agent 制作协议](https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/AGENT_GUIDE.md) · [可编辑图表示例](https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/remotion-composer/public/demo-props/world-in-numbers.json) · [场景参数说明](https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/remotion-composer/SCENE_TYPES.md) · [结构契约测试](https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/tests/contracts/test_edit_decisions_explainer_contract.py)
+
+OpenMontage 由现有编程 Agent 按制作阶段调用工具，保存研究、脚本、分镜、素材与编辑决定等中间产物。与只交付 MP4 相比，可保留 `edit_decisions` 的剪辑时间、场景类型和图表数据，以及项目内其他产物。Remotion 路线包含文字、数据图表、对比卡、进度条和模拟终端等代码绘制场景；系统也有可选的生成式素材路线。
+
+作者的 World in Numbers 示例参数定义了 0–22 秒内五个场景，其中 7.5–13 秒为柱状图，13–18 秒为饼图；两图分别含四项数据，五个场景的外部片段路径均为空，音频对象也为空。可从这个示例出发修改图表数值及时间范围，再核对图表与旁白或字幕是否一致。12 月 24 日提交修正了 `edit_decisions` 的场景字段验证，加入覆盖实际组件类型、作者示例参数及错误字段拒绝的契约测试。这是编辑结构的证据，不代表视觉效果或整条生成管线已通过独立验证。
+
+本次依据 2026-12-24 固定源码，`setup.py` 标为 0.1.0，未核实独立标记发行版。仓库代码为 [AGPL-3.0](https://github.com/OpenMontageInc/OpenMontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/LICENSE)；Python 3.10+、受支持的 Node.js 与 FFmpeg 等运行条件另计，Agent 服务、第三方生成素材和渲染器许可也需分别确认。仅静态核对示例 JSON、组件实现、文档和测试源码；未安装、调用服务、渲染或复制作者媒体。
+
 ## LaunchClip
 
 [v0.4.2 发布记录](https://github.com/ClutchCut/launchclip/releases/tag/v0.4.2) · [固定源码的 Studio 审阅流程](https://github.com/ClutchCut/launchclip/blob/48593a708862d5e343777f2866cc0d6a62f4fe6a/docs/guide/studio.md) · [反馈文件约定](https://github.com/ClutchCut/launchclip/blob/48593a708862d5e343777f2866cc0d6a62f4fe6a/docs/REVIEW_NOTES.md) · [独立 HTML 示例](https://github.com/ClutchCut/launchclip/blob/48593a708862d5e343777f2866cc0d6a62f4fe6a/examples/hyperframes-local/README.md) · [模拟产品录屏计划](https://github.com/ClutchCut/launchclip/blob/48593a708862d5e343777f2866cc0d6a62f4fe6a/examples/sso-app/demo/DEMO-PLAN.json)
@@ -264,7 +297,7 @@ DATAREEL 研究从数据表、表达意图、目标时长和风格参考出发�
 
 ## nanolize / nano-code2video
 
-[nano-code2video 技能](https://github.com/NVlabs/nanolize/tree/main/nano-skill/nano-code2video)面向已经用编程 Agent 写程序化视频的人。它用共享函数、镜头表和统一渲染入口减少重复，覆盖 Three.js、GLSL、Blender 等。可以先拿同一份 brief 对照有无技能的两次结果。
+[nano-code2video 技能](https://github.com/NVlabs/nanolize/tree/main/nano-code2video/skill)面向已经用编程 Agent 写程序化视频的人。它用共享函数、镜头表和统一渲染入口减少重复，覆盖 Three.js、GLSL、Blender 等。可以先拿同一份 brief 对照有无技能的两次结果。
 
 [作者演示](https://nanolize.github.io/nanolize-code2video-page/)与[示例源码](https://github.com/nanolize/code2video-nano)涵盖 21 个项目、23 组对照。按演示页逐组百分比取算术平均，17 组 GPT-6.3 Astra（xhigh）对照中，代码 token 平均少约 43%，会话 token 少约 77%，费用少约 58%。部分费用是估算；代码 token 是衡量源码体积的口径，有别于会话 token。作者披露有开发集样例，不能据此断言成片等质或每次都省一半。未独立复现，未纳入榜单。
 
@@ -278,6 +311,12 @@ DATAREEL 研究从数据表、表达意图、目标时长和风格参考出发�
 | 参考动画的运动是否还原 | [Animation2Code](https://arxiv.org/abs/2606.28593) | 分开检查外观和时间动态 |
 | 在限制时间内能否交付含声音成片 | [VibeVideoBench](https://arxiv.org/abs/2610.35864) | 任务要求、音视频质量和交付可靠性 |
 | 修改是否正确，其他内容是否保留 | AVCodeEdit | 局部与全局编辑、音画对应及保留情况 |
+| 专业交付是否同时具备成片与可编辑工程 | [FrontierVideo](https://github.com/FrontierVideo/FrontierVideo) | 参考重建的对象级检查与创作任务的脚本遵循度 |
+| 从视频重建源码后能否按要求局部编辑 | [ReelCodeBench](https://mrakas.github.io/reelcode/) | 编辑完成度、未指定内容的保留率、视觉质量 |
+
+FrontierVideo 的研究共 100 道任务，五类各 20 道；截至 2026 年 12 月 28 日的[固定版本](https://github.com/FrontierVideo/FrontierVideo/tree/d31963c9906e4f11600f31892bec8b6691c3a033)，公开开发集只有 20 道（含验证器，16 道参考重建任务还给出参考工程），其余留出。比如 Motion Fusion 可按对象检查位置、时序和运动，再额外查看帧级诊断；Script Realization 则由视频模型按 brief 评分，需要外部评判服务。公开答案不可当作独立测试，榜单比较的是模型与 Harness 的组合。第三方素材有独立授权限制。这里仅审阅作者文档，没有运行评测或搬运媒体。
+
+ReelCodeBench 的 [论文](https://arxiv.org/abs/2611.36565) 和 [数据卡](https://huggingface.co/datasets/marcuskwan/ReelCodeBench) 给出 420 段参考视频及各自的编辑任务，共 844 个改动要求。例如可指定某个时间区间停住运动中的对象，同时保持此前运动与其他画面元素；评估分开看这些改动和应保留项。模型先从像素重建新的 HTML 程序，再编辑自己的程序，重建错误可能延续到后续编辑。两种视觉语言模型对渲染画面评分，不能当成逐像素的无损验证。截至 [2026 年 12 月 3 日固定提交](https://github.com/Mrakas/reelcode/tree/610c11023f31e56b7ab64cc40cfb26cff1378b28)，数据与重建的 SSIM、DINOv2、CLIP 抽样指标脚本已公开，完整渲染器、求解器与判分脚本仍待发布；数据按片段授权，未核实统一代码许可证。这里只审阅资料，不复现成绩或下载素材。
 
 这些任务的输入、工具环境和判分方式各不相同，应沿各自的任务定义阅读结果。[完整评测目录](../README.zh-CN.md#测评与反馈层)
 
